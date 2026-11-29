@@ -7,7 +7,6 @@ import { initializeCombat } from "./systems/combat.js";
 import { initializeAttributeEffects } from "./systems/attributeEffects.js";
 import { initializeKillRewards } from "./systems/rewards.js";
 
-import { initializeRecipeDiscovery } from "./systems/recipeDiscovery.js";
 import { initializeCraftingStations } from "./systems/craftingStations.js";
 
 import { initializeMaterialCatalog } from "./systems/materialCatalog.js";
@@ -15,7 +14,8 @@ import { initializeCustomMaterialCatalog } from "./systems/customMaterialCatalog
 import { initializeProcessingCatalog } from "./systems/processingCatalog.js";
 import { initializeProduction } from "./systems/production.js";
 
-import { initializeDeveloperCommands } from "./systems/developerCommands.js";
+import { initializeSpecialMaterialSources } from "./systems/specialMaterialSources.js";
+import { initializeAlloyCatalog } from "./systems/alloyCatalog.js";
 
 // ======================================
 // MÓDULO 1 - RPG
@@ -26,6 +26,7 @@ initializeProgression();
 initializeAttributes();
 initializeCombat();
 initializeAttributeEffects();
+initializeSpecialMaterialSources();
 initializeKillRewards();
 initializeAdventurerBook();
 
@@ -37,11 +38,9 @@ initializeMaterialCatalog();
 initializeCustomMaterialCatalog();
 initializeProcessingCatalog();
 
-initializeRecipeDiscovery();
-initializeDeveloperCommands();
-
 initializeProduction();
 initializeCraftingStations();
+initializeAlloyCatalog();
 
 console.warn(
     "[Orespawn Reborn] Todos los módulos han sido inicializados."

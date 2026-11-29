@@ -1,0 +1,15 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "orespawn:arcane_altar" },
+    "tags": ["crafting_table"],
+    "pattern": ["DLD", "OEO", "DLD"],
+    "key": {
+      "D": { "item": "minecraft:diamond" },
+      "L": { "item": "minecraft:lapis_lazuli" },
+      "O": { "item": "minecraft:obsidian" },
+      "E": { "item": "minecraft:emerald" }
+    },
+    "result": { "item": "orespawn:arcane_altar" }
+  }
+}

@@ -1,60 +1,84 @@
 {
-  "resource_pack_name": "Orespawn Reborn",
-  "texture_name": "atlas.items",
-  "texture_data": {
-    "orespawn:adventurer_book": {
-      "textures": "textures/items/adventurer_book"
-    },
-    "rose_quartz": {
-      "textures": "textures/items/rose_quartz"
-    },
-    "fluorite": {
-      "textures": "textures/items/fluorite"
-    },
-    "malachite": {
-      "textures": "textures/items/malachite"
-    },
-    "jade": {
-      "textures": "textures/items/jade"
-    },
-    "topaz": {
-      "textures": "textures/items/topaz"
-    },
-    "mithril_ingot": {
-      "textures": "textures/items/mithril_ingot"
-    },
-    "sapphire": {
-      "textures": "textures/items/sapphire"
-    },
-    "ruby": {
-      "textures": "textures/items/ruby"
-    },
-    "aquamarine": {
-      "textures": "textures/items/aquamarine"
-    },
-    "alexandrite": {
-      "textures": "textures/items/alexandrite"
-    },
-    "black_opal": {
-      "textures": "textures/items/black_opal"
-    },
-    "adamantium_ingot": {
-      "textures": "textures/items/adamantium_ingot"
-    },
-    "vibranium_ingot": {
-      "textures": "textures/items/vibranium_ingot"
-    },
-    "void_crystal": {
-      "textures": "textures/items/void_crystal"
-    },
-    "chaos_material": {
-      "textures": "textures/items/chaos_material"
-    },
-    "raw_mithril": {
-      "textures": "textures/items/raw_mithril"
-    },
-    "raw_adamantium": {
-      "textures": "textures/items/raw_adamantium"
-    }
-  }
+    "resource_pack_name":  "Orespawn Reborn",
+    "texture_name":  "atlas.items",
+    "texture_data":  {
+                         "orespawn:adventurer_book":  {
+                                                          "textures":  "textures/items/adventurer_book"
+                                                      },
+                         "rose_quartz":  {
+                                             "textures":  "textures/items/rose_quartz"
+                                         },
+                         "fluorite":  {
+                                          "textures":  "textures/items/fluorite"
+                                      },
+                         "malachite":  {
+                                           "textures":  "textures/items/malachite"
+                                       },
+                         "jade":  {
+                                      "textures":  "textures/items/jade"
+                                  },
+                         "topaz":  {
+                                       "textures":  "textures/items/topaz"
+                                   },
+                         "mithril_ingot":  {
+                                               "textures":  "textures/items/mithril_ingot"
+                                           },
+                         "sapphire":  {
+                                          "textures":  "textures/items/sapphire"
+                                      },
+                         "ruby":  {
+                                      "textures":  "textures/items/ruby"
+                                  },
+                         "aquamarine":  {
+                                            "textures":  "textures/items/aquamarine"
+                                        },
+                         "alexandrite":  {
+                                             "textures":  "textures/items/alexandrite"
+                                         },
+                         "black_opal":  {
+                                            "textures":  "textures/items/black_opal"
+                                        },
+                         "adamantium_ingot":  {
+                                                  "textures":  "textures/items/adamantium_ingot"
+                                              },
+                         "vibranium_ingot":  {
+                                                 "textures":  "textures/items/vibranium_ingot"
+                                             },
+                         "void_crystal":  {
+                                              "textures":  "textures/items/void_crystal"
+                                          },
+                         "chaos_material":  {
+                                                "textures":  "textures/items/chaos_material"
+                                            },
+                         "raw_mithril":  {
+                                             "textures":  "textures/items/raw_mithril"
+                                         },
+                         "raw_adamantium":  {
+                                                "textures":  "textures/items/raw_adamantium"
+                                            },
+                         "orespawn:reinforced_steel":  {
+                                                           "textures":  "textures/items/reinforced_steel"
+                                                       },
+                         "orespawn:reinforced_mithril":  {
+                                                             "textures":  "textures/items/reinforced_mithril"
+                                                         },
+                         "orespawn:jade_alloy":  {
+                                                     "textures":  "textures/items/jade_alloy"
+                                                 },
+                         "orespawn:arcane_alloy":  {
+                                                       "textures":  "textures/items/arcane_alloy"
+                                                   },
+                         "orespawn:composite_adamantium":  {
+                                                               "textures":  "textures/items/composite_adamantium"
+                                                           },
+                         "orespawn:void_metal":  {
+                                                     "textures":  "textures/items/void_metal"
+                                                 },
+                         "orespawn:chaos_alloy":  {
+                                                      "textures":  "textures/items/chaos_alloy"
+                                                  },
+                         "orespawn:training_sword":  {
+                                                         "textures":  "textures/items/training_sword_icon"
+                                                     }
+                     }
 }

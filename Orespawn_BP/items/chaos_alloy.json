@@ -1,0 +1,23 @@
+
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "orespawn:chaos_alloy",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "Aleación del Caos"
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "orespawn:chaos_alloy"
+        }
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

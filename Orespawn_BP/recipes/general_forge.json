@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "orespawn:general_forge" },
+    "tags": ["crafting_table"],
+    "pattern": ["CCC", "CFC", "CCC"],
+    "key": {
+      "C": { "item": "minecraft:cobblestone" },
+      "F": { "item": "minecraft:furnace" }
+    },
+    "result": { "item": "orespawn:general_forge" }
+  }
+}

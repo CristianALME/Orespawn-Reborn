@@ -3,10 +3,10 @@
   "format_version": 2,
   "header": {
     "name": "Orespawn Reborn BP",
-    "description": "Sistema RPG, criaturas, magia y combate",
+    "description": "Minerales, estaciones, progresión y procesamiento RPG",
     "uuid": "589fba99-349a-4d4e-a067-75b71ce3b756",
     "version": [1, 0, 0],
-    "min_engine_version": [1, 21, 0]
+    "min_engine_version": [1, 26, 60]
   },
   "modules": [
     {

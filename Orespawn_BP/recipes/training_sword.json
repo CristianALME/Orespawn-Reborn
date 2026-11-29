@@ -1,0 +1,27 @@
+{
+    "format_version":  "1.20.10",
+    "minecraft:recipe_shaped":  {
+                                    "key":  {
+                                                "S":  {
+                                                          "item":  "minecraft:stick"
+                                                      },
+                                                "P":  {
+                                                          "tag":  "minecraft:planks"
+                                                      }
+                                            },
+                                    "description":  {
+                                                        "identifier":  "orespawn:training_sword"
+                                                    },
+                                    "pattern":  [
+                                                    " P ",
+                                                    " P ",
+                                                    " S "
+                                                ],
+                                    "result":  {
+                                                   "item":  "orespawn:training_sword"
+                                               },
+                                    "tags":  [
+                                                 "crafting_table"
+                                             ]
+                                }
+}

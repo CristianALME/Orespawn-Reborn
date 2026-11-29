@@ -249,7 +249,7 @@ const CUSTOM_MATERIALS = [
             elementalAffinity: ["lightning", "earth"]
         },
         uses: ["energy_shields", "counterattacks", "energy_storage"],
-        sources: ["bosses", "structures"],
+        sources: ["bosses"],
         processing: "arcane"
     },
     {
@@ -266,7 +266,7 @@ const CUSTOM_MATERIALS = [
             elementalAffinity: ["shadow", "chaos"]
         },
         uses: ["portals", "teleportation", "void_weapons"],
-        sources: ["dimensions", "bosses"],
+        sources: ["bosses"],
         processing: "arcane"
     },
 
@@ -288,7 +288,7 @@ const CUSTOM_MATERIALS = [
             elementalAffinity: ["chaos", "fire"]
         },
         uses: ["mythic_weapons", "mythic_armor", "chaos_artifacts"],
-        sources: ["bosses", "dimensions"],
+        sources: ["bosses"],
         processing: "legendary"
     }
 ];

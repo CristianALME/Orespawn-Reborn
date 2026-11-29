@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "orespawn:armor_station" },
+    "tags": ["crafting_table"],
+    "pattern": ["III", "LCL", "III"],
+    "key": {
+      "I": { "item": "minecraft:iron_ingot" },
+      "L": { "item": "minecraft:leather" },
+      "C": { "item": "minecraft:crafting_table" }
+    },
+    "result": { "item": "orespawn:armor_station" }
+  }
+}

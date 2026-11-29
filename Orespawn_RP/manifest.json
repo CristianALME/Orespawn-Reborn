@@ -3,10 +3,10 @@
   "format_version": 2,
   "header": {
     "name": "Orespawn Reborn RP",
-    "description": "Modelos, texturas, sonidos y animaciones",
+    "description": "Modelos, texturas e idiomas de Orespawn Reborn",
     "uuid": "c9f5346c-6613-42fb-b6f1-41f24f233b65",
     "version": [1, 0, 0],
-    "min_engine_version": [1, 21, 0]
+    "min_engine_version": [1, 26, 60]
   },
   "modules": [
     {
