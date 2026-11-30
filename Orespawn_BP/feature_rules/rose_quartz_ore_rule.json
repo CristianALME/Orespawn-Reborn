@@ -1,0 +1,42 @@
+
+{
+  "format_version": "1.13.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "orespawn:rose_quartz_ore_rule",
+      "places_feature": "orespawn:rose_quartz_ore_feature"
+    },
+    "conditions": {
+      "placement_pass": "underground_pass",
+      "minecraft:biome_filter": {
+        "any_of": [
+          {
+            "test": "has_biome_tag",
+            "operator": "==",
+            "value": "mountain"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "==",
+            "value": "forest"
+          }
+        ]
+      }
+    },
+    "distribution": {
+      "iterations": 12,
+      "x": {
+        "distribution": "uniform",
+        "extent": [0, 15]
+      },
+      "y": {
+        "distribution": "uniform",
+        "extent": [-16, 96]
+      },
+      "z": {
+        "distribution": "uniform",
+        "extent": [0, 15]
+      }
+    }
+  }
+}

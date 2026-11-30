@@ -1,4 +1,3 @@
-import { world } from "@minecraft/server";
 
 import { initializeCore } from "./systems/core.js";
 import { initializeProgression } from "./systems/progression.js";
@@ -8,21 +7,41 @@ import { initializeCombat } from "./systems/combat.js";
 import { initializeAttributeEffects } from "./systems/attributeEffects.js";
 import { initializeKillRewards } from "./systems/rewards.js";
 
-import { initializeRecipeDiscovery } from "./systems/recipeDiscovery.js";
+import { initializeCraftingStations } from "./systems/craftingStations.js";
+
+import { initializeMaterialCatalog } from "./systems/materialCatalog.js";
+import { initializeCustomMaterialCatalog } from "./systems/customMaterialCatalog.js";
+import { initializeProcessingCatalog } from "./systems/processingCatalog.js";
+import { initializeProduction } from "./systems/production.js";
+
+import { initializeSpecialMaterialSources } from "./systems/specialMaterialSources.js";
+import { initializeAlloyCatalog } from "./systems/alloyCatalog.js";
 
 // ======================================
-// ORESPAWN REBORN - INICIALIZACIÓN
+// MÓDULO 1 - RPG
 // ======================================
 
 initializeCore();
 initializeProgression();
 initializeAttributes();
-
 initializeCombat();
 initializeAttributeEffects();
+initializeSpecialMaterialSources();
 initializeKillRewards();
-
 initializeAdventurerBook();
 
-// MÓDULO 2
-initializeRecipeDiscovery();
+// ======================================
+// MÓDULO 2 - FABRICACIÓN Y MATERIALES
+// ======================================
+
+initializeMaterialCatalog();
+initializeCustomMaterialCatalog();
+initializeProcessingCatalog();
+
+initializeProduction();
+initializeCraftingStations();
+initializeAlloyCatalog();
+
+console.warn(
+    "[Orespawn Reborn] Todos los módulos han sido inicializados."
+);

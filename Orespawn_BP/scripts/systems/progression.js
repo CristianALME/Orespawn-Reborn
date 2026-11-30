@@ -26,7 +26,8 @@ export function initializeProgression() {
 
 
 export function getRequiredXP(level) {
-    return level * 100;
+    // A fixed threshold keeps the level-gated crafting chain reachable.
+    return 100;
 }
 
 export function addExperience(player, amount) {
@@ -34,9 +35,13 @@ export function addExperience(player, amount) {
     let xp = player.getDynamicProperty("or_xp") ?? 0;
     let points = player.getDynamicProperty("or_skill_points") ?? 0;
 
+    if (!Number.isFinite(amount) || amount <= 0 || level >= 100) {
+        return;
+    }
+
     xp += amount;
 
-    while (xp >= getRequiredXP(level)) {
+    while (xp >= getRequiredXP(level) && level < 100) {
         xp -= getRequiredXP(level);
         level++;
         points++;
@@ -45,6 +50,8 @@ export function addExperience(player, amount) {
             `§6¡HAS SUBIDO AL NIVEL ${level}! §e+1 punto de habilidad`
         );
     }
+
+    if (level >= 100) xp = 0;
 
     player.setDynamicProperty("or_level", level);
     player.setDynamicProperty("or_xp", xp);
