@@ -1,0 +1,30 @@
+{
+    "format_version":  "1.20.10",
+    "minecraft:recipe_shaped":  {
+                                    "key":  {
+                                                "S":  {
+                                                          "item":  "minecraft:stick"
+                                                      },
+                                                "M":  {
+                                                          "item":  "orespawn:rose_quartz"
+                                                      }
+                                            },
+                                    "description":  {
+                                                        "identifier":  "orespawn:rose_quartz_sword"
+                                                    },
+                                    "unlock": [
+                                        {"item": "orespawn:rose_quartz"}
+                                    ],
+                                    "pattern":  [
+                                                    " M ",
+                                                    " M ",
+                                                    " S "
+                                                ],
+                                    "result":  {
+                                                   "item":  "orespawn:rose_quartz_sword"
+                                               },
+                                    "tags":  [
+                                                 "crafting_table"
+                                             ]
+                                }
+}

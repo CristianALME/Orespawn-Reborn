@@ -51,7 +51,9 @@
     },
     "orespawn_adamantium_ore": {
       "textures": "textures/blocks/adamantium_ore"
+    },
+    "orespawn_fenixia_sanctuary": {
+      "textures": "textures/blocks/fenixia_sanctuary"
     }
   }
 }
-

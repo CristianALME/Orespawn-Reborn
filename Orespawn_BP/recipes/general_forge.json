@@ -3,6 +3,9 @@
   "minecraft:recipe_shaped": {
     "description": { "identifier": "orespawn:general_forge" },
     "tags": ["crafting_table"],
+    "unlock": [
+        {"item": "minecraft:cobblestone"}
+    ],
     "pattern": ["CCC", "CFC", "CCC"],
     "key": {
       "C": { "item": "minecraft:cobblestone" },

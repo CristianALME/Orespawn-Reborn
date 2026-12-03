@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "orespawn:alexandrite_sword",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.sword"
+      }
+    },
+    "components": {
+      "minecraft:durability": {
+        "max_durability": 600
+      },
+      "minecraft:enchantable": {
+        "slot": "sword",
+        "value": 5
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "orespawn:alexandrite_sword"
+        }
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:damage": 7,
+      "minecraft:hand_equipped": true
+    }
+  }
+}

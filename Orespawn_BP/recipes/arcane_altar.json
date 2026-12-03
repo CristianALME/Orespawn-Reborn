@@ -3,6 +3,9 @@
   "minecraft:recipe_shaped": {
     "description": { "identifier": "orespawn:arcane_altar" },
     "tags": ["crafting_table"],
+    "unlock": [
+        {"item": "minecraft:diamond"}
+    ],
     "pattern": ["DLD", "OEO", "DLD"],
     "key": {
       "D": { "item": "minecraft:diamond" },

@@ -12,6 +12,9 @@
                                     "description":  {
                                                         "identifier":  "orespawn:training_sword"
                                                     },
+                                    "unlock": [
+                                        {"item": "minecraft:oak_planks"}
+                                    ],
                                     "pattern":  [
                                                     " P ",
                                                     " P ",

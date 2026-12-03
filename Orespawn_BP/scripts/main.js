@@ -16,6 +16,7 @@ import { initializeProduction } from "./systems/production.js";
 
 import { initializeSpecialMaterialSources } from "./systems/specialMaterialSources.js";
 import { initializeAlloyCatalog } from "./systems/alloyCatalog.js";
+import { initializeFenixia } from "./systems/fenixia.js";
 
 // ======================================
 // MÓDULO 1 - RPG
@@ -29,6 +30,7 @@ initializeAttributeEffects();
 initializeSpecialMaterialSources();
 initializeKillRewards();
 initializeAdventurerBook();
+initializeFenixia();
 
 // ======================================
 // MÓDULO 2 - FABRICACIÓN Y MATERIALES

@@ -3,6 +3,9 @@
   "minecraft:recipe_shaped": {
     "description": { "identifier": "orespawn:weaponsmith_table" },
     "tags": ["crafting_table"],
+    "unlock": [
+        {"item": "minecraft:iron_ingot"}
+    ],
     "pattern": ["I I", "ISI", "I I"],
     "key": {
       "I": { "item": "minecraft:iron_ingot" },

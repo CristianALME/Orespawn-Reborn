@@ -1,0 +1,30 @@
+{
+    "format_version":  "1.20.10",
+    "minecraft:recipe_shaped":  {
+                                    "key":  {
+                                                "S":  {
+                                                          "item":  "minecraft:stick"
+                                                      },
+                                                "P":  {
+                                                          "item":  "orespawn:mithril_ingot"
+                                                      }
+                                            },
+                                    "description":  {
+                                                        "identifier":  "orespawn:mithril_sword"
+                                                    },
+                                    "unlock": [
+                                        {"item": "orespawn:mithril_ingot"}
+                                    ],
+                                    "pattern":  [
+                                                    " P ",
+                                                    " P ",
+                                                    " S "
+                                                ],
+                                    "result":  {
+                                                   "item":  "orespawn:mithril_sword"
+                                               },
+                                    "tags":  [
+                                                 "crafting_table"
+                                             ]
+                                }
+}

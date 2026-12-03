@@ -3,6 +3,9 @@
   "minecraft:recipe_shaped": {
     "description": { "identifier": "orespawn:armor_station" },
     "tags": ["crafting_table"],
+    "unlock": [
+        {"item": "minecraft:iron_ingot"}
+    ],
     "pattern": ["III", "LCL", "III"],
     "key": {
       "I": { "item": "minecraft:iron_ingot" },

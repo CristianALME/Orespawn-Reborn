@@ -1,0 +1,80 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "orespawn:fenixia",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "fenixia",
+          "mob"
+        ]
+      },
+      "minecraft:health": {
+        "value": 1200,
+        "max": 1200
+      },
+      "minecraft:collision_box": {
+        "width": 6,
+        "height": 4
+      },
+      "minecraft:scale": {
+        "value": 1
+      },
+      "minecraft:physics": {
+        "has_gravity": false
+      },
+      "minecraft:can_fly": {},
+      "minecraft:movement": {
+        "value": 0.28
+      },
+      "minecraft:movement.generic": {},
+      "minecraft:navigation.fly": {
+        "can_path_over_water": true,
+        "can_pass_doors": true,
+        "can_open_doors": false,
+        "avoid_water": false
+      },
+      "minecraft:fire_immune": {},
+      "minecraft:attack": {
+        "damage": 18
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/entities/fenixia.json"
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 1
+      },
+      "minecraft:behavior.melee_attack": {
+        "priority": 2,
+        "speed_multiplier": 1.15,
+        "track_target": true
+      },
+      "minecraft:behavior.random_fly": {
+        "priority": 6
+      }
+    },
+    "component_groups": {
+      "orespawn:phase_two": {
+        "minecraft:attack": {
+          "damage": 26
+        },
+        "minecraft:movement": {
+          "value": 0.42
+        }
+      }
+    },
+    "events": {
+      "orespawn:enter_phase_two": {
+        "add": {
+          "component_groups": [
+            "orespawn:phase_two"
+          ]
+        }
+      }
+    }
+  }
+}

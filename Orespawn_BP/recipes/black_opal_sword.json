@@ -1,0 +1,30 @@
+{
+    "format_version":  "1.20.10",
+    "minecraft:recipe_shaped":  {
+                                    "key":  {
+                                                "S":  {
+                                                          "item":  "minecraft:stick"
+                                                      },
+                                                "M":  {
+                                                          "item":  "orespawn:black_opal"
+                                                      }
+                                            },
+                                    "description":  {
+                                                        "identifier":  "orespawn:black_opal_sword"
+                                                    },
+                                    "unlock": [
+                                        {"item": "orespawn:black_opal"}
+                                    ],
+                                    "pattern":  [
+                                                    " M ",
+                                                    " M ",
+                                                    " S "
+                                                ],
+                                    "result":  {
+                                                   "item":  "orespawn:black_opal_sword"
+                                               },
+                                    "tags":  [
+                                                 "crafting_table"
+                                             ]
+                                }
+}

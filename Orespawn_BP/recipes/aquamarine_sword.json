@@ -1,0 +1,30 @@
+{
+    "format_version":  "1.20.10",
+    "minecraft:recipe_shaped":  {
+                                    "key":  {
+                                                "S":  {
+                                                          "item":  "minecraft:stick"
+                                                      },
+                                                "M":  {
+                                                          "item":  "orespawn:aquamarine"
+                                                      }
+                                            },
+                                    "description":  {
+                                                        "identifier":  "orespawn:aquamarine_sword"
+                                                    },
+                                    "unlock": [
+                                        {"item": "orespawn:aquamarine"}
+                                    ],
+                                    "pattern":  [
+                                                    " M ",
+                                                    " M ",
+                                                    " S "
+                                                ],
+                                    "result":  {
+                                                   "item":  "orespawn:aquamarine_sword"
+                                               },
+                                    "tags":  [
+                                                 "crafting_table"
+                                             ]
+                                }
+}
