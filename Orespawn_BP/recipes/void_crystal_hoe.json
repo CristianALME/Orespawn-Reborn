@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "orespawn:void_crystal_hoe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PP ",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "P": {
+        "item": "orespawn:void_crystal"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "orespawn:void_crystal"
+      }
+    ],
+    "result": {
+      "item": "orespawn:void_crystal_hoe",
+      "count": 1
+    }
+  }
+}

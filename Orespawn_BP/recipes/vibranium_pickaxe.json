@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "orespawn:vibranium_pickaxe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PPP",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "P": {
+        "item": "orespawn:vibranium_ingot"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "orespawn:vibranium_ingot"
+      }
+    ],
+    "result": {
+      "item": "orespawn:vibranium_pickaxe",
+      "count": 1
+    }
+  }
+}

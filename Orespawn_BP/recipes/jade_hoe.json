@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "orespawn:jade_hoe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PP ",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "P": {
+        "item": "orespawn:jade"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "orespawn:jade"
+      }
+    ],
+    "result": {
+      "item": "orespawn:jade_hoe",
+      "count": 1
+    }
+  }
+}

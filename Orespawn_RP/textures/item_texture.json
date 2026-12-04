@@ -142,6 +142,186 @@
     },
     "orespawn:fenixia_summoning_sigil": {
       "textures": "textures/items/fenixia_summoning_sigil"
+    },
+    "orespawn:rose_quartz_pickaxe": {
+      "textures": "textures/items/pickaxe/rose_quartz_pickaxe"
+    },
+    "orespawn:fluorite_pickaxe": {
+      "textures": "textures/items/pickaxe/fluorite_pickaxe"
+    },
+    "orespawn:malachite_pickaxe": {
+      "textures": "textures/items/pickaxe/malachite_pickaxe"
+    },
+    "orespawn:jade_pickaxe": {
+      "textures": "textures/items/pickaxe/jade_pickaxe"
+    },
+    "orespawn:topaz_pickaxe": {
+      "textures": "textures/items/pickaxe/topaz_pickaxe"
+    },
+    "orespawn:sapphire_pickaxe": {
+      "textures": "textures/items/pickaxe/sapphire_pickaxe"
+    },
+    "orespawn:ruby_pickaxe": {
+      "textures": "textures/items/pickaxe/ruby_pickaxe"
+    },
+    "orespawn:aquamarine_pickaxe": {
+      "textures": "textures/items/pickaxe/aquamarine_pickaxe"
+    },
+    "orespawn:alexandrite_pickaxe": {
+      "textures": "textures/items/pickaxe/alexandrite_pickaxe"
+    },
+    "orespawn:black_opal_pickaxe": {
+      "textures": "textures/items/pickaxe/black_opal_pickaxe"
+    },
+    "orespawn:mithril_pickaxe": {
+      "textures": "textures/items/pickaxe/mithril_pickaxe"
+    },
+    "orespawn:adamantium_pickaxe": {
+      "textures": "textures/items/pickaxe/adamantium_pickaxe"
+    },
+    "orespawn:vibranium_pickaxe": {
+      "textures": "textures/items/pickaxe/vibranium_pickaxe"
+    },
+    "orespawn:void_pickaxe": {
+      "textures": "textures/items/pickaxe/void_crystal_pickaxe"
+    },
+    "orespawn:chaos_pickaxe": {
+      "textures": "textures/items/pickaxe/chaos_pickaxe"
+    },
+    "orespawn:rose_quartz_axe": {
+      "textures": "textures/items/axe/rose_quartz_axe"
+    },
+    "orespawn:fluorite_axe": {
+      "textures": "textures/items/axe/fluorite_axe"
+    },
+    "orespawn:malachite_axe": {
+      "textures": "textures/items/axe/malachite_axe"
+    },
+    "orespawn:jade_axe": {
+      "textures": "textures/items/axe/jade_axe"
+    },
+    "orespawn:topaz_axe": {
+      "textures": "textures/items/axe/topaz_axe"
+    },
+    "orespawn:sapphire_axe": {
+      "textures": "textures/items/axe/sapphire_axe"
+    },
+    "orespawn:ruby_axe": {
+      "textures": "textures/items/axe/ruby_axe"
+    },
+    "orespawn:aquamarine_axe": {
+      "textures": "textures/items/axe/aquamarine_axe"
+    },
+    "orespawn:alexandrite_axe": {
+      "textures": "textures/items/axe/alexandrite_axe"
+    },
+    "orespawn:black_opal_axe": {
+      "textures": "textures/items/axe/black_opal_axe"
+    },
+    "orespawn:mithril_axe": {
+      "textures": "textures/items/axe/mithril_axe"
+    },
+    "orespawn:adamantium_axe": {
+      "textures": "textures/items/axe/adamantium_axe"
+    },
+    "orespawn:vibranium_axe": {
+      "textures": "textures/items/axe/vibranium_axe"
+    },
+    "orespawn:void_crystal_axe": {
+      "textures": "textures/items/axe/void_crystal_axe"
+    },
+    "orespawn:chaos_axe": {
+      "textures": "textures/items/axe/chaos_axe"
+    },
+    "orespawn:rose_quartz_shovel": {
+      "textures": "textures/items/shovel/rose_quartz_shovel"
+    },
+    "orespawn:fluorite_shovel": {
+      "textures": "textures/items/shovel/fluorite_shovel"
+    },
+    "orespawn:malachite_shovel": {
+      "textures": "textures/items/shovel/malachite_shovel"
+    },
+    "orespawn:jade_shovel": {
+      "textures": "textures/items/shovel/jade_shovel"
+    },
+    "orespawn:topaz_shovel": {
+      "textures": "textures/items/shovel/topaz_shovel"
+    },
+    "orespawn:sapphire_shovel": {
+      "textures": "textures/items/shovel/sapphire_shovel"
+    },
+    "orespawn:ruby_shovel": {
+      "textures": "textures/items/shovel/ruby_shovel"
+    },
+    "orespawn:aquamarine_shovel": {
+      "textures": "textures/items/shovel/aquamarine_shovel"
+    },
+    "orespawn:alexandrite_shovel": {
+      "textures": "textures/items/shovel/alexandrite_shovel"
+    },
+    "orespawn:black_opal_shovel": {
+      "textures": "textures/items/shovel/black_opal_shovel"
+    },
+    "orespawn:mithril_shovel": {
+      "textures": "textures/items/shovel/mithril_shovel"
+    },
+    "orespawn:adamantium_shovel": {
+      "textures": "textures/items/shovel/adamantium_shovel"
+    },
+    "orespawn:vibranium_shovel": {
+      "textures": "textures/items/shovel/vibranium_shovel"
+    },
+    "orespawn:void_crystal_shovel": {
+      "textures": "textures/items/shovel/void_crystal_shovel"
+    },
+    "orespawn:chaos_shovel": {
+      "textures": "textures/items/shovel/chaos_shovel"
+    },
+    "orespawn:rose_quartz_hoe": {
+      "textures": "textures/items/hoe/rose_quartz_hoe"
+    },
+    "orespawn:fluorite_hoe": {
+      "textures": "textures/items/hoe/fluorite_hoe"
+    },
+    "orespawn:malachite_hoe": {
+      "textures": "textures/items/hoe/malachite_hoe"
+    },
+    "orespawn:jade_hoe": {
+      "textures": "textures/items/hoe/jade_hoe"
+    },
+    "orespawn:topaz_hoe": {
+      "textures": "textures/items/hoe/topaz_hoe"
+    },
+    "orespawn:sapphire_hoe": {
+      "textures": "textures/items/hoe/sapphire_hoe"
+    },
+    "orespawn:ruby_hoe": {
+      "textures": "textures/items/hoe/ruby_hoe"
+    },
+    "orespawn:aquamarine_hoe": {
+      "textures": "textures/items/hoe/aquamarine_hoe"
+    },
+    "orespawn:alexandrite_hoe": {
+      "textures": "textures/items/hoe/alexandrite_hoe"
+    },
+    "orespawn:black_opal_hoe": {
+      "textures": "textures/items/hoe/black_opal_hoe"
+    },
+    "orespawn:mithril_hoe": {
+      "textures": "textures/items/hoe/mithril_hoe"
+    },
+    "orespawn:adamantium_hoe": {
+      "textures": "textures/items/hoe/adamantium_hoe"
+    },
+    "orespawn:vibranium_hoe": {
+      "textures": "textures/items/hoe/vibranium_hoe"
+    },
+    "orespawn:void_crystal_hoe": {
+      "textures": "textures/items/hoe/void_crystal_hoe"
+    },
+    "orespawn:chaos_hoe": {
+      "textures": "textures/items/hoe/chaos_hoe"
     }
   }
 }

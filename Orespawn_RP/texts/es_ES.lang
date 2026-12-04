@@ -131,3 +131,5 @@ entity.orespawn:fenixia.name=Fénixia
 item.orespawn:wings_of_fenixia.name=Alas de Fénixia
 item.orespawn:fenixia_summoning_sigil.name=Sello de invocación de Fénixia
 tile.orespawn:fenixia_sanctuary.name=Santuario de Fénixia
+orespawn:itemGroup.name.ores=Minerales de Orespawn
+orespawn:itemGroup.name.minerals=Gemas, lingotes y aleaciones

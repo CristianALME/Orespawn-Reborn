@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "orespawn:fluorite_axe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " PP",
+      " SP",
+      " S "
+    ],
+    "key": {
+      "P": {
+        "item": "orespawn:fluorite"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "orespawn:fluorite"
+      }
+    ],
+    "result": {
+      "item": "orespawn:fluorite_axe",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "orespawn:chaos_hoe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PP ",
+      " S ",
+      " S "
+    ],
+    "key": {
+      "P": {
+        "item": "orespawn:chaos"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "orespawn:chaos"
+      }
+    ],
+    "result": {
+      "item": "orespawn:chaos_hoe",
+      "count": 1
+    }
+  }
+}

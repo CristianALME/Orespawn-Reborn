@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "orespawn:rose_quartz_axe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " PP",
+      " SP",
+      " S "
+    ],
+    "key": {
+      "P": {
+        "item": "orespawn:rose_quartz"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "orespawn:rose_quartz"
+      }
+    ],
+    "result": {
+      "item": "orespawn:rose_quartz_axe",
+      "count": 1
+    }
+  }
+}

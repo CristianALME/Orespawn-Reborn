@@ -1,0 +1,96 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:crafting_items_catalog": {
+    "categories": [
+      {
+        "category_name": "equipment",
+        "groups": [
+          {
+            "group_identifier": {
+              "name": "minecraft:itemGroup.name.pickaxe"
+            },
+            "items": [
+              "orespawn:rose_quartz_pickaxe",
+              "orespawn:fluorite_pickaxe",
+              "orespawn:malachite_pickaxe",
+              "orespawn:jade_pickaxe",
+              "orespawn:topaz_pickaxe",
+              "orespawn:sapphire_pickaxe",
+              "orespawn:ruby_pickaxe",
+              "orespawn:aquamarine_pickaxe",
+              "orespawn:alexandrite_pickaxe",
+              "orespawn:black_opal_pickaxe",
+              "orespawn:mithril_pickaxe",
+              "orespawn:adamantium_pickaxe",
+              "orespawn:vibranium_pickaxe",
+              "orespawn:void_pickaxe",
+              "orespawn:chaos_pickaxe"
+            ]
+          }
+        ]
+      },
+      {
+        "category_name": "nature",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "orespawn:rose_quartz_ore",
+              "name": "orespawn:itemGroup.name.ores"
+            },
+            "items": [
+              "orespawn:rose_quartz_ore",
+              "orespawn:fluorite_ore",
+              "orespawn:malachite_ore",
+              "orespawn:jade_ore",
+              "orespawn:topaz_ore",
+              "orespawn:mithril_ore",
+              "orespawn:sapphire_ore",
+              "orespawn:ruby_ore",
+              "orespawn:aquamarine_ore",
+              "orespawn:alexandrite_ore",
+              "orespawn:black_opal_ore",
+              "orespawn:adamantium_ore"
+            ]
+          }
+        ]
+      },
+      {
+        "category_name": "items",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "orespawn:rose_quartz",
+              "name": "orespawn:itemGroup.name.minerals"
+            },
+            "items": [
+              "orespawn:rose_quartz",
+              "orespawn:fluorite",
+              "orespawn:malachite",
+              "orespawn:jade",
+              "orespawn:topaz",
+              "orespawn:sapphire",
+              "orespawn:ruby",
+              "orespawn:aquamarine",
+              "orespawn:alexandrite",
+              "orespawn:black_opal",
+              "orespawn:raw_mithril",
+              "orespawn:mithril_ingot",
+              "orespawn:raw_adamantium",
+              "orespawn:adamantium_ingot",
+              "orespawn:vibranium_ingot",
+              "orespawn:void_crystal",
+              "orespawn:chaos_material",
+              "orespawn:reinforced_steel",
+              "orespawn:reinforced_mithril",
+              "orespawn:jade_alloy",
+              "orespawn:arcane_alloy",
+              "orespawn:composite_adamantium",
+              "orespawn:void_metal",
+              "orespawn:chaos_alloy"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
