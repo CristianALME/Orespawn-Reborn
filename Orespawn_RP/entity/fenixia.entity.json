@@ -1,32 +1,32 @@
-{
-  "format_version": "1.10.0",
-  "minecraft:client_entity": {
-    "description": {
-      "identifier": "orespawn:fenixia",
-      "materials": {
-        "default": "entity_alphatest"
-      },
-      "textures": {
-        "default": "textures/entity/fenixia"
-      },
-      "geometry": {
-        "default": "geometry.orespawn.fenixia"
-      },
-      "animations": {
-        "flap": "animation.orespawn.fenixia.flap"
-      },
-      "scripts": {
-        "animate": [
-          "flap"
-        ]
-      },
-      "render_controllers": [
-        "controller.render.orespawn.fenixia"
-      ],
-      "spawn_egg": {
-        "base_color": "#481A26",
-        "overlay_color": "#FF8A28"
-      }
-    }
-  }
+﻿{
+    "format_version":  "1.10.0",
+    "minecraft:client_entity":  {
+                                    "description":  {
+                                                        "identifier":  "orespawn:fenixia",
+                                                        "materials":  {
+                                                                          "default":  "entity_alphatest"
+                                                                      },
+                                                        "textures":  {
+                                                                         "default":  "textures/entity/fenixia"
+                                                                     },
+                                                        "geometry":  {
+                                                                         "default":  "geometry.butterfly"
+                                                                     },
+                                                        "animations":  {
+                                                                           "flap":  "animation.butter_fly.move"
+                                                                       },
+                                                        "scripts":  {
+                                                                        "animate":  [
+                                                                                        "flap"
+                                                                                    ]
+                                                                    },
+                                                        "render_controllers":  [
+                                                                                   "controller.render.orespawn.fenixia"
+                                                                               ],
+                                                        "spawn_egg":  {
+                                                                          "base_color":  "#481A26",
+                                                                          "overlay_color":  "#FF8A28"
+                                                                      }
+                                                    }
+                                }
 }

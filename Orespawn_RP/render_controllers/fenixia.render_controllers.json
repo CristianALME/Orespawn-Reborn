@@ -1,15 +1,16 @@
-{
-  "render_controllers": {
-    "controller.render.orespawn.fenixia": {
-      "geometry": "Geometry.default",
-      "materials": [
-        {
-          "*": "Material.default"
-        }
-      ],
-      "textures": [
-        "Texture.default"
-      ]
-    }
-  }
+﻿{
+    "render_controllers":  {
+                               "controller.render.orespawn.fenixia":  {
+                                                                          "geometry":  "Geometry.default",
+                                                                          "materials":  [
+                                                                                            {
+                                                                                                "*":  "Material.default"
+                                                                                            }
+                                                                                        ],
+                                                                          "textures":  [
+                                                                                           "Texture.default"
+                                                                                       ]
+                                                                      }
+                           },
+    "format_version":  "1.8.0"
 }
