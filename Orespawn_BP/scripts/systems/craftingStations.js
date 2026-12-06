@@ -17,12 +17,28 @@ export function initializeCraftingStations() {
                     const player = interaction.player;
                     if (!player) return;
 
-                    const stationId = componentParameters?.params?.station;
-                    const stationName = STATIONS[stationId];
+                    const params = componentParameters?.params;
+
+                    const stationValue =
+                        params &&
+                        typeof params === "object" &&
+                        "station" in params
+                            ? params.station
+                            : undefined;
+
+                    const stationId =
+                        typeof stationValue === "string" &&
+                        Object.prototype.hasOwnProperty.call(STATIONS, stationValue)
+                            ? stationValue
+                            : undefined;
+
+                    const stationName = stationId
+                        ? STATIONS[stationId]
+                        : undefined;
 
                     if (!stationName) {
                         console.warn(
-                            `[Orespawn Reborn] Estación no registrada: ${stationId}`
+                            `[Orespawn Reborn] Estación no registrada: ${stationValue}`
                         );
                         return;
                     }

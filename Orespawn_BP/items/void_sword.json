@@ -10,7 +10,7 @@
     },
     "components": {
       "minecraft:durability": {
-        "max_durability": 1100
+        "max_durability": 2800
       },
       "minecraft:enchantable": {
         "slot": "sword",
@@ -22,7 +22,7 @@
         }
       },
       "minecraft:max_stack_size": 1,
-      "minecraft:damage": 8,
+      "minecraft:damage": 16,
       "minecraft:hand_equipped": true
     }
   }

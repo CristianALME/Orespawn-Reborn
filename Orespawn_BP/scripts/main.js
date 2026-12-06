@@ -17,6 +17,8 @@ import { initializeProduction } from "./systems/production.js";
 import { initializeSpecialMaterialSources } from "./systems/specialMaterialSources.js";
 import { initializeAlloyCatalog } from "./systems/alloyCatalog.js";
 import { initializeFenixia } from "./systems/fenixia.js";
+import { initializeWeaponAbilities } from "./systems/weaponAbilities.js";
+import { initializeRubyKillHistory } from "./systems/rubyKillHistory.js";
 
 // ======================================
 // MÓDULO 1 - RPG
@@ -31,6 +33,8 @@ initializeSpecialMaterialSources();
 initializeKillRewards();
 initializeAdventurerBook();
 initializeFenixia();
+initializeWeaponAbilities();
+initializeRubyKillHistory();
 
 // ======================================
 // MÓDULO 2 - FABRICACIÓN Y MATERIALES

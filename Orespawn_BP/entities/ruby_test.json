@@ -1,0 +1,86 @@
+﻿{
+    "format_version":  "1.21.90",
+    "minecraft:entity":  {
+                             "description":  {
+                                                 "identifier":  "orespawn:ruby_test",
+                                                 "is_spawnable":  false,
+                                                 "is_summonable":  true
+                                             },
+                             "components":  {
+                                                "minecraft:type_family":  {
+                                                                              "family":  [
+                                                                                             "fenixia",
+                                                                                             "mob"
+                                                                                         ]
+                                                                          },
+                                                "minecraft:health":  {
+                                                                         "value":  1200,
+                                                                         "max":  1200
+                                                                     },
+                                                "minecraft:collision_box":  {
+                                                                                "width":  1.25,
+                                                                                "height":  1
+                                                                            },
+                                                "minecraft:scale":  {
+                                                                        "value":  4
+                                                                    },
+                                                "minecraft:physics":  {
+                                                                          "has_gravity":  false
+                                                                      },
+                                                "minecraft:can_fly":  {
+
+                                                                      },
+                                                "minecraft:movement":  {
+                                                                           "value":  0.28
+                                                                       },
+                                                "minecraft:navigation.fly":  {
+                                                                                 "can_path_over_water":  true,
+                                                                                 "can_pass_doors":  true,
+                                                                                 "can_open_doors":  false,
+                                                                                 "avoid_water":  false
+                                                                             },
+                                                "minecraft:fire_immune":  {
+
+                                                                          },
+                                                "minecraft:attack":  {
+                                                                         "damage":  18
+                                                                     },
+                                                "minecraft:loot":  {
+                                                                       "table":  "loot_tables/entities/fenixia.json"
+                                                                   },
+                                                "minecraft:movement.fly":  {
+
+                                                                           },
+                                                "minecraft:flying_speed":  {
+                                                                               "value":  0.08
+                                                                           },
+                                                "minecraft:knockback_resistance":  {
+                                                                                       "value":  1
+                                                                                   },
+                                                "minecraft:boss":  {
+                                                                       "name":  "Fénixia",
+                                                                       "hud_range":  64,
+                                                                       "should_darken_sky":  false
+                                                                   }
+                                            },
+                             "component_groups":  {
+                                                      "orespawn:phase_two":  {
+                                                                                 "minecraft:attack":  {
+                                                                                                          "damage":  26
+                                                                                                      },
+                                                                                 "minecraft:movement":  {
+                                                                                                            "value":  0.42
+                                                                                                        }
+                                                                             }
+                                                  },
+                             "events":  {
+                                            "orespawn:enter_phase_two":  {
+                                                                             "add":  {
+                                                                                         "component_groups":  [
+                                                                                                                  "orespawn:phase_two"
+                                                                                                              ]
+                                                                                     }
+                                                                         }
+                                        }
+                         }
+}

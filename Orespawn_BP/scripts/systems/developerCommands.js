@@ -3,7 +3,8 @@ import {
     CommandPermissionLevel,
     CustomCommandParamType,
     CustomCommandStatus,
-    system
+    system,
+    Player
 } from "@minecraft/server";
 
 // ======================================
@@ -33,19 +34,23 @@ export function initializeDeveloperCommands() {
 
             (origin, args) => {
 
-                // Los parámetros llegan dentro de un array.
                 const targetLevel = args[0];
 
-                const player = origin.initiator ?? origin.sourceEntity;
+                const playerEntity = origin.initiator ?? origin.sourceEntity;
 
-                if (!player || player.typeId !== "minecraft:player") {
+                // Comprobamos que el origen sea realmente un jugador.
+                if (!(playerEntity instanceof Player)) {
                     return {
                         status: CustomCommandStatus.Failure,
                         message: "Este comando solo puede utilizarse desde un jugador."
                     };
                 }
 
+                const player = playerEntity;
+
+                // Validamos el nivel solicitado.
                 if (
+                    typeof targetLevel !== "number" ||
                     !Number.isInteger(targetLevel) ||
                     targetLevel < 1 ||
                     targetLevel > MAX_LEVEL
@@ -58,11 +63,24 @@ export function initializeDeveloperCommands() {
 
                 system.run(() => {
 
+                    const levelValue =
+                        player.getDynamicProperty("or_level");
+
+                    const pointsValue =
+                        player.getDynamicProperty("or_skill_points");
+
+                    // Las propiedades dinámicas pueden contener distintos tipos.
                     const currentLevel =
-                        player.getDynamicProperty("or_level") ?? 1;
+                        typeof levelValue === "number" &&
+                        Number.isFinite(levelValue)
+                            ? levelValue
+                            : 1;
 
                     const currentPoints =
-                        player.getDynamicProperty("or_skill_points") ?? 0;
+                        typeof pointsValue === "number" &&
+                        Number.isFinite(pointsValue)
+                            ? pointsValue
+                            : 0;
 
                     // Evita bajar de nivel o repetir una subida.
                     if (targetLevel <= currentLevel) {
