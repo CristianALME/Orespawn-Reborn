@@ -1,17 +1,42 @@
-# Archivos temporales
+﻿# ==============================
+# SISTEMA OPERATIVO
+# ==============================
 .DS_Store
 Thumbs.db
-*.log
+Desktop.ini
 
-# Dependencias
+# ==============================
+# DEPENDENCIAS
+# ==============================
 node_modules/
 
-# Paquetes exportados
+# ==============================
+# ARCHIVOS TEMPORALES
+# ==============================
+*.log
+*.tmp
+*.bak
+*.temp
+
+# ==============================
+# COPIAS DE SEGURIDAD
+# ==============================
+backups/
+
+# ==============================
+# PAQUETES EXPORTADOS
+# ==============================
 *.mcaddon
 *.mcpack
-
-# Copias comprimidas
 *.zip
 
-# Carpetas de compilación
+# ==============================
+# COMPILACIONES Y EXPORTACIONES
+# ==============================
 builds/
+out/
+
+# ==============================
+# EDITOR
+# ==============================
+.vscode/

@@ -1,0 +1,30 @@
+﻿{
+	"format_version" : "1.10.0",
+	"animation_controllers" : {
+		"controller.animation.ruby_creeper.head" : {
+			"initial_state" : "default",
+			"states" : {
+				"default" : {
+					"animations" : [ "creeper_head" ]
+				}
+			}
+		},
+		"controller.animation.ruby_creeper.legs" : {
+			"initial_state" : "default",
+			"states" : {
+				"default" : {
+					"animations" : [ "creeper_legs" ]
+				}
+			}
+		},
+		"controller.animation.ruby_creeper.swelling" : {
+			"initial_state" : "default",
+			"states" : {
+				"default" : {
+					"animations" : [ "creeper_swelling" ]
+				}
+			}
+		}
+	}
+}
+
