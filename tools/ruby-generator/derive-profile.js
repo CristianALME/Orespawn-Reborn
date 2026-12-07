@@ -7,7 +7,6 @@ const path = require("node:path");
 const SOURCES = require("./config/sources");
 const { readJsonc } = require("./engine/jsoncReader");
 
-const PROJECT_ROOT = SOURCES.project.root;
 const VANILLA_ROOT = path.join(
     SOURCES.vanilla.root,
     SOURCES.vanilla.behaviorPack
@@ -16,17 +15,46 @@ const VANILLA_ROOT = path.join(
 const RUBY_ROOT = SOURCES.project.behaviorPack;
 const PROFILE_DIR = path.join(__dirname, "profiles");
 
-const CONFIG = {
-    id: "ruby_zombie",
-    name: "Ruby Zombie",
-    vanillaFile: path.join(VANILLA_ROOT, "entities", "zombie.json"),
-    rubyFile: path.join(RUBY_ROOT, "entities", "ruby_zombie.json"),
-    outputFile: path.join(PROFILE_DIR, "ruby_zombie.js"),
-    source: {
-        behaviorEntity: "zombie.json",
-        clientEntity: "zombie.entity.json"
+const PROFILES = {
+    ruby_zombie: {
+        id: "ruby_zombie",
+        name: "Ruby Zombie",
+        vanillaFile: path.join(
+            VANILLA_ROOT,
+            "entities",
+            "zombie.json"
+        ),
+        rubyFile: path.join(
+            RUBY_ROOT,
+            "entities",
+            "ruby_zombie.json"
+        ),
+        source: {
+            behaviorEntity: "zombie.json",
+            clientEntity: "zombie.entity.json"
+        },
+        identifier: "orespawn:ruby_zombie_generated"
     },
-    identifier: "orespawn:ruby_zombie_generated"
+
+    ruby_creeper: {
+        id: "ruby_creeper",
+        name: "Ruby Creeper",
+        vanillaFile: path.join(
+            VANILLA_ROOT,
+            "entities",
+            "creeper.json"
+        ),
+        rubyFile: path.join(
+            RUBY_ROOT,
+            "entities",
+            "ruby_creeper.json"
+        ),
+        source: {
+            behaviorEntity: "creeper.json",
+            clientEntity: "creeper.entity.json"
+        },
+        identifier: "orespawn:ruby_creeper_generated"
+    }
 };
 
 function isObject(value) {
@@ -113,39 +141,85 @@ function createPatches(original, modified, currentPath = []) {
 }
 
 function main() {
+    const profileId = process.argv[2];
+
+    if (!profileId || profileId === "--help") {
+        console.log("===== ORESPAWN PROFILE DERIVER =====");
+        console.log("");
+        console.log("Uso:");
+        console.log(
+            "  node tools/ruby-generator/derive-profile.js <perfil>"
+        );
+        console.log("");
+        console.log("Perfiles disponibles:");
+
+        for (const profile of Object.values(PROFILES)) {
+            console.log(`  ${profile.id} - ${profile.name}`);
+        }
+
+        return;
+    }
+
+    const config = PROFILES[profileId];
+
+    if (!config) {
+        throw new Error(
+            `Perfil desconocido: ${profileId}`
+        );
+    }
+
     console.log("===== ORESPAWN PROFILE DERIVER =====");
 
-    if (!fs.existsSync(CONFIG.vanillaFile)) {
+    if (!fs.existsSync(config.vanillaFile)) {
         throw new Error(
-            `No existe la entidad vanilla: ${CONFIG.vanillaFile}`
+            `No existe la entidad vanilla: ${config.vanillaFile}`
         );
     }
 
-    if (!fs.existsSync(CONFIG.rubyFile)) {
+    if (!fs.existsSync(config.rubyFile)) {
         throw new Error(
-            `No existe la entidad Ruby: ${CONFIG.rubyFile}`
+            `No existe la entidad Ruby: ${config.rubyFile}`
         );
     }
 
-    const vanilla = readJsonc(CONFIG.vanillaFile);
-    const ruby = readJsonc(CONFIG.rubyFile);
+    const vanilla = readJsonc(config.vanillaFile);
+    const ruby = readJsonc(config.rubyFile);
 
     if (
         !vanilla["minecraft:entity"] ||
         !ruby["minecraft:entity"]
     ) {
-        throw new Error("Documento de entidad no válido.");
+        throw new Error(
+            "Documento de entidad no válido."
+        );
+    }
+
+    const vanillaIdentifier =
+        vanilla["minecraft:entity"].description?.identifier;
+
+    const rubyIdentifier =
+        ruby["minecraft:entity"].description?.identifier;
+
+    if (!vanillaIdentifier || !rubyIdentifier) {
+        throw new Error(
+            "No se encontró el identificador de alguna entidad."
+        );
     }
 
     const patches = createPatches(vanilla, ruby);
 
     const profile = {
-        id: CONFIG.id,
-        name: CONFIG.name,
-        source: CONFIG.source,
-        identifier: CONFIG.identifier,
+        id: config.id,
+        name: config.name,
+        source: config.source,
+        identifier: config.identifier,
         patches
     };
+
+    const outputFile = path.join(
+        PROFILE_DIR,
+        `${config.id}.js`
+    );
 
     fs.mkdirSync(PROFILE_DIR, { recursive: true });
 
@@ -153,17 +227,21 @@ function main() {
         '"use strict";',
         "",
         "// Perfil generado automáticamente desde las diferencias vanilla/Ruby.",
+        `// Entidad vanilla: ${vanillaIdentifier}`,
+        `// Entidad Ruby: ${rubyIdentifier}`,
         "// No modificar las entidades originales.",
         "",
         `module.exports = ${JSON.stringify(profile, null, 4)};`,
         ""
     ].join("\n");
 
-    fs.writeFileSync(CONFIG.outputFile, content, "utf8");
+    fs.writeFileSync(outputFile, content, "utf8");
 
-    console.log(`Perfil: ${CONFIG.name}`);
+    console.log(`Perfil: ${config.name}`);
+    console.log(`Entidad vanilla: ${vanillaIdentifier}`);
+    console.log(`Entidad Ruby: ${rubyIdentifier}`);
     console.log(`Parches detectados: ${patches.length}`);
-    console.log(`Archivo: ${CONFIG.outputFile}`);
+    console.log(`Archivo: ${outputFile}`);
     console.log("===== GENERACIÓN COMPLETADA =====");
 }
 
