@@ -11,38 +11,14 @@
     "components": {
       "minecraft:ambient_sound_interval": {
         "event_name": "ambient",
-        "event_names": [
-          {
-            "condition": "query.anger_level(this) >= 80",
-            "event_name": "angry"
-          },
-          {
-            "condition": "query.anger_level(this) >= 40",
-            "event_name": "agitated"
-          }
-        ],
         "range": 4,
         "value": 2
       },
       "minecraft:attack": {
         "damage": 30
       },
-      "minecraft:behavior.dig": {
-        "duration": 5.5,
-        "idle_time": 60,
-        "vibration_is_disturbance": true,
-        "suspicion_is_disturbance": true,
-        "on_start": {
-          "event": "on_digging_event"
-        },
-        "priority": 1
-      },
       "minecraft:behavior.float": {
         "priority": 0
-      },
-      "minecraft:behavior.investigate_suspicious_location": {
-        "speed_multiplier": 0.7,
-        "priority": 5
       },
       "minecraft:behavior.melee_box_attack": {
         "melee_fov": 360,
@@ -59,17 +35,6 @@
       "minecraft:behavior.roar": {
         "duration": 4.2,
         "priority": 2
-      },
-      "minecraft:behavior.sniff": {
-        "duration": 4.16,
-        "sniffing_radius": 24,
-        "suspicion_radius_horizontal": 6,
-        "suspicion_radius_vertical": 20,
-        "cooldown_range": {
-          "min": 5,
-          "max": 10
-        },
-        "priority": 6
       },
       "minecraft:behavior.sonic_boom": {
         "duration": 3,
@@ -103,7 +68,7 @@
         "value": 500
       },
       "minecraft:heartbeat": {
-        "interval": "2.0 - math.clamp(query.anger_level / 80 * 1.5, 0, 1.5)"
+        "interval": 2.0
       },
       "minecraft:is_hidden_when_invisible": {},
       "minecraft:jump.static": {},
@@ -131,7 +96,6 @@
       "minecraft:preferred_path": {
         "max_fall_blocks": 20
       },
-      "minecraft:suspect_tracking": {},
       "minecraft:type_family": {
         "family": [
           "warden",
@@ -140,7 +104,6 @@
           "orespawn_ruby_ally"
         ]
       },
-      "minecraft:vibration_damper": {},
       "minecraft:behavior.nearest_attackable_target": {
         "priority": 2,
         "within_radius": 25,
