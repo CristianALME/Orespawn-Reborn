@@ -1,0 +1,262 @@
+{
+  "$schema": "ruby-combat-rules",
+  "description": "Catálogo de reglas de combate Ruby. Para añadir un mob nuevo, añade UNA entrada aquí con su grupo y su tipo de ataque. No toques ruby-auto-combat.js salvo que el mob necesite una regla nueva que no existe.",
+  "forbidden": {
+    "note": "Decisión del proyecto: no existe Ruby Wither, ni Ruby Ender Dragon, ni Ruby Fénixia. El script se niega a convertirlos.",
+    "refuse": [
+      "ruby_wither",
+      "ruby_ender_dragon",
+      "ruby_fenixia",
+      "wither",
+      "ender_dragon",
+      "fenixia"
+    ]
+  },
+  "groups": {
+    "group1": {
+      "description": "Hostiles naturales. SOLO cambio de target: se sustituye el filtro de todos los selectores (components, component_groups y events) por el de Zombie y se normaliza prioridad/radio/reselección. No se toca ataque, daño, proyectiles, animaciones ni movimiento.",
+      "mobs": {
+        "blaze": {
+          "attack": "ranged"
+        },
+        "breeze": {
+          "attack": "ranged"
+        },
+        "elder_guardian": {
+          "attack": "ranged"
+        },
+        "endermite": {
+          "attack": "melee"
+        },
+        "evocation_illager": {
+          "attack": "summon"
+        },
+        "ghast": {
+          "attack": "ranged"
+        },
+        "guardian": {
+          "attack": "ranged"
+        },
+        "hoglin": {
+          "attack": "melee"
+        },
+        "magma_cube": {
+          "attack": "contact",
+          "warning": "area_attack en los grupos slime_* ataca al jugador por contacto aunque el target esté filtrado; revisar a mano"
+        },
+        "phantom": {
+          "attack": "melee"
+        },
+        "pillager": {
+          "attack": "ranged"
+        },
+        "ravager": {
+          "attack": "melee"
+        },
+        "shulker": {
+          "attack": "ranged"
+        },
+        "silverfish": {
+          "attack": "melee"
+        },
+        "skeleton": {
+          "attack": "ranged",
+          "overrides": [
+            "flee_sun_priority_10"
+          ]
+        },
+        "slime": {
+          "attack": "contact",
+          "warning": "area_attack en los grupos slime_* ataca al jugador por contacto aunque el target esté filtrado; revisar a mano"
+        },
+        "vex": {
+          "attack": "melee"
+        },
+        "witch": {
+          "attack": "ranged"
+        },
+        "vindicator": {
+          "attack": "melee"
+        }
+      }
+    },
+    "group2": {
+      "description": "Pasivo-condicionales. PRIMERO agresión permanente, LUEGO target. Las reglas de cada especie están en species_rules.",
+      "mobs": {
+        "cave_spider": {
+          "attack": "melee",
+          "rules": [
+            "spider_permanent_aggression",
+            "cave_spider_keep_poison"
+          ]
+        },
+        "enderman": {
+          "attack": "melee",
+          "rules": [
+            "enderman_permanent_anger"
+          ]
+        },
+        "piglin": {
+          "attack": "melee_ranged",
+          "rules": [
+            "piglin_permanent_aggression"
+          ]
+        },
+        "piglin_brute": {
+          "attack": "melee",
+          "rules": [
+            "piglin_permanent_aggression"
+          ]
+        },
+        "spider": {
+          "attack": "melee",
+          "rules": [
+            "spider_permanent_aggression"
+          ]
+        }
+      }
+    },
+    "special": {
+      "description": "Casos únicos, con regla propia.",
+      "mobs": {
+        "creaking": {
+          "attack": "melee",
+          "rules": [
+            "creaking_add_target"
+          ],
+          "warning": "Salud 1 y sin inmunidad con /summon; el cuerpo a cuerpo solo vive en hostile_unobserved, se congela mientras su objetivo lo mira. Probar en juego."
+        },
+        "warden": {
+          "attack": "melee_sonic",
+          "note": "Único jefe permitido en el catálogo Ruby. Se conserva melee, Sonic Boom y rugido.",
+          "rules": [
+            "warden_remove_anger_vibration"
+          ]
+        }
+      }
+    }
+  },
+  "how_to_add_a_new_mob": {
+    "steps": [
+      "1. Clona el mob vanilla a ruby_<nombre>.json con el generador (tools/ruby-generator/clone-catalog.js). NUNCA uses tools/integrar-ruby.js: lee catalog-clones sin parchear y pisaría el BP.",
+      "2. Añade UNA entrada en groups.group1.mobs o groups.group2.mobs, con su tipo de ataque. Si es pasivo-condicional (luz, oro, mirada, calma), va al Grupo 2 y necesita una regla en species_rules; si no existe, créala primero y documéntala.",
+      "3. Ejecuta en PowerShell: .\\ruby-auto-combat.ps1 -Mob ruby_<nombre> -DryRun y lee el informe.",
+      "4. Si el informe es correcto: .\\ruby-auto-combat.ps1 -Mob ruby_<nombre> -Apply (hace backup .bak con fecha).",
+      "5. Prueba en Minecraft: mundo nuevo, solo el par real, /summon orespawn:ruby_<nombre> junto a un zombie vanilla a 5 bloques. Debe atacar al zombie, ignorarte a ti y a otros Ruby, y no atacar jefes."
+    ]
+  },
+  "protected": {
+    "note": "Referencia que ya funciona. El automatizador NUNCA los toca.",
+    "skip": [
+      "ruby_zombie",
+      "ruby_creeper"
+    ]
+  },
+  "reference": {
+    "entity": "ruby_zombie",
+    "file": "Orespawn_BP/entities/ruby_zombie.json",
+    "note": "El filtro de referencia se lee EN VIVO de ruby_zombie.json en cada ejecución. Estos valores son solo el respaldo si ese archivo no existe o no se puede leer."
+  },
+  "reference_fallback": {
+    "exclude_families": [
+      "player",
+      "orespawn_ruby_ally",
+      "orespawn_boss",
+      "boss",
+      "enderman",
+      "piglin",
+      "zombie_pigman",
+      "irongolem",
+      "snowgolem",
+      "villager",
+      "wandering_trader",
+      "wolf",
+      "bee",
+      "polar_bear",
+      "dolphin",
+      "goat"
+    ],
+    "include_families": [
+      "zombie",
+      "skeleton",
+      "creeper",
+      "spider",
+      "cavespider",
+      "silverfish",
+      "endermite",
+      "illager",
+      "blaze",
+      "ghast",
+      "guardian",
+      "magmacube",
+      "slime",
+      "phantom",
+      "vex",
+      "warden",
+      "breeze",
+      "hoglin",
+      "zoglin",
+      "ravager",
+      "shulker",
+      "witch",
+      "parched",
+      "zombie_nautilus",
+      "creaking"
+    ]
+  },
+  "retired": {
+    "note": "Decidido retirar del catálogo. El script se niega a convertirlos; para eliminarlos hay que usar la auditoría de limpieza, no este script.",
+    "refuse": [
+      "ruby_bee",
+      "ruby_wolf",
+      "ruby_nautilus"
+    ]
+  },
+  "species_rules": {
+    "cave_spider_keep_poison": [
+      "Como spider_permanent_aggression, pero el spawn debe disparar become_hostile y luego become_angry (secuencia), no añadir los grupos directamente: los grupos de veneno (spider_poison_easy/normal/hard) solo se añaden dentro de esos eventos."
+    ],
+    "creaking_add_target": [
+      "Si no tiene selectores, añadir en components: nearest_attackable_target (priority 2, within_radius 25, reselect, must_see, filtro Zombie), hurt_by_target (priority 1, filtro Zombie) y on_target_acquired -> minecraft:become_hostile.",
+      "looked_at en minecraft:neutral y minecraft:hostile: find_players_only true -> false (si no, se congela para siempre, porque su observador ya no es el jugador)."
+    ],
+    "enderman_permanent_anger": [
+      "entity_spawned: añadir enderman_angry, no enderman_calm (velocidad 0.45, no 0.3).",
+      "on_calm: secuencia quitar enderman_angry y volver a añadirlo (reinicia la ira de 25 s, la calma no se queda).",
+      "on_target_acquired: moverlo a components, para que esté activo mientras está enfadado, no solo en enderman_calm.",
+      "Target: prioridad 2, within_radius 25, reselect_targets true."
+    ],
+    "flee_sun_priority_10": [
+      "Esqueleto: minecraft:behavior.flee_sun prioridad 2 -> 10. No se elimina: el esqueleto tiene burns_in_daylight y sin flee_sun se quemaría de día sin buscar sombra. Con prioridad 10 ya no compite con el target (2)."
+    ],
+    "piglin_permanent_aggression": [
+      "Quitar de components: minecraft:admire_item, minecraft:behavior.admire_item, minecraft:behavior.barter, minecraft:behavior.avoid_mob_type.",
+      "Quitar de piglin_adult: minecraft:barter y minecraft:block_sensor (sensor de romper bloques de oro).",
+      "En los eventos spawn_adult_* y spawn_baby: quitar zombification_sensor, attack_cooldown e interactable_piglin; añadir angry (nace enfadado, sin cooldown de 30-120 s y sin convertirse en zombie_pigman a los 15 s fuera del Nether).",
+      "become_calm_event: secuencia quitar angry y volver a añadir angry + alert_for_attack_targets (reinicia el temporizador de ira de 30 s).",
+      "important_block_destroyed_event: solo mantener alert_for_attack_targets (romper bloques ya no cambia el target).",
+      "Target en alert_for_attack_targets: prioridad 2, within_radius 25, persist_time 5, max_dist 25."
+    ],
+    "spider_permanent_aggression": [
+      "Quitar todo minecraft:environment_sensor de luz (is_brightness) en cualquier grupo: es el que devuelve a neutral de día.",
+      "entity_spawned: añadir siempre el grupo hostile (spider_hostile), no un randomize 99% neutral.",
+      "Si leap_at_target / melee_box_attack solo viven en spider_angry, copiarlos a spider_hostile (el enfado expira a los 10 s y sin ellos la araña se queda sin ataque).",
+      "become_neutral y become_calm: que vuelvan a añadir spider_hostile (red de seguridad, la pasividad no vuelve)."
+    ],
+    "warden_remove_anger_vibration": [
+      "Quitar: minecraft:vibration_damper, minecraft:suspect_tracking, minecraft:behavior.investigate_suspicious_location, minecraft:behavior.sniff, minecraft:behavior.dig.",
+      "Quitar las condiciones query.anger_level de minecraft:ambient_sound_interval (event_names angry/agitated).",
+      "minecraft:heartbeat: intervalo fijo 2.0, sin fórmula con query.anger_level.",
+      "Conservar: melee_box_attack, sonic_boom, roar y nearest_attackable_target con filtro Zombie."
+    ]
+  },
+  "target_defaults": {
+    "hurt_by_target_priority": 1,
+    "must_see": true,
+    "note": "Se conserva el max_dist que ya tenga cada entrada; si no tiene, no se inventa uno. La prioridad 2 es la de Zombie/Warden.",
+    "priority": 2,
+    "reselect_targets": true,
+    "within_radius": 25
+  },
+  "version": 1
+}

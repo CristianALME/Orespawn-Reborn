@@ -9,10 +9,6 @@
     },
     "component_groups": {
       "minecraft:enderman_calm": {
-        "minecraft:on_target_acquired": {
-          "event": "minecraft:become_angry",
-          "target": "self"
-        },
         "minecraft:movement": {
           "value": 0.3
         }
@@ -142,7 +138,7 @@
         "despawn_from_distance": {}
       },
       "minecraft:behavior.nearest_attackable_target": {
-        "priority": 5,
+        "priority": 2,
         "must_see": true,
         "attack_interval": {
           "min": 0,
@@ -381,7 +377,9 @@
             },
             "max_dist": 64
           }
-        ]
+        ],
+        "within_radius": 25,
+        "reselect_targets": true
       },
       "minecraft:navigation.walk": {
         "can_path_over_water": false,
@@ -728,6 +726,10 @@
       },
       "minecraft:behavior.melee_box_attack": {
         "priority": 2
+      },
+      "minecraft:on_target_acquired": {
+        "event": "minecraft:become_angry",
+        "target": "self"
       }
     },
     "events": {
@@ -753,16 +755,27 @@
         }
       },
       "minecraft:on_calm": {
-        "remove": {
-          "component_groups": [
-            "minecraft:enderman_calm"
-          ]
-        },
-        "add": {
-          "component_groups": [
-            "minecraft:enderman_angry"
-          ]
-        }
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "minecraft:enderman_angry"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "minecraft:enderman_angry"
+              ]
+            },
+            "remove": {
+              "component_groups": [
+                "minecraft:enderman_calm"
+              ]
+            }
+          }
+        ]
       },
       "minecraft:stopped_riding": {
         "add": {

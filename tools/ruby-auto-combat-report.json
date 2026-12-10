@@ -1,0 +1,419 @@
+{
+  "generatedAt": "2026-12-10T17:53:12.959Z",
+  "projectRoot": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn",
+  "reference": "ruby_zombie.json (en vivo)",
+  "mode": "dry-run",
+  "mobs": [
+    {
+      "file": "ruby_bee.json",
+      "name": "ruby_bee",
+      "changes": [],
+      "warnings": [
+        "Retirado del catálogo (bee/wolf/nautilus): no se convierte."
+      ],
+      "skipped": true,
+      "applied": false
+    },
+    {
+      "file": "ruby_blaze.json",
+      "name": "ruby_blaze",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (components.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_breeze.json",
+      "name": "ruby_breeze",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (components.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (2 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [
+        "evento minecraft:start_playing_idle_ground_sound: añade el grupo inexistente minecraft:playing_idle_ground_sound"
+      ],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_cave_spider.json",
+      "name": "ruby_cave_spider",
+      "group": "group2",
+      "changes": [],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_creaking.json",
+      "name": "ruby_creaking",
+      "group": "special",
+      "changes": [],
+      "warnings": [
+        "Aviso del catálogo: Salud 1 y sin inmunidad con /summon; el cuerpo a cuerpo solo vive en hostile_unobserved, se congela mientras su objetivo lo mira. Probar en juego."
+      ],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_creeper.json",
+      "name": "ruby_creeper",
+      "changes": [],
+      "warnings": [
+        "Protegido (referencia que funciona): no se toca."
+      ],
+      "skipped": true,
+      "applied": false
+    },
+    {
+      "file": "ruby_elder_guardian.json",
+      "name": "ruby_elder_guardian",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_enderman.json",
+      "name": "ruby_enderman",
+      "group": "group2",
+      "changes": [],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_endermite.json",
+      "name": "ruby_endermite",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_evocation_illager.json",
+      "name": "ruby_evocation_illager",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (components.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (2 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_ghast.json",
+      "name": "ruby_ghast",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (components.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_guardian.json",
+      "name": "ruby_guardian",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:guardian_aggressive.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:guardian_aggressive.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:guardian_aggressive.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:guardian_aggressive.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_hoglin.json",
+      "name": "ruby_hoglin",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (component_groups.minecraft:hoglin_adult.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_magma_cube.json",
+      "name": "ruby_magma_cube",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [
+        "Aviso del catálogo: area_attack en los grupos slime_* ataca al jugador por contacto aunque el target esté filtrado; revisar a mano"
+      ],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_nautilus.json",
+      "name": "ruby_nautilus",
+      "changes": [],
+      "warnings": [
+        "Retirado del catálogo (bee/wolf/nautilus): no se convierte."
+      ],
+      "skipped": true,
+      "applied": false
+    },
+    {
+      "file": "ruby_phantom.json",
+      "name": "ruby_phantom",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_piglin.json",
+      "name": "ruby_piglin",
+      "group": "group2",
+      "changes": [
+        "minecraft:behavior.nearest_attackable_target (component_groups.alert_for_attack_targets.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (4 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (component_groups.alert_for_attack_targets.minecraft:behavior.nearest_attackable_target): reselect_targets -> true",
+        "minecraft:behavior.nearest_attackable_target (component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target): reselect_targets -> true",
+        "minecraft:behavior.nearest_attackable_target (component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target): persist_time -> 5"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_piglin_brute.json",
+      "name": "ruby_piglin_brute",
+      "group": "group2",
+      "changes": [
+        "become_calm_event: secuencia quitar angry y volver a añadirlo (reinicia ira 30 s)",
+        "minecraft:behavior.nearest_prioritized_attackable_target (component_groups.alert_for_attack_targets.minecraft:behavior.nearest_prioritized_attackable_target): filtro -> referencia Zombie (2 entrada(s) antes)",
+        "minecraft:behavior.nearest_prioritized_attackable_target (component_groups.alert_for_attack_targets.minecraft:behavior.nearest_prioritized_attackable_target): reselect_targets -> true",
+        "minecraft:behavior.nearest_attackable_target (component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target): reselect_targets -> true",
+        "minecraft:behavior.nearest_attackable_target (component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target): persist_time -> 5"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_pillager.json",
+      "name": "ruby_pillager",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (components.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (2 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_ravager.json",
+      "name": "ruby_ravager",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (component_groups.minecraft:hostile.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:hostile.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (2 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:hostile.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:hostile.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:hostile.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_shulker.json",
+      "name": "ruby_shulker",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (components.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_silverfish.json",
+      "name": "ruby_silverfish",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (components.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_skeleton.json",
+      "name": "ruby_skeleton",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (components.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_slime.json",
+      "name": "ruby_slime",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [
+        "Aviso del catálogo: area_attack en los grupos slime_* ataca al jugador por contacto aunque el target esté filtrado; revisar a mano"
+      ],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_spider.json",
+      "name": "ruby_spider",
+      "group": "group2",
+      "changes": [],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_vex.json",
+      "name": "ruby_vex",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (components.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (2 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): priority -> 2",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_vindicator.json",
+      "name": "ruby_vindicator",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (components.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:default_targeting.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (2 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:default_targeting.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:default_targeting.minecraft:behavior.nearest_attackable_target): reselect_targets -> true",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:vindicator_johnny.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:vindicator_johnny.minecraft:behavior.nearest_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_attackable_target (component_groups.minecraft:vindicator_johnny.minecraft:behavior.nearest_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_warden.json",
+      "name": "ruby_warden",
+      "group": "special",
+      "changes": [
+        "minecraft:behavior.nearest_attackable_target (components.minecraft:behavior.nearest_attackable_target): filtro -> referencia Zombie (1 entrada(s) antes)"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_witch.json",
+      "name": "ruby_witch",
+      "group": "group1",
+      "changes": [
+        "minecraft:behavior.hurt_by_target (components.minecraft:behavior.hurt_by_target): filtro -> referencia Zombie (1 entrada(s) antes)",
+        "minecraft:behavior.nearest_prioritized_attackable_target (components.minecraft:behavior.nearest_prioritized_attackable_target): filtro -> referencia Zombie (2 entrada(s) antes)",
+        "minecraft:behavior.nearest_prioritized_attackable_target (components.minecraft:behavior.nearest_prioritized_attackable_target): within_radius -> 25",
+        "minecraft:behavior.nearest_prioritized_attackable_target (components.minecraft:behavior.nearest_prioritized_attackable_target): reselect_targets -> true"
+      ],
+      "warnings": [],
+      "skipped": false,
+      "applied": false
+    },
+    {
+      "file": "ruby_wolf.json",
+      "name": "ruby_wolf",
+      "changes": [],
+      "warnings": [
+        "Retirado del catálogo (bee/wolf/nautilus): no se convierte."
+      ],
+      "skipped": true,
+      "applied": false
+    },
+    {
+      "file": "ruby_zombie.json",
+      "name": "ruby_zombie",
+      "changes": [],
+      "warnings": [
+        "Protegido (referencia que funciona): no se toca."
+      ],
+      "skipped": true,
+      "applied": false
+    }
+  ]
+}

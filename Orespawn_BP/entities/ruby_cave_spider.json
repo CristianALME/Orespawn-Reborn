@@ -623,7 +623,9 @@
               }
             }
           ],
-          "priority": 2
+          "priority": 2,
+          "within_radius": 25,
+          "reselect_targets": true
         }
       },
       "minecraft:spider_hostile": {
@@ -876,17 +878,9 @@
               }
             }
           ],
-          "priority": 2
-        },
-        "minecraft:environment_sensor": {
-          "triggers": {
-            "event": "minecraft:become_neutral",
-            "filters": {
-              "operator": ">",
-              "test": "is_brightness",
-              "value": 0.49
-            }
-          }
+          "priority": 2,
+          "within_radius": 25,
+          "reselect_targets": true
         }
       },
       "minecraft:spider_bogged_jockey": {
@@ -1285,12 +1279,13 @@
       "minecraft:on_calm": {
         "add": {
           "component_groups": [
-            "minecraft:spider_neutral"
+            "minecraft:spider_hostile"
           ]
         },
         "remove": {
           "component_groups": [
-            "minecraft:spider_angry"
+            "minecraft:spider_angry",
+            "minecraft:spider_neutral"
           ]
         }
       },
