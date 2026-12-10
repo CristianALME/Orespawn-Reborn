@@ -1,0 +1,98 @@
+{
+  "identifier": "orespawn:ruby_guardian",
+  "originalIdentifier": "minecraft:guardian",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\entity\\ruby_guardian.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 5,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 3,
+    "copiedFiles": 9
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_guardian.guardian",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\guardian.v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\models\\entity\\guardian.v1.0.geo.json",
+      "relativePath": "models/entity/guardian.v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_guardian.guardian.setup",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\guardian.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\animations\\guardian.animation.json",
+      "relativePath": "animations/guardian.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_guardian.guardian.spikes.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\guardian.animation.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\animations\\guardian.animation.v1.0.json",
+      "relativePath": "animations/guardian.animation.v1.0.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_guardian.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_guardian.guardian",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\guardian.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\render_controllers\\guardian.render_controllers.json",
+      "relativePath": "render_controllers/guardian.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/guardian",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\guardian.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\textures\\entity\\ruby\\guardian\\guardian.png",
+      "relativePath": "textures/entity/ruby/guardian/guardian.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/guardian_elder",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\guardian_elder.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\textures\\entity\\ruby\\guardian\\guardian_elder.png",
+      "relativePath": "textures/entity/ruby/guardian/guardian_elder.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/guardian_beam",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\guardian_beam.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\textures\\entity\\ruby\\guardian\\guardian_beam.png",
+      "relativePath": "textures/entity/ruby/guardian/guardian_beam.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_guardian",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\guardian.entity.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\entity\\ruby_guardian.entity.json",
+      "relativePath": "entity/ruby_guardian.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/guardian",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\guardian.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\textures\\entity\\ruby\\guardian\\guardian.png",
+      "texturePath": "textures/entity/ruby/guardian/guardian"
+    },
+    {
+      "identifier": "textures/entity/guardian_elder",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\guardian_elder.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\textures\\entity\\ruby\\guardian\\guardian_elder.png",
+      "texturePath": "textures/entity/ruby/guardian/guardian_elder"
+    },
+    {
+      "identifier": "textures/entity/guardian_beam",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\guardian_beam.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\guardian\\resource_pack\\textures\\entity\\ruby\\guardian\\guardian_beam.png",
+      "texturePath": "textures/entity/ruby/guardian/guardian_beam"
+    }
+  ]
+}

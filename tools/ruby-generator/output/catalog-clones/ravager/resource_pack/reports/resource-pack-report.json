@@ -1,0 +1,72 @@
+{
+  "identifier": "orespawn:ruby_ravager",
+  "originalIdentifier": "minecraft:ravager",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ravager\\resource_pack\\entity\\ruby_ravager.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 6,
+    "animationControllers": 2,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 7
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ravager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\ravager.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ravager\\resource_pack\\models\\entity\\ravager.geo.json",
+      "relativePath": "models/entity/ravager.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_ravager.ravager.walk",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\ravager.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ravager\\resource_pack\\animations\\ravager.animation.json",
+      "relativePath": "animations/ravager.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_ravager.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ravager\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_ravager.ravager.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\ravager.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ravager\\resource_pack\\animation_controllers\\ravager.animation_controllers.json",
+      "relativePath": "animation_controllers/ravager.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_ravager.ravager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\ravager.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ravager\\resource_pack\\render_controllers\\ravager.render_controllers.json",
+      "relativePath": "render_controllers/ravager.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/illager/ravager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\illager\\ravager.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ravager\\resource_pack\\textures\\entity\\ruby\\ravager\\ravager.png",
+      "relativePath": "textures/entity/ruby/ravager/ravager.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_ravager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\ravager.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ravager\\resource_pack\\entity\\ruby_ravager.entity.json",
+      "relativePath": "entity/ruby_ravager.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/illager/ravager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\illager\\ravager.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ravager\\resource_pack\\textures\\entity\\ruby\\ravager\\ravager.png",
+      "texturePath": "textures/entity/ruby/ravager/ravager"
+    }
+  ]
+}

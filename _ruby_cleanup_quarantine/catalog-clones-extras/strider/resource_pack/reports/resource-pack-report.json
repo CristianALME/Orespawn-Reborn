@@ -1,0 +1,130 @@
+{
+  "identifier": "orespawn:ruby_strider",
+  "originalIdentifier": "minecraft:strider",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\entity\\ruby_strider.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 5,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 6,
+    "copiedFiles": 11
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_strider.strider",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\strider.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\models\\entity\\strider.geo.json",
+      "relativePath": "models/entity/strider.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_strider.strider.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\baby_strider.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\models\\entity\\baby_strider.geo.json",
+      "relativePath": "models/entity/baby_strider.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_strider.strider.look_at_target.default",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\strider.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\animations\\strider.animation.json",
+      "relativePath": "animations/strider.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.strider.v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\strider.v2.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\render_controllers\\strider.v2.render_controllers.json",
+      "relativePath": "render_controllers/strider.v2.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/strider/strider",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider.png",
+      "relativePath": "textures/entity/ruby/strider/strider.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/strider/strider_saddled",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider_saddled.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider_saddled.png",
+      "relativePath": "textures/entity/ruby/strider/strider_saddled.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/strider/strider_suffocated",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider_suffocated.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider_suffocated.png",
+      "relativePath": "textures/entity/ruby/strider/strider_suffocated.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/strider/strider_suffocated_saddled",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider_suffocated_saddled.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider_suffocated_saddled.png",
+      "relativePath": "textures/entity/ruby/strider/strider_suffocated_saddled.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/strider/strider_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider_baby.png",
+      "relativePath": "textures/entity/ruby/strider/strider_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/strider/strider_cold_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider_cold_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider_cold_baby.png",
+      "relativePath": "textures/entity/ruby/strider/strider_cold_baby.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_strider",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\strider.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\entity\\ruby_strider.entity.json",
+      "relativePath": "entity/ruby_strider.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/strider/strider",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider.png",
+      "texturePath": "textures/entity/ruby/strider/strider"
+    },
+    {
+      "identifier": "textures/entity/strider/strider_saddled",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider_saddled.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider_saddled.png",
+      "texturePath": "textures/entity/ruby/strider/strider_saddled"
+    },
+    {
+      "identifier": "textures/entity/strider/strider_suffocated",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider_suffocated.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider_suffocated.png",
+      "texturePath": "textures/entity/ruby/strider/strider_suffocated"
+    },
+    {
+      "identifier": "textures/entity/strider/strider_suffocated_saddled",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider_suffocated_saddled.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider_suffocated_saddled.png",
+      "texturePath": "textures/entity/ruby/strider/strider_suffocated_saddled"
+    },
+    {
+      "identifier": "textures/entity/strider/strider_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider_baby.png",
+      "texturePath": "textures/entity/ruby/strider/strider_baby"
+    },
+    {
+      "identifier": "textures/entity/strider/strider_cold_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\strider\\strider_cold_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\strider\\resource_pack\\textures\\entity\\ruby\\strider\\strider_cold_baby.png",
+      "texturePath": "textures/entity/ruby/strider/strider_cold_baby"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "identifier": "orespawn:ruby_chicken",
+  "originalIdentifier": "minecraft:chicken",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\chicken\\resource_pack\\entity\\ruby_chicken.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 4,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 6
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_chicken.chicken",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\chicken.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\chicken\\resource_pack\\models\\entity\\chicken.geo.json",
+      "relativePath": "models/entity/chicken.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_chicken.chicken.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\chicken.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\chicken\\resource_pack\\animations\\chicken.animation.json",
+      "relativePath": "animations/chicken.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_chicken.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\chicken\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.chicken",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\chicken.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\chicken\\resource_pack\\render_controllers\\chicken.render_controllers.json",
+      "relativePath": "render_controllers/chicken.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/chicken",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\chicken.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\chicken\\resource_pack\\textures\\entity\\ruby\\chicken\\chicken.png",
+      "relativePath": "textures/entity/ruby/chicken/chicken.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_chicken",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\chicken.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\chicken\\resource_pack\\entity\\ruby_chicken.entity.json",
+      "relativePath": "entity/ruby_chicken.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/chicken",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\chicken.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\chicken\\resource_pack\\textures\\entity\\ruby\\chicken\\chicken.png",
+      "texturePath": "textures/entity/ruby/chicken/chicken"
+    }
+  ]
+}

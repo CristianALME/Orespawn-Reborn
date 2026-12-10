@@ -1,4 +1,4 @@
-
+﻿
 "use strict";
 
 const fs = require("node:fs");
@@ -8,6 +8,7 @@ const SOURCES = require("./config/sources");
 
 const { buildEntity } = require("./engine/entityBuilder");
 const { applyPatches } = require("./engine/patchEngine");
+const { applyRubyCombatRules } = require("./engine/rubyCombatRules");
 const { resolveClientEntity } = require("./engine/resourceResolver");
 const { buildResourcePack } = require("./engine/resourcePackBuilder");
 
@@ -99,7 +100,7 @@ Si no se indica un perfil, se utiliza:
 // GENERADOR PRINCIPAL
 // ==========================================
 
-function generate(profile) {
+function generate(profile, options = {}) {
     if (!profile || typeof profile !== "object") {
         throw new Error("Se necesita un perfil válido.");
     }
@@ -149,19 +150,35 @@ function generate(profile) {
         );
     }
 
+    // 1.1 Clonar la entidad vanilla y cambiar su identificador.
+
     const base = buildEntity({
         sourceFile: behaviorSource,
         identifier: profile.identifier,
         profile
     });
 
+    // 1.2 Aplicar las modificaciones específicas del perfil.
+
     const patched = applyPatches(
         base.document,
         profile.patches || []
     );
 
+    // 1.3 Aplicar las reglas compartidas de combate Ruby.
+    // Se ejecutan después de los parches para que las reglas globales
+    // tengan prioridad sobre los filtros heredados de la entidad vanilla.
+    //
+    // La función respeta los componentes que el perfil haya eliminado.
+    // Por ejemplo, no añade hurt_by_target si no existe.
+
+    const behaviorDocument = options.behaviorDocument || patched.document;
+    const combat = applyRubyCombatRules(behaviorDocument);
+
+    // 1.4 Validar el Behavior Pack final.
+
     const behaviorValidation = validateEntity(
-        patched.document,
+        combat.document,
         profile.identifier
     );
 
@@ -183,9 +200,12 @@ function generate(profile) {
         `${profile.id}.json`
     );
 
-    writeJson(behaviorOutput, patched.document);
+    // Escribimos el documento final, después de aplicar todas las reglas.
+
+    writeJson(behaviorOutput, combat.document);
 
     console.log("Behavior Pack: CORRECTO");
+    console.log("Reglas de combate aplicadas:", combat.changes.length);
 
     // ==========================================
     // 2. RESOLVER DEPENDENCIAS DEL RESOURCE PACK
@@ -286,10 +306,18 @@ function generate(profile) {
             valid: behaviorValidation.valid,
             output: behaviorOutput,
             errors: behaviorValidation.errors,
+
             changes: [
                 ...base.changes,
-                ...patched.changes
-            ]
+                ...patched.changes,
+                ...(options.additionalChanges || []),
+                ...combat.changes
+            ],
+
+            combatRules: {
+                applied: true,
+                componentsModified: combat.changes.length
+            }
         },
 
         resourcePack: {
@@ -317,14 +345,18 @@ function generate(profile) {
     console.log("\n===== GENERACIÓN COMPLETADA =====");
     console.log("Perfil:", report.profile);
     console.log("Identificador:", report.identifier);
+
     console.log(
         "Behavior Pack:",
         report.behaviorPack.valid ? "CORRECTO" : "ERROR"
     );
+
     console.log(
         "Resource Pack:",
         report.resourcePack.valid ? "CORRECTO" : "ERROR"
     );
+
+    console.log("Reglas de combate:", report.behaviorPack.combatRules.componentsModified);
     console.log("Dependencias:", report.resourcePack.dependencies);
     console.log("Texturas Ruby:", report.resourcePack.textures);
     console.log("Informe general:", reportPath);
@@ -364,3 +396,4 @@ module.exports = {
     generate,
     loadProfile
 };
+

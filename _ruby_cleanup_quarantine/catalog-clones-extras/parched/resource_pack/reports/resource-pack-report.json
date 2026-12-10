@@ -1,0 +1,93 @@
+{
+  "identifier": "orespawn:ruby_parched",
+  "originalIdentifier": "minecraft:parched",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\entity\\ruby_parched.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 18,
+    "animationControllers": 14,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 10
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_parched.parched",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\parched.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\models\\entity\\parched.geo.json",
+      "relativePath": "models/entity/parched.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_parched.humanoid.look_at_target.default",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\humanoid.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\animations\\humanoid.animation.json",
+      "relativePath": "animations/humanoid.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_parched.humanoid.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "relativePath": "animation_controllers/humanoid.animation_controllers.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_parched.zombie.swimming",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\zombie.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\animations\\zombie.animation.json",
+      "relativePath": "animations/zombie.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_parched.zombie.swimming",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\zombie.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\animation_controllers\\zombie.animation_controllers.json",
+      "relativePath": "animation_controllers/zombie.animation_controllers.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_parched.skeleton.attack",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\skeleton.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\animations\\skeleton.animation.json",
+      "relativePath": "animations/skeleton.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_parched.skeleton.attack",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\skeleton.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\animation_controllers\\skeleton.animation_controllers.json",
+      "relativePath": "animation_controllers/skeleton.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.default",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\default.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\render_controllers\\default.render_controllers.json",
+      "relativePath": "render_controllers/default.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/parched/parched",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parched\\parched.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\textures\\entity\\ruby\\parched\\parched.png",
+      "relativePath": "textures/entity/ruby/parched/parched.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_parched",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\parched.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\entity\\ruby_parched.entity.json",
+      "relativePath": "entity/ruby_parched.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/parched/parched",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parched\\parched.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parched\\resource_pack\\textures\\entity\\ruby\\parched\\parched.png",
+      "texturePath": "textures/entity/ruby/parched/parched"
+    }
+  ]
+}

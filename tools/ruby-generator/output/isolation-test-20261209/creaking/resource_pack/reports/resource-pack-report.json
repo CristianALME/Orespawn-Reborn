@@ -1,0 +1,78 @@
+{
+  "identifier": "orespawn:ruby_creaking",
+  "originalIdentifier": "minecraft:creaking",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\creaking\\resource_pack\\entity\\ruby_creaking.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 5,
+    "animationControllers": 5,
+    "renderControllers": 2,
+    "copiedTextures": 2,
+    "copiedFiles": 7
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_creaking.creaking",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\creaking.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\creaking\\resource_pack\\models\\entity\\creaking.geo.json",
+      "relativePath": "models/entity/creaking.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_creaking.creaking.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\creaking.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\creaking\\resource_pack\\animations\\creaking.animation.json",
+      "relativePath": "animations/creaking.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_creaking.creaking.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\creaking.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\creaking\\resource_pack\\animation_controllers\\creaking.animation_controllers.json",
+      "relativePath": "animation_controllers/creaking.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_creaking.creaking",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\creaking.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\creaking\\resource_pack\\render_controllers\\creaking.render_controllers.json",
+      "relativePath": "render_controllers/creaking.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/creaking/creaking",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\creaking\\creaking.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\creaking\\resource_pack\\textures\\entity\\ruby\\creaking\\creaking.png",
+      "relativePath": "textures/entity/ruby/creaking/creaking.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/creaking/creaking_eyes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\creaking\\creaking_eyes.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\creaking\\resource_pack\\textures\\entity\\ruby\\creaking\\creaking_eyes.png",
+      "relativePath": "textures/entity/ruby/creaking/creaking_eyes.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_creaking",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\creaking.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\creaking\\resource_pack\\entity\\ruby_creaking.entity.json",
+      "relativePath": "entity/ruby_creaking.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/creaking/creaking",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\creaking\\creaking.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\creaking\\resource_pack\\textures\\entity\\ruby\\creaking\\creaking.png",
+      "texturePath": "textures/entity/ruby/creaking/creaking"
+    },
+    {
+      "identifier": "textures/entity/creaking/creaking_eyes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\creaking\\creaking_eyes.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\creaking\\resource_pack\\textures\\entity\\ruby\\creaking\\creaking_eyes.png",
+      "texturePath": "textures/entity/ruby/creaking/creaking_eyes"
+    }
+  ]
+}

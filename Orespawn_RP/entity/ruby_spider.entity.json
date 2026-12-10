@@ -1,0 +1,35 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_spider",
+      "materials": {
+        "default": "spider",
+        "invisible": "spider_invisible"
+      },
+      "textures": {
+        "default": "textures/entity/ruby/spider/spider"
+      },
+      "geometry": {
+        "default": "geometry.spider"
+      },
+      "animations": {
+        "default_leg_pose": "animation.ruby_spider.spider.default_leg_pose",
+        "look_at_target": "animation.ruby_spider.spider.look_at_target",
+        "walk": "animation.ruby_spider.spider.walk"
+      },
+      "animation_controllers": [
+        {
+          "move": "controller.animation.spider.move"
+        }
+      ],
+      "render_controllers": [
+        "controller.render.ruby_spider.spider"
+      ],
+      "spawn_egg": {
+        "texture": "spawn_egg",
+        "texture_index": 11
+      }
+    }
+  }
+}

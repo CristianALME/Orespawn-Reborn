@@ -1,0 +1,65 @@
+{
+  "identifier": "orespawn:ruby_snow_golem",
+  "originalIdentifier": "minecraft:snow_golem",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\snow_golem\\resource_pack\\entity\\ruby_snow_golem.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 3,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 6
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.snowgolem",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\snow_golem.v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\snow_golem\\resource_pack\\models\\entity\\snow_golem.v1.0.geo.json",
+      "relativePath": "models/entity/snow_golem.v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_snow_golem.snowgolem.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\snow_golem.animations.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\snow_golem\\resource_pack\\animations\\snow_golem.animations.v1.0.json",
+      "relativePath": "animations/snow_golem.animations.v1.0.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_snow_golem.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\snow_golem\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.snowgolem",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\snow_golem.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\snow_golem\\resource_pack\\render_controllers\\snow_golem.render_controllers.json",
+      "relativePath": "render_controllers/snow_golem.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/snow_golem",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\snow_golem.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\snow_golem\\resource_pack\\textures\\entity\\ruby\\snow_golem\\snow_golem.png",
+      "relativePath": "textures/entity/ruby/snow_golem/snow_golem.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_snow_golem",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\snow_golem.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\snow_golem\\resource_pack\\entity\\ruby_snow_golem.entity.json",
+      "relativePath": "entity/ruby_snow_golem.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/snow_golem",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\snow_golem.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\snow_golem\\resource_pack\\textures\\entity\\ruby\\snow_golem\\snow_golem.png",
+      "texturePath": "textures/entity/ruby/snow_golem/snow_golem"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "identifier": "orespawn:ruby_blaze",
+  "originalIdentifier": "minecraft:blaze",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\blaze\\resource_pack\\entity\\ruby_blaze.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 2,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 6
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.blaze",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\blaze.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\blaze\\resource_pack\\models\\entity\\blaze.geo.json",
+      "relativePath": "models/entity/blaze.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_blaze.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\blaze\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_blaze.blaze.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\blaze.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\blaze\\resource_pack\\animations\\blaze.animation.json",
+      "relativePath": "animations/blaze.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_blaze.blaze",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\blaze.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\blaze\\resource_pack\\render_controllers\\blaze.render_controllers.json",
+      "relativePath": "render_controllers/blaze.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/blaze",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\blaze.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\blaze\\resource_pack\\textures\\entity\\ruby\\blaze\\blaze.tga",
+      "relativePath": "textures/entity/ruby/blaze/blaze.tga"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_blaze",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\blaze.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\blaze\\resource_pack\\entity\\ruby_blaze.entity.json",
+      "relativePath": "entity/ruby_blaze.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/blaze",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\blaze.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\blaze\\resource_pack\\textures\\entity\\ruby\\blaze\\blaze.tga",
+      "texturePath": "textures/entity/ruby/blaze/blaze"
+    }
+  ]
+}

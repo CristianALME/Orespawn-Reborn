@@ -1,0 +1,25 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.ruby_sulfur_cube.sulfur_cube.swelling": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "sulfur_cube_swelling"
+          ]
+        }
+      }
+    },
+    "controller.animation.ruby_sulfur_cube.sulfur_cube.offset": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "sulfur_cube_offset"
+          ]
+        }
+      }
+    }
+  }
+}

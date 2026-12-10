@@ -1,0 +1,65 @@
+{
+  "identifier": "orespawn:ruby_phantom",
+  "originalIdentifier": "minecraft:phantom",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\phantom\\resource_pack\\entity\\ruby_phantom.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 2,
+    "animationControllers": 1,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 6
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.phantom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\phantom.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\phantom\\resource_pack\\models\\entity\\phantom.geo.json",
+      "relativePath": "models/entity/phantom.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_phantom.phantom.base_pose",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\phantom.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\phantom\\resource_pack\\animations\\phantom.animation.json",
+      "relativePath": "animations/phantom.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_phantom.phantom.base_pose",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\phantom.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\phantom\\resource_pack\\animation_controllers\\phantom.animation_controllers.json",
+      "relativePath": "animation_controllers/phantom.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_phantom.phantom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\phantom.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\phantom\\resource_pack\\render_controllers\\phantom.render_controllers.json",
+      "relativePath": "render_controllers/phantom.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/phantom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\phantom.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\phantom\\resource_pack\\textures\\entity\\ruby\\phantom\\phantom.tga",
+      "relativePath": "textures/entity/ruby/phantom/phantom.tga"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_phantom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\phantom.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\phantom\\resource_pack\\entity\\ruby_phantom.entity.json",
+      "relativePath": "entity/ruby_phantom.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/phantom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\phantom.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\phantom\\resource_pack\\textures\\entity\\ruby\\phantom\\phantom.tga",
+      "texturePath": "textures/entity/ruby/phantom/phantom"
+    }
+  ]
+}

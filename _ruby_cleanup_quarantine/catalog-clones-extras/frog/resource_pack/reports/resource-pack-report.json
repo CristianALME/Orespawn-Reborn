@@ -1,0 +1,91 @@
+{
+  "identifier": "orespawn:ruby_frog",
+  "originalIdentifier": "minecraft:frog",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\entity\\ruby_frog.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 7,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 3,
+    "copiedFiles": 8
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_frog.frog",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\frog.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\models\\entity\\frog.geo.json",
+      "relativePath": "models/entity/frog.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_frog.frog.croak",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\frog.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\animations\\frog.animation.json",
+      "relativePath": "animations/frog.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_frog.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.frog",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\frog.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\render_controllers\\frog.render_controllers.json",
+      "relativePath": "render_controllers/frog.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/frog/temperate_frog",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\frog\\temperate_frog.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\textures\\entity\\ruby\\frog\\temperate_frog.png",
+      "relativePath": "textures/entity/ruby/frog/temperate_frog.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/frog/cold_frog",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\frog\\cold_frog.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\textures\\entity\\ruby\\frog\\cold_frog.png",
+      "relativePath": "textures/entity/ruby/frog/cold_frog.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/frog/warm_frog",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\frog\\warm_frog.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\textures\\entity\\ruby\\frog\\warm_frog.png",
+      "relativePath": "textures/entity/ruby/frog/warm_frog.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_frog",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\frog.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\entity\\ruby_frog.entity.json",
+      "relativePath": "entity/ruby_frog.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/frog/temperate_frog",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\frog\\temperate_frog.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\textures\\entity\\ruby\\frog\\temperate_frog.png",
+      "texturePath": "textures/entity/ruby/frog/temperate_frog"
+    },
+    {
+      "identifier": "textures/entity/frog/cold_frog",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\frog\\cold_frog.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\textures\\entity\\ruby\\frog\\cold_frog.png",
+      "texturePath": "textures/entity/ruby/frog/cold_frog"
+    },
+    {
+      "identifier": "textures/entity/frog/warm_frog",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\frog\\warm_frog.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\frog\\resource_pack\\textures\\entity\\ruby\\frog\\warm_frog.png",
+      "texturePath": "textures/entity/ruby/frog/warm_frog"
+    }
+  ]
+}

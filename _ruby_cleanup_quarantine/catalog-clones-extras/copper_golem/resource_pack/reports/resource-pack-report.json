@@ -1,0 +1,197 @@
+{
+  "identifier": "orespawn:ruby_copper_golem",
+  "originalIdentifier": "minecraft:copper_golem",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\entity\\ruby_copper_golem.entity.json",
+  "summary": {
+    "geometries": 5,
+    "animations": 11,
+    "animationControllers": 3,
+    "renderControllers": 3,
+    "copiedTextures": 9,
+    "copiedFiles": 18
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_copper_golem.copper_golem",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\copper_golem.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\models\\entity\\copper_golem.geo.json",
+      "relativePath": "models/entity/copper_golem.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_copper_golem.copper_golem.sitting",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\copper_golem_sitting.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\models\\entity\\copper_golem_sitting.geo.json",
+      "relativePath": "models/entity/copper_golem_sitting.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_copper_golem.copper_golem.running",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\copper_golem_running.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\models\\entity\\copper_golem_running.geo.json",
+      "relativePath": "models/entity/copper_golem_running.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_copper_golem.copper_golem.star",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\copper_golem_star.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\models\\entity\\copper_golem_star.geo.json",
+      "relativePath": "models/entity/copper_golem_star.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_copper_golem.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_copper_golem.copper_golem.walk",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\copper_golem.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\animations\\copper_golem.animation.json",
+      "relativePath": "animations/copper_golem.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_copper_golem.copper_golem.walk",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\copper_golem.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\animation_controllers\\copper_golem.animation_controllers.json",
+      "relativePath": "animation_controllers/copper_golem.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.copper_golem_flower",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\copper_golem.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\render_controllers\\copper_golem.render_controllers.json",
+      "relativePath": "render_controllers/copper_golem.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/copper_golem/copper_golem",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem.png",
+      "relativePath": "textures/entity/ruby/copper_golem/copper_golem.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/copper_golem/copper_golem_exposed",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_exposed.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_exposed.png",
+      "relativePath": "textures/entity/ruby/copper_golem/copper_golem_exposed.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/copper_golem/copper_golem_weathered",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_weathered.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_weathered.png",
+      "relativePath": "textures/entity/ruby/copper_golem/copper_golem_weathered.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/copper_golem/copper_golem_oxidized",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_oxidized.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_oxidized.png",
+      "relativePath": "textures/entity/ruby/copper_golem/copper_golem_oxidized.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/copper_golem/copper_golem_eyes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_eyes.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_eyes.png",
+      "relativePath": "textures/entity/ruby/copper_golem/copper_golem_eyes.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/copper_golem/copper_golem_eyes_exposed",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_eyes_exposed.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_eyes_exposed.png",
+      "relativePath": "textures/entity/ruby/copper_golem/copper_golem_eyes_exposed.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/copper_golem/copper_golem_eyes_weathered",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_eyes_weathered.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_eyes_weathered.png",
+      "relativePath": "textures/entity/ruby/copper_golem/copper_golem_eyes_weathered.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/copper_golem/copper_golem_eyes_oxidized",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_eyes_oxidized.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_eyes_oxidized.png",
+      "relativePath": "textures/entity/ruby/copper_golem/copper_golem_eyes_oxidized.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/copper_golem/copper_golem_flower",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_flower.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_flower.png",
+      "relativePath": "textures/entity/ruby/copper_golem/copper_golem_flower.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_copper_golem",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\copper_golem.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\entity\\ruby_copper_golem.entity.json",
+      "relativePath": "entity/ruby_copper_golem.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/copper_golem/copper_golem",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem.png",
+      "texturePath": "textures/entity/ruby/copper_golem/copper_golem"
+    },
+    {
+      "identifier": "textures/entity/copper_golem/copper_golem_exposed",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_exposed.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_exposed.png",
+      "texturePath": "textures/entity/ruby/copper_golem/copper_golem_exposed"
+    },
+    {
+      "identifier": "textures/entity/copper_golem/copper_golem_weathered",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_weathered.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_weathered.png",
+      "texturePath": "textures/entity/ruby/copper_golem/copper_golem_weathered"
+    },
+    {
+      "identifier": "textures/entity/copper_golem/copper_golem_oxidized",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_oxidized.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_oxidized.png",
+      "texturePath": "textures/entity/ruby/copper_golem/copper_golem_oxidized"
+    },
+    {
+      "identifier": "textures/entity/copper_golem/copper_golem_eyes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_eyes.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_eyes.png",
+      "texturePath": "textures/entity/ruby/copper_golem/copper_golem_eyes"
+    },
+    {
+      "identifier": "textures/entity/copper_golem/copper_golem_eyes_exposed",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_eyes_exposed.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_eyes_exposed.png",
+      "texturePath": "textures/entity/ruby/copper_golem/copper_golem_eyes_exposed"
+    },
+    {
+      "identifier": "textures/entity/copper_golem/copper_golem_eyes_weathered",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_eyes_weathered.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_eyes_weathered.png",
+      "texturePath": "textures/entity/ruby/copper_golem/copper_golem_eyes_weathered"
+    },
+    {
+      "identifier": "textures/entity/copper_golem/copper_golem_eyes_oxidized",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_eyes_oxidized.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_eyes_oxidized.png",
+      "texturePath": "textures/entity/ruby/copper_golem/copper_golem_eyes_oxidized"
+    },
+    {
+      "identifier": "textures/entity/copper_golem/copper_golem_flower",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\copper_golem\\copper_golem_flower.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\copper_golem\\resource_pack\\textures\\entity\\ruby\\copper_golem\\copper_golem_flower.png",
+      "texturePath": "textures/entity/ruby/copper_golem/copper_golem_flower"
+    }
+  ]
+}

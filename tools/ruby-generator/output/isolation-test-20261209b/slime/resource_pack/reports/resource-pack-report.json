@@ -1,0 +1,65 @@
+{
+  "identifier": "orespawn:ruby_slime",
+  "originalIdentifier": "minecraft:slime",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\slime\\resource_pack\\entity\\ruby_slime.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 0,
+    "animationControllers": 0,
+    "renderControllers": 2,
+    "copiedTextures": 1,
+    "copiedFiles": 6
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_slime.slime",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\slime.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\slime\\resource_pack\\models\\entity\\slime.geo.json",
+      "relativePath": "models/entity/slime.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_slime.slime.armor",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\slime_armor.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\slime\\resource_pack\\models\\entity\\slime_armor.geo.json",
+      "relativePath": "models/entity/slime_armor.geo.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_slime.slime",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\slime.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\slime\\resource_pack\\render_controllers\\slime.render_controllers.json",
+      "relativePath": "render_controllers/slime.render_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_slime.slime_armor",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\slime_armor.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\slime\\resource_pack\\render_controllers\\slime_armor.render_controllers.json",
+      "relativePath": "render_controllers/slime_armor.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/slime/slime",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\slime\\slime.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\slime\\resource_pack\\textures\\entity\\ruby\\slime\\slime.png",
+      "relativePath": "textures/entity/ruby/slime/slime.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_slime",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\slime.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\slime\\resource_pack\\entity\\ruby_slime.entity.json",
+      "relativePath": "entity/ruby_slime.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/slime/slime",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\slime\\slime.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\slime\\resource_pack\\textures\\entity\\ruby\\slime\\slime.png",
+      "texturePath": "textures/entity/ruby/slime/slime"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "identifier": "orespawn:ruby_silverfish",
+  "originalIdentifier": "minecraft:silverfish",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\silverfish\\resource_pack\\entity\\ruby_silverfish.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 1,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 5
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_silverfish.silverfish",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\silverfish.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\silverfish\\resource_pack\\models\\entity\\silverfish.geo.json",
+      "relativePath": "models/entity/silverfish.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_silverfish.silverfish.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\silverfish.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\silverfish\\resource_pack\\animations\\silverfish.animation.json",
+      "relativePath": "animations/silverfish.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_silverfish.silverfish",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\silverfish.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\silverfish\\resource_pack\\render_controllers\\silverfish.render_controllers.json",
+      "relativePath": "render_controllers/silverfish.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/silverfish",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\silverfish.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\silverfish\\resource_pack\\textures\\entity\\ruby\\silverfish\\silverfish.png",
+      "relativePath": "textures/entity/ruby/silverfish/silverfish.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_silverfish",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\silverfish.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\silverfish\\resource_pack\\entity\\ruby_silverfish.entity.json",
+      "relativePath": "entity/ruby_silverfish.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/silverfish",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\silverfish.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\silverfish\\resource_pack\\textures\\entity\\ruby\\silverfish\\silverfish.png",
+      "texturePath": "textures/entity/ruby/silverfish/silverfish"
+    }
+  ]
+}

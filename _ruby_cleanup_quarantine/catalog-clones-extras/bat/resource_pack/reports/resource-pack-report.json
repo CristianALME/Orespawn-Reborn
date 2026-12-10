@@ -1,0 +1,58 @@
+{
+  "identifier": "orespawn:ruby_bat",
+  "originalIdentifier": "minecraft:bat",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bat\\resource_pack\\entity\\ruby_bat.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 2,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 5
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_bat.bat_v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\bat_v2.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bat\\resource_pack\\models\\entity\\bat_v2.geo.json",
+      "relativePath": "models/entity/bat_v2.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_bat.bat.resting",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\bat.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bat\\resource_pack\\animations\\bat.animation.json",
+      "relativePath": "animations/bat.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.bat",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\bat.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bat\\resource_pack\\render_controllers\\bat.render_controllers.json",
+      "relativePath": "render_controllers/bat.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/bat_v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bat_v2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bat\\resource_pack\\textures\\entity\\ruby\\bat\\bat_v2.png",
+      "relativePath": "textures/entity/ruby/bat/bat_v2.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_bat",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\bat.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bat\\resource_pack\\entity\\ruby_bat.entity.json",
+      "relativePath": "entity/ruby_bat.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/bat_v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bat_v2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bat\\resource_pack\\textures\\entity\\ruby\\bat\\bat_v2.png",
+      "texturePath": "textures/entity/ruby/bat/bat_v2"
+    }
+  ]
+}

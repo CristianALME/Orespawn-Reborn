@@ -1,0 +1,163 @@
+{
+  "identifier": "orespawn:ruby_bee",
+  "originalIdentifier": "minecraft:bee",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\entity\\ruby_bee.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 4,
+    "animationControllers": 3,
+    "renderControllers": 1,
+    "copiedTextures": 8,
+    "copiedFiles": 14
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_bee.bee",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\bee.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\models\\entity\\bee.geo.json",
+      "relativePath": "models/entity/bee.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_bee.bee.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\baby_bee.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\models\\entity\\baby_bee.geo.json",
+      "relativePath": "models/entity/baby_bee.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_bee.bee.flying",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\bee.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\animations\\bee.animation.json",
+      "relativePath": "animations/bee.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_bee.bee.drip",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\bee.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\animation_controllers\\bee.animation_controllers.json",
+      "relativePath": "animation_controllers/bee.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_bee.bee.v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\bee.v2.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\render_controllers\\bee.v2.render_controllers.json",
+      "relativePath": "render_controllers/bee.v2.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/bee/bee",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee.png",
+      "relativePath": "textures/entity/ruby/bee/bee.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/bee/bee_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_angry.png",
+      "relativePath": "textures/entity/ruby/bee/bee_angry.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/bee/bee_nectar",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_nectar.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_nectar.png",
+      "relativePath": "textures/entity/ruby/bee/bee_nectar.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/bee/bee_angry_nectar",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_angry_nectar.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_angry_nectar.png",
+      "relativePath": "textures/entity/ruby/bee/bee_angry_nectar.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/bee/bee_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_baby.png",
+      "relativePath": "textures/entity/ruby/bee/bee_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/bee/bee_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_angry_baby.png",
+      "relativePath": "textures/entity/ruby/bee/bee_angry_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/bee/bee_nectar_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_nectar_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_nectar_baby.png",
+      "relativePath": "textures/entity/ruby/bee/bee_nectar_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/bee/bee_angry_nectar_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_angry_nectar_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_angry_nectar_baby.png",
+      "relativePath": "textures/entity/ruby/bee/bee_angry_nectar_baby.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_bee",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\bee.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\entity\\ruby_bee.entity.json",
+      "relativePath": "entity/ruby_bee.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/bee/bee",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee.png",
+      "texturePath": "textures/entity/ruby/bee/bee"
+    },
+    {
+      "identifier": "textures/entity/bee/bee_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_angry.png",
+      "texturePath": "textures/entity/ruby/bee/bee_angry"
+    },
+    {
+      "identifier": "textures/entity/bee/bee_nectar",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_nectar.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_nectar.png",
+      "texturePath": "textures/entity/ruby/bee/bee_nectar"
+    },
+    {
+      "identifier": "textures/entity/bee/bee_angry_nectar",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_angry_nectar.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_angry_nectar.png",
+      "texturePath": "textures/entity/ruby/bee/bee_angry_nectar"
+    },
+    {
+      "identifier": "textures/entity/bee/bee_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_baby.png",
+      "texturePath": "textures/entity/ruby/bee/bee_baby"
+    },
+    {
+      "identifier": "textures/entity/bee/bee_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_angry_baby.png",
+      "texturePath": "textures/entity/ruby/bee/bee_angry_baby"
+    },
+    {
+      "identifier": "textures/entity/bee/bee_nectar_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_nectar_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_nectar_baby.png",
+      "texturePath": "textures/entity/ruby/bee/bee_nectar_baby"
+    },
+    {
+      "identifier": "textures/entity/bee/bee_angry_nectar_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\bee\\bee_angry_nectar_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bee\\resource_pack\\textures\\entity\\ruby\\bee\\bee_angry_nectar_baby.png",
+      "texturePath": "textures/entity/ruby/bee/bee_angry_nectar_baby"
+    }
+  ]
+}

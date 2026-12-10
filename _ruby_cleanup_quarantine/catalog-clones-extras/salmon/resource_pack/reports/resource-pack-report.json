@@ -1,0 +1,58 @@
+{
+  "identifier": "orespawn:ruby_salmon",
+  "originalIdentifier": "minecraft:salmon",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\salmon\\resource_pack\\entity\\ruby_salmon.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 2,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 5
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.salmon",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\salmon.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\salmon\\resource_pack\\models\\entity\\salmon.geo.json",
+      "relativePath": "models/entity/salmon.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_salmon.salmon.flop",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\salmon.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\salmon\\resource_pack\\animations\\salmon.animation.json",
+      "relativePath": "animations/salmon.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.salmon",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\salmon.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\salmon\\resource_pack\\render_controllers\\salmon.render_controllers.json",
+      "relativePath": "render_controllers/salmon.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/salmon",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\salmon.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\salmon\\resource_pack\\textures\\entity\\ruby\\salmon\\salmon.png",
+      "relativePath": "textures/entity/ruby/salmon/salmon.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_salmon",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\salmon.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\salmon\\resource_pack\\entity\\ruby_salmon.entity.json",
+      "relativePath": "entity/ruby_salmon.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/fish/salmon",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\salmon.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\salmon\\resource_pack\\textures\\entity\\ruby\\salmon\\salmon.png",
+      "texturePath": "textures/entity/ruby/salmon/salmon"
+    }
+  ]
+}

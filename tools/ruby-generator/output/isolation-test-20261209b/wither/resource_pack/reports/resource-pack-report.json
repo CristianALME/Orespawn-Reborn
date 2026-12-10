@@ -1,0 +1,111 @@
+{
+  "identifier": "orespawn:ruby_wither",
+  "originalIdentifier": "minecraft:wither",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\entity\\ruby_wither.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 3,
+    "animationControllers": 0,
+    "renderControllers": 3,
+    "copiedTextures": 4,
+    "copiedFiles": 10
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_wither.witherBoss",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\wither_boss.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\models\\entity\\wither_boss.geo.json",
+      "relativePath": "models/entity/wither_boss.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_wither.witherBoss.armor",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\wither_boss_armor.v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\models\\entity\\wither_boss_armor.v1.0.geo.json",
+      "relativePath": "models/entity/wither_boss_armor.v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_wither.wither_boss.scale",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\wither_boss.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\animations\\wither_boss.animation.json",
+      "relativePath": "animations/wither_boss.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_wither.wither_boss",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\wither_boss.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\render_controllers\\wither_boss.render_controllers.json",
+      "relativePath": "render_controllers/wither_boss.render_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_wither.wither_boss_armor_white",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\wither_boss_armor.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\render_controllers\\wither_boss_armor.render_controllers.json",
+      "relativePath": "render_controllers/wither_boss_armor.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wither_boss/wither",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wither_boss\\wither.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\textures\\entity\\ruby\\wither\\wither.png",
+      "relativePath": "textures/entity/ruby/wither/wither.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wither_boss/wither_armor_white",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wither_boss\\wither_armor_white.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\textures\\entity\\ruby\\wither\\wither_armor_white.png",
+      "relativePath": "textures/entity/ruby/wither/wither_armor_white.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wither_boss/wither_armor_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wither_boss\\wither_armor_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\textures\\entity\\ruby\\wither\\wither_armor_blue.png",
+      "relativePath": "textures/entity/ruby/wither/wither_armor_blue.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wither_boss/wither_invulnerable",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wither_boss\\wither_invulnerable.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\textures\\entity\\ruby\\wither\\wither_invulnerable.png",
+      "relativePath": "textures/entity/ruby/wither/wither_invulnerable.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_wither",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\wither.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\entity\\ruby_wither.entity.json",
+      "relativePath": "entity/ruby_wither.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/wither_boss/wither",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wither_boss\\wither.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\textures\\entity\\ruby\\wither\\wither.png",
+      "texturePath": "textures/entity/ruby/wither/wither"
+    },
+    {
+      "identifier": "textures/entity/wither_boss/wither_armor_white",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wither_boss\\wither_armor_white.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\textures\\entity\\ruby\\wither\\wither_armor_white.png",
+      "texturePath": "textures/entity/ruby/wither/wither_armor_white"
+    },
+    {
+      "identifier": "textures/entity/wither_boss/wither_armor_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wither_boss\\wither_armor_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\textures\\entity\\ruby\\wither\\wither_armor_blue.png",
+      "texturePath": "textures/entity/ruby/wither/wither_armor_blue"
+    },
+    {
+      "identifier": "textures/entity/wither_boss/wither_invulnerable",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wither_boss\\wither_invulnerable.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\wither\\resource_pack\\textures\\entity\\ruby\\wither\\wither_invulnerable.png",
+      "texturePath": "textures/entity/ruby/wither/wither_invulnerable"
+    }
+  ]
+}

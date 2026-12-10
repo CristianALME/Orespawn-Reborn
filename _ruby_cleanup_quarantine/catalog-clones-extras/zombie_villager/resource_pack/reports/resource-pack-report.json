@@ -1,0 +1,124 @@
+{
+  "identifier": "orespawn:ruby_zombie_villager",
+  "originalIdentifier": "minecraft:zombie_villager",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\entity\\ruby_zombie_villager.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 19,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 5,
+    "copiedFiles": 11
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.zombie.villager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\zombie_villager.v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\models\\entity\\zombie_villager.v1.0.geo.json",
+      "relativePath": "models/entity/zombie_villager.v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_zombie_villager.humanoid.big_head",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\humanoid.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\animations\\humanoid.animation.json",
+      "relativePath": "animations/humanoid.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_zombie_villager.humanoid.base_pose.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "relativePath": "animations/skeleton.animations.v1.0.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_zombie_villager.zombie.attack_bare_hand",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\zombie.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\animations\\zombie.animation.json",
+      "relativePath": "animations/zombie.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.zombie_villager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\zombie_villager.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\render_controllers\\zombie_villager.render_controllers.json",
+      "relativePath": "render_controllers/zombie_villager.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/zombie_villager/zombie_smith",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie_villager\\zombie_smith.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\textures\\entity\\ruby\\zombie_villager\\zombie_smith.png",
+      "relativePath": "textures/entity/ruby/zombie_villager/zombie_smith.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/zombie_villager/zombie_butcher",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie_villager\\zombie_butcher.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\textures\\entity\\ruby\\zombie_villager\\zombie_butcher.png",
+      "relativePath": "textures/entity/ruby/zombie_villager/zombie_butcher.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/zombie_villager/zombie_librarian",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie_villager\\zombie_librarian.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\textures\\entity\\ruby\\zombie_villager\\zombie_librarian.png",
+      "relativePath": "textures/entity/ruby/zombie_villager/zombie_librarian.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/zombie_villager/zombie_priest",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie_villager\\zombie_priest.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\textures\\entity\\ruby\\zombie_villager\\zombie_priest.png",
+      "relativePath": "textures/entity/ruby/zombie_villager/zombie_priest.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/zombie_villager/zombie_farmer",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie_villager\\zombie_farmer.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\textures\\entity\\ruby\\zombie_villager\\zombie_farmer.png",
+      "relativePath": "textures/entity/ruby/zombie_villager/zombie_farmer.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_zombie_villager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\zombie_villager.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\entity\\ruby_zombie_villager.entity.json",
+      "relativePath": "entity/ruby_zombie_villager.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/zombie_villager/zombie_smith",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie_villager\\zombie_smith.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\textures\\entity\\ruby\\zombie_villager\\zombie_smith.png",
+      "texturePath": "textures/entity/ruby/zombie_villager/zombie_smith"
+    },
+    {
+      "identifier": "textures/entity/zombie_villager/zombie_butcher",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie_villager\\zombie_butcher.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\textures\\entity\\ruby\\zombie_villager\\zombie_butcher.png",
+      "texturePath": "textures/entity/ruby/zombie_villager/zombie_butcher"
+    },
+    {
+      "identifier": "textures/entity/zombie_villager/zombie_librarian",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie_villager\\zombie_librarian.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\textures\\entity\\ruby\\zombie_villager\\zombie_librarian.png",
+      "texturePath": "textures/entity/ruby/zombie_villager/zombie_librarian"
+    },
+    {
+      "identifier": "textures/entity/zombie_villager/zombie_priest",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie_villager\\zombie_priest.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\textures\\entity\\ruby\\zombie_villager\\zombie_priest.png",
+      "texturePath": "textures/entity/ruby/zombie_villager/zombie_priest"
+    },
+    {
+      "identifier": "textures/entity/zombie_villager/zombie_farmer",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie_villager\\zombie_farmer.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\zombie_villager\\resource_pack\\textures\\entity\\ruby\\zombie_villager\\zombie_farmer.png",
+      "texturePath": "textures/entity/ruby/zombie_villager/zombie_farmer"
+    }
+  ]
+}

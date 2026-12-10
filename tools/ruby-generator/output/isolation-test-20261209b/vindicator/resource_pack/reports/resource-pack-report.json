@@ -1,0 +1,65 @@
+{
+  "identifier": "orespawn:ruby_vindicator",
+  "originalIdentifier": "minecraft:vindicator",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\vindicator\\resource_pack\\entity\\ruby_vindicator.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 6,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 6
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_vindicator.vindicator",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\vindicator_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\vindicator\\resource_pack\\models\\entity\\vindicator_v1.0.geo.json",
+      "relativePath": "models/entity/vindicator_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_vindicator.humanoid.look_at_target.default.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\vindicator\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "relativePath": "animations/skeleton.animations.v1.0.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_vindicator.vindicator.base",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\vindicator.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\vindicator\\resource_pack\\animations\\vindicator.animation.json",
+      "relativePath": "animations/vindicator.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_vindicator.vindicator",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\vindicator.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\vindicator\\resource_pack\\render_controllers\\vindicator.render_controllers.json",
+      "relativePath": "render_controllers/vindicator.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/vindicator",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\vindicator.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\vindicator\\resource_pack\\textures\\entity\\ruby\\vindicator\\vindicator.png",
+      "relativePath": "textures/entity/ruby/vindicator/vindicator.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_vindicator",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\vindicator.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\vindicator\\resource_pack\\entity\\ruby_vindicator.entity.json",
+      "relativePath": "entity/ruby_vindicator.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/vindicator",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\vindicator.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\vindicator\\resource_pack\\textures\\entity\\ruby\\vindicator\\vindicator.png",
+      "texturePath": "textures/entity/ruby/vindicator/vindicator"
+    }
+  ]
+}

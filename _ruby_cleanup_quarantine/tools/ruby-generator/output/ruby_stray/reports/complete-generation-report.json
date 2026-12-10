@@ -1,0 +1,88 @@
+{
+  "generator": "Orespawn Ruby Generator",
+  "version": "0.3.0",
+  "profile": "Ruby Stray",
+  "profileId": "ruby_stray",
+  "identifier": "orespawn:ruby_stray_generated",
+  "source": {
+    "behaviorEntity": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\behavior_pack\\entities\\stray.json",
+    "clientEntity": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\stray.entity.json"
+  },
+  "behaviorPack": {
+    "valid": true,
+    "output": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_stray\\behavior_pack\\entities\\ruby_stray.json",
+    "errors": [],
+    "changes": [
+      {
+        "type": "IDENTIFIER",
+        "from": "minecraft:stray",
+        "to": "orespawn:ruby_stray_generated"
+      },
+      {
+        "operation": "set",
+        "path": [
+          "minecraft:entity",
+          "components",
+          "minecraft:type_family",
+          "family"
+        ],
+        "oldValue": [
+          "stray",
+          "skeleton",
+          "monster",
+          "mob",
+          "undead"
+        ],
+        "newValue": [
+          "stray",
+          "skeleton",
+          "monster",
+          "mob",
+          "undead",
+          "orespawn_ruby_ally"
+        ]
+      },
+      {
+        "type": "TRANSFORMATION_REDIRECT",
+        "path": [
+          "component_groups",
+          "minecraft:revert_to_skeleton",
+          "minecraft:transformation",
+          "into"
+        ],
+        "from": "minecraft:skeleton",
+        "to": "orespawn:ruby_skeleton_generated"
+      },
+      {
+        "operation": "applyRubyCombatRules",
+        "component": "minecraft:behavior.nearest_attackable_target",
+        "hostileFamilies": 38,
+        "excludedFamilies": 41
+      },
+      {
+        "operation": "applyRubyCombatRules",
+        "component": "minecraft:behavior.hurt_by_target",
+        "hostileFamilies": 38,
+        "excludedFamilies": 41
+      }
+    ],
+    "combatRules": {
+      "applied": true,
+      "componentsModified": 2
+    }
+  },
+  "resourcePack": {
+    "valid": true,
+    "output": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_stray\\resource_pack\\entity\\ruby_stray_generated.entity.json",
+    "copiedFiles": 10,
+    "textures": 2,
+    "dependencies": 24,
+    "traversal": {
+      "visitedResources": 18,
+      "pendingResources": 0
+    },
+    "unresolved": [],
+    "errors": []
+  },
+  "complete": true
+}

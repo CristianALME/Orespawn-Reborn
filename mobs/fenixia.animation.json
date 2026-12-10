@@ -1,0 +1,25 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.butter_fly.move": {
+			"loop": true,
+			"animation_length": 0.64,
+			"bones": {
+				"wing": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.3167": [0, 0, -85],
+						"0.6333": [0, 0, 0]
+					}
+				},
+				"wing2": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.3167": [0, 0, 85],
+						"0.6333": [0, 0, 0]
+					}
+				}
+			}
+		}
+	}
+}

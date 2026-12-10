@@ -1,0 +1,143 @@
+ORESPAWN RUBY - CANDIDATOS
+=========================
+
+Candidatos: 91
+Excluidos: 37
+
+CANDIDATOS POR CATEGORIA:
+standard: 87
+hostile: 2
+neutral_adapted: 1
+variant_implementation: 1
+
+CRIATURAS CANDIDATAS:
+minecraft:allay | standard | RP OK | Familia mob
+minecraft:armadillo | standard | RP OK | Familia mob
+minecraft:axolotl | standard | RP OK | Familia mob
+minecraft:bat | standard | RP OK | Familia mob
+minecraft:bee | standard | RP OK | Familia mob
+minecraft:blaze | standard | RP OK | Familia mob
+minecraft:bogged | standard | RP OK | Familia mob
+minecraft:breeze | standard | RP OK | Familia mob
+minecraft:camel | standard | RP OK | Familia mob
+minecraft:camel_husk | standard | RP OK | Familia mob
+minecraft:cat | standard | RP OK | Familia mob
+minecraft:cave_spider | standard | RP OK | Familia mob
+minecraft:chicken | standard | RP OK | Familia mob
+minecraft:cod | standard | RP OK | Tiene salud y movimiento
+minecraft:copper_golem | standard | RP OK | Familia mob
+minecraft:cow | standard | RP OK | Familia mob
+minecraft:creaking | standard | RP OK | Familia mob
+minecraft:creeper | standard | RP OK | Familia mob
+minecraft:dolphin | standard | RP OK | Familia mob
+minecraft:donkey | standard | RP OK | Familia mob
+minecraft:drowned | standard | RP OK | Tiene salud y movimiento
+minecraft:elder_guardian | standard | RP OK | Familia mob
+minecraft:ender_dragon | standard | RP OK | Familia mob
+minecraft:enderman | standard | RP OK | Familia mob
+minecraft:endermite | standard | RP OK | Familia mob
+minecraft:evocation_illager | standard | RP OK | Familia mob
+minecraft:fox | standard | RP OK | Familia mob
+minecraft:frog | standard | RP OK | Familia mob
+minecraft:ghast | standard | RP OK | Familia mob
+minecraft:glow_squid | standard | RP OK | Familia mob
+minecraft:goat | standard | RP OK | Tiene salud y movimiento
+minecraft:guardian | standard | RP OK | Familia mob
+minecraft:happy_ghast | standard | RP OK | Familia mob
+minecraft:hoglin | hostile | RP OK | Mob hostil confirmado en la lista de referencia
+minecraft:horse | standard | RP OK | Familia mob
+minecraft:husk | standard | RP OK | Familia mob
+minecraft:iron_golem | standard | RP OK | Familia mob
+minecraft:llama | standard | RP OK | Familia mob
+minecraft:magma_cube | standard | RP OK | Familia mob
+minecraft:mooshroom | standard | RP OK | Familia mob
+minecraft:mule | standard | RP OK | Familia mob
+minecraft:nautilus | standard | RP OK | Familia mob
+minecraft:npc | standard | RP OK | Familia mob
+minecraft:ocelot | standard | RP OK | Familia mob
+minecraft:panda | standard | RP OK | Tiene salud y movimiento
+minecraft:parched | standard | RP OK | Familia mob
+minecraft:parrot | standard | RP OK | Tiene salud y movimiento
+minecraft:phantom | standard | RP OK | Familia mob
+minecraft:pig | standard | RP OK | Familia mob
+minecraft:piglin | neutral_adapted | RP OK | Mob neutral incorporado voluntariamente para adaptación Ruby
+minecraft:piglin_brute | standard | RP OK | Tiene salud y movimiento
+minecraft:pillager | standard | RP OK | Familia mob
+minecraft:polar_bear | standard | RP OK | Familia mob
+minecraft:pufferfish | standard | RP OK | Tiene salud y movimiento
+minecraft:rabbit | standard | RP OK | Familia mob
+minecraft:ravager | standard | RP OK | Familia mob
+minecraft:salmon | standard | RP OK | Tiene salud y movimiento
+minecraft:sheep | standard | RP OK | Familia mob
+minecraft:shulker | standard | RP OK | Familia mob
+minecraft:silverfish | standard | RP OK | Familia mob
+minecraft:skeleton | standard | RP OK | Familia mob
+minecraft:skeleton_horse | standard | RP OK | Familia mob
+minecraft:slime | standard | RP OK | Familia mob
+minecraft:sniffer | standard | RP OK | Familia mob
+minecraft:snow_golem | standard | RP OK | Familia mob
+minecraft:spider | standard | RP OK | Familia mob
+minecraft:squid | standard | RP OK | Familia mob
+minecraft:stray | standard | RP OK | Familia mob
+minecraft:strider | standard | RP OK | Familia mob
+minecraft:sulfur_cube | standard | RP OK | Familia mob
+minecraft:tadpole | standard | RP OK | Familia mob
+minecraft:trader_llama | standard | RP OK | Familia mob
+minecraft:tropicalfish | standard | RP OK | Tiene salud y movimiento
+minecraft:turtle | standard | RP OK | Tiene salud y movimiento
+minecraft:vex | standard | RP OK | Familia mob
+minecraft:villager | standard | RP OK | Familia mob
+minecraft:villager_v2 | standard | RP OK | Familia mob
+minecraft:vindicator | standard | RP OK | Familia mob
+minecraft:wandering_trader | standard | RP OK | Familia mob
+minecraft:warden | standard | RP OK | Familia mob
+minecraft:witch | standard | RP OK | Familia mob
+minecraft:wither | standard | RP OK | Familia mob
+minecraft:wither_skeleton | standard | RP OK | Familia mob
+minecraft:wolf | standard | RP OK | Familia mob
+minecraft:zoglin | standard | RP OK | Tiene salud y movimiento
+minecraft:zombie | standard | RP OK | Familia mob
+minecraft:zombie_horse | standard | RP OK | Familia mob
+minecraft:zombie_nautilus | standard | RP OK | Familia mob
+minecraft:zombie_pigman | standard | RP OK | Tiene salud y movimiento
+minecraft:zombie_villager | hostile | RP OK | Mob hostil confirmado en la lista de referencia
+minecraft:zombie_villager_v2 | variant_implementation | RP OK | Implementación alternativa presente en los Samples oficiales
+
+ENTIDADES EXCLUIDAS:
+minecraft:area_effect_cloud | Pendiente de clasificación
+minecraft:armor_stand | Familia excluida: inanimate
+minecraft:arrow | Familia excluida: projectile
+minecraft:boat | Familia excluida: inanimate
+minecraft:breeze_wind_charge_projectile | Familia excluida: projectile
+minecraft:chest_boat | Familia excluida: inanimate
+minecraft:chest_minecart | Familia excluida: inanimate
+minecraft:command_block_minecart | Familia excluida: inanimate
+minecraft:cushion | Familia excluida: inanimate
+minecraft:dragon_fireball | Familia excluida: projectile
+minecraft:egg | Familia excluida: projectile
+minecraft:ender_crystal | Pendiente de clasificación
+minecraft:ender_pearl | Familia excluida: projectile
+minecraft:eye_of_ender_signal | Pendiente de clasificación
+minecraft:fireball | Familia excluida: projectile
+minecraft:fireworks_rocket | Familia excluida: projectile
+minecraft:fishing_hook | Familia excluida: projectile
+minecraft:hopper_minecart | Familia excluida: inanimate
+minecraft:lightning_bolt | Pendiente de clasificación
+minecraft:lingering_potion | Familia excluida: projectile
+minecraft:llama_spit | Familia excluida: projectile
+minecraft:minecart | Familia excluida: inanimate
+minecraft:ominous_item_spawner | Pendiente de clasificación
+minecraft:player | Jugador
+minecraft:shulker_bullet | Familia excluida: projectile
+minecraft:small_fireball | Familia excluida: projectile
+minecraft:snowball | Familia excluida: projectile
+minecraft:splash_potion | Familia excluida: projectile
+minecraft:thrown_trident | Familia excluida: projectile
+minecraft:tnt | Familia excluida: inanimate
+minecraft:tnt_minecart | Familia excluida: inanimate
+minecraft:tripod_camera | Familia excluida: inanimate
+minecraft:wind_charge_projectile | Familia excluida: projectile
+minecraft:wither_skull | Familia excluida: projectile
+minecraft:wither_skull_dangerous | Familia excluida: projectile
+minecraft:xp_bottle | Familia excluida: projectile
+minecraft:xp_orb | Familia excluida: inanimate

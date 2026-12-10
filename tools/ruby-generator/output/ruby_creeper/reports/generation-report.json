@@ -1,0 +1,27 @@
+{
+  "profile": "Ruby Creeper",
+  "source": "minecraft:creeper",
+  "generated": "orespawn:ruby_creeper_generated",
+  "validation": {
+    "valid": true,
+    "errors": []
+  },
+  "changes": [
+    {
+      "type": "IDENTIFIER",
+      "from": "minecraft:creeper",
+      "to": "orespawn:ruby_creeper_generated"
+    },
+    {
+      "operation": "appendUnique",
+      "path": [
+        "minecraft:entity",
+        "components",
+        "minecraft:type_family",
+        "family"
+      ],
+      "value": "orespawn_ruby_ally"
+    }
+  ],
+  "output": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\behavior_pack\\entities\\ruby_creeper.json"
+}

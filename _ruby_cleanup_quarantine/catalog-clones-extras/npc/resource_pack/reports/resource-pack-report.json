@@ -1,0 +1,832 @@
+{
+  "identifier": "orespawn:ruby_npc",
+  "originalIdentifier": "minecraft:npc",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\entity\\ruby_npc.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 4,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 60,
+    "copiedFiles": 65
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.npc",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\npc.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\models\\entity\\npc.geo.json",
+      "relativePath": "models/entity/npc.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_npc.npc.general",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\npc.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\animations\\npc.animation.json",
+      "relativePath": "animations/npc.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_npc.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.npc",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\npc.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\render_controllers\\npc.render_controllers.json",
+      "relativePath": "render_controllers/npc.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_1.png",
+      "relativePath": "textures/entity/ruby/npc/npc_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_2.png",
+      "relativePath": "textures/entity/ruby/npc/npc_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_3.png",
+      "relativePath": "textures/entity/ruby/npc/npc_3.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_4.png",
+      "relativePath": "textures/entity/ruby/npc/npc_4.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_5.png",
+      "relativePath": "textures/entity/ruby/npc/npc_5.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_6",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_6.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_6.png",
+      "relativePath": "textures/entity/ruby/npc/npc_6.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_7",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_7.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_7.png",
+      "relativePath": "textures/entity/ruby/npc/npc_7.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_8",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_8.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_8.png",
+      "relativePath": "textures/entity/ruby/npc/npc_8.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_9",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_9.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_9.png",
+      "relativePath": "textures/entity/ruby/npc/npc_9.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_10",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_10.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_10.png",
+      "relativePath": "textures/entity/ruby/npc/npc_10.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_scientist_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_1.png",
+      "relativePath": "textures/entity/ruby/npc/npc_scientist_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_scientist_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_2.png",
+      "relativePath": "textures/entity/ruby/npc/npc_scientist_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_scientist_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_3.png",
+      "relativePath": "textures/entity/ruby/npc/npc_scientist_3.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_scientist_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_4.png",
+      "relativePath": "textures/entity/ruby/npc/npc_scientist_4.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_scientist_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_5.png",
+      "relativePath": "textures/entity/ruby/npc/npc_scientist_5.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_scientist_6",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_6.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_6.png",
+      "relativePath": "textures/entity/ruby/npc/npc_scientist_6.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_scientist_7",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_7.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_7.png",
+      "relativePath": "textures/entity/ruby/npc/npc_scientist_7.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_scientist_8",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_8.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_8.png",
+      "relativePath": "textures/entity/ruby/npc/npc_scientist_8.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_scientist_9",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_9.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_9.png",
+      "relativePath": "textures/entity/ruby/npc/npc_scientist_9.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_scientist_10",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_10.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_10.png",
+      "relativePath": "textures/entity/ruby/npc/npc_scientist_10.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_apiary_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_apiary_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_apiary_1.png",
+      "relativePath": "textures/entity/ruby/npc/npc_apiary_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_apiary_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_apiary_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_apiary_2.png",
+      "relativePath": "textures/entity/ruby/npc/npc_apiary_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_apiary_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_apiary_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_apiary_3.png",
+      "relativePath": "textures/entity/ruby/npc/npc_apiary_3.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_apiary_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_apiary_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_apiary_4.png",
+      "relativePath": "textures/entity/ruby/npc/npc_apiary_4.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_apiary_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_apiary_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_apiary_5.png",
+      "relativePath": "textures/entity/ruby/npc/npc_apiary_5.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_teacher_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_teacher_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_teacher_1.png",
+      "relativePath": "textures/entity/ruby/npc/npc_teacher_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_teacher_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_teacher_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_teacher_2.png",
+      "relativePath": "textures/entity/ruby/npc/npc_teacher_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_teacher_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_teacher_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_teacher_3.png",
+      "relativePath": "textures/entity/ruby/npc/npc_teacher_3.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_teacher_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_teacher_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_teacher_4.png",
+      "relativePath": "textures/entity/ruby/npc/npc_teacher_4.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_teacher_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_teacher_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_teacher_5.png",
+      "relativePath": "textures/entity/ruby/npc/npc_teacher_5.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_construction_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_construction_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_construction_1.png",
+      "relativePath": "textures/entity/ruby/npc/npc_construction_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_construction_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_construction_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_construction_2.png",
+      "relativePath": "textures/entity/ruby/npc/npc_construction_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_construction_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_construction_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_construction_3.png",
+      "relativePath": "textures/entity/ruby/npc/npc_construction_3.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_construction_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_construction_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_construction_4.png",
+      "relativePath": "textures/entity/ruby/npc/npc_construction_4.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_construction_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_construction_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_construction_5.png",
+      "relativePath": "textures/entity/ruby/npc/npc_construction_5.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Agriculture_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_1.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Agriculture_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Agriculture_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_2.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Agriculture_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Agriculture_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_3.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Agriculture_3.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Agriculture_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_4.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Agriculture_4.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Agriculture_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_5.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Agriculture_5.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Agriculture_6",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_6.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_6.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Agriculture_6.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Agriculture_7",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_7.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_7.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Agriculture_7.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Agriculture_8",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_8.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_8.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Agriculture_8.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Agriculture_9",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_9.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_9.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Agriculture_9.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Agriculture_10",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_10.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_10.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Agriculture_10.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_BusinessMobs_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_BusinessMobs_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_BusinessMobs_1.png",
+      "relativePath": "textures/entity/ruby/npc/npc_BusinessMobs_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_BusinessMobs_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_BusinessMobs_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_BusinessMobs_2.png",
+      "relativePath": "textures/entity/ruby/npc/npc_BusinessMobs_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_BusinessMobs_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_BusinessMobs_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_BusinessMobs_3.png",
+      "relativePath": "textures/entity/ruby/npc/npc_BusinessMobs_3.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_BusinessMobs_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_BusinessMobs_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_BusinessMobs_4.png",
+      "relativePath": "textures/entity/ruby/npc/npc_BusinessMobs_4.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_BusinessMobs_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_BusinessMobs_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_BusinessMobs_5.png",
+      "relativePath": "textures/entity/ruby/npc/npc_BusinessMobs_5.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_EverydayBusiness_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_EverydayBusiness_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_EverydayBusiness_1.png",
+      "relativePath": "textures/entity/ruby/npc/npc_EverydayBusiness_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_EverydayBusiness_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_EverydayBusiness_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_EverydayBusiness_2.png",
+      "relativePath": "textures/entity/ruby/npc/npc_EverydayBusiness_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_EverydayBusiness_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_EverydayBusiness_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_EverydayBusiness_3.png",
+      "relativePath": "textures/entity/ruby/npc/npc_EverydayBusiness_3.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_EverydayBusiness_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_EverydayBusiness_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_EverydayBusiness_4.png",
+      "relativePath": "textures/entity/ruby/npc/npc_EverydayBusiness_4.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_EverydayBusiness_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_EverydayBusiness_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_EverydayBusiness_5.png",
+      "relativePath": "textures/entity/ruby/npc/npc_EverydayBusiness_5.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Kiosk_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Kiosk_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Kiosk_1.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Kiosk_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Kiosk_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Kiosk_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Kiosk_2.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Kiosk_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Kiosk_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Kiosk_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Kiosk_3.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Kiosk_3.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Kiosk_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Kiosk_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Kiosk_4.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Kiosk_4.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/npc/npc_Kiosk_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Kiosk_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Kiosk_5.png",
+      "relativePath": "textures/entity/ruby/npc/npc_Kiosk_5.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_npc",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\npc.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\entity\\ruby_npc.entity.json",
+      "relativePath": "entity/ruby_npc.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/npc/npc_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_1.png",
+      "texturePath": "textures/entity/ruby/npc/npc_1"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_2.png",
+      "texturePath": "textures/entity/ruby/npc/npc_2"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_3.png",
+      "texturePath": "textures/entity/ruby/npc/npc_3"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_4.png",
+      "texturePath": "textures/entity/ruby/npc/npc_4"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_5.png",
+      "texturePath": "textures/entity/ruby/npc/npc_5"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_6",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_6.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_6.png",
+      "texturePath": "textures/entity/ruby/npc/npc_6"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_7",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_7.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_7.png",
+      "texturePath": "textures/entity/ruby/npc/npc_7"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_8",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_8.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_8.png",
+      "texturePath": "textures/entity/ruby/npc/npc_8"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_9",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_9.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_9.png",
+      "texturePath": "textures/entity/ruby/npc/npc_9"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_10",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_10.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_10.png",
+      "texturePath": "textures/entity/ruby/npc/npc_10"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_scientist_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_1.png",
+      "texturePath": "textures/entity/ruby/npc/npc_scientist_1"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_scientist_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_2.png",
+      "texturePath": "textures/entity/ruby/npc/npc_scientist_2"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_scientist_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_3.png",
+      "texturePath": "textures/entity/ruby/npc/npc_scientist_3"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_scientist_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_4.png",
+      "texturePath": "textures/entity/ruby/npc/npc_scientist_4"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_scientist_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_5.png",
+      "texturePath": "textures/entity/ruby/npc/npc_scientist_5"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_scientist_6",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_6.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_6.png",
+      "texturePath": "textures/entity/ruby/npc/npc_scientist_6"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_scientist_7",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_7.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_7.png",
+      "texturePath": "textures/entity/ruby/npc/npc_scientist_7"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_scientist_8",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_8.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_8.png",
+      "texturePath": "textures/entity/ruby/npc/npc_scientist_8"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_scientist_9",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_9.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_9.png",
+      "texturePath": "textures/entity/ruby/npc/npc_scientist_9"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_scientist_10",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_scientist_10.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_scientist_10.png",
+      "texturePath": "textures/entity/ruby/npc/npc_scientist_10"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_apiary_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_apiary_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_apiary_1.png",
+      "texturePath": "textures/entity/ruby/npc/npc_apiary_1"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_apiary_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_apiary_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_apiary_2.png",
+      "texturePath": "textures/entity/ruby/npc/npc_apiary_2"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_apiary_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_apiary_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_apiary_3.png",
+      "texturePath": "textures/entity/ruby/npc/npc_apiary_3"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_apiary_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_apiary_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_apiary_4.png",
+      "texturePath": "textures/entity/ruby/npc/npc_apiary_4"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_apiary_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_apiary_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_apiary_5.png",
+      "texturePath": "textures/entity/ruby/npc/npc_apiary_5"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_teacher_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_teacher_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_teacher_1.png",
+      "texturePath": "textures/entity/ruby/npc/npc_teacher_1"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_teacher_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_teacher_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_teacher_2.png",
+      "texturePath": "textures/entity/ruby/npc/npc_teacher_2"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_teacher_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_teacher_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_teacher_3.png",
+      "texturePath": "textures/entity/ruby/npc/npc_teacher_3"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_teacher_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_teacher_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_teacher_4.png",
+      "texturePath": "textures/entity/ruby/npc/npc_teacher_4"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_teacher_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_teacher_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_teacher_5.png",
+      "texturePath": "textures/entity/ruby/npc/npc_teacher_5"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_construction_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_construction_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_construction_1.png",
+      "texturePath": "textures/entity/ruby/npc/npc_construction_1"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_construction_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_construction_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_construction_2.png",
+      "texturePath": "textures/entity/ruby/npc/npc_construction_2"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_construction_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_construction_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_construction_3.png",
+      "texturePath": "textures/entity/ruby/npc/npc_construction_3"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_construction_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_construction_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_construction_4.png",
+      "texturePath": "textures/entity/ruby/npc/npc_construction_4"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_construction_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_construction_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_construction_5.png",
+      "texturePath": "textures/entity/ruby/npc/npc_construction_5"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Agriculture_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_1.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Agriculture_1"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Agriculture_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_2.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Agriculture_2"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Agriculture_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_3.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Agriculture_3"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Agriculture_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_4.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Agriculture_4"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Agriculture_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_5.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Agriculture_5"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Agriculture_6",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_6.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_6.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Agriculture_6"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Agriculture_7",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_7.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_7.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Agriculture_7"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Agriculture_8",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_8.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_8.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Agriculture_8"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Agriculture_9",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_9.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_9.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Agriculture_9"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Agriculture_10",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Agriculture_10.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Agriculture_10.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Agriculture_10"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_BusinessMobs_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_BusinessMobs_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_BusinessMobs_1.png",
+      "texturePath": "textures/entity/ruby/npc/npc_BusinessMobs_1"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_BusinessMobs_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_BusinessMobs_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_BusinessMobs_2.png",
+      "texturePath": "textures/entity/ruby/npc/npc_BusinessMobs_2"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_BusinessMobs_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_BusinessMobs_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_BusinessMobs_3.png",
+      "texturePath": "textures/entity/ruby/npc/npc_BusinessMobs_3"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_BusinessMobs_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_BusinessMobs_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_BusinessMobs_4.png",
+      "texturePath": "textures/entity/ruby/npc/npc_BusinessMobs_4"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_BusinessMobs_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_BusinessMobs_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_BusinessMobs_5.png",
+      "texturePath": "textures/entity/ruby/npc/npc_BusinessMobs_5"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_EverydayBusiness_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_EverydayBusiness_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_EverydayBusiness_1.png",
+      "texturePath": "textures/entity/ruby/npc/npc_EverydayBusiness_1"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_EverydayBusiness_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_EverydayBusiness_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_EverydayBusiness_2.png",
+      "texturePath": "textures/entity/ruby/npc/npc_EverydayBusiness_2"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_EverydayBusiness_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_EverydayBusiness_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_EverydayBusiness_3.png",
+      "texturePath": "textures/entity/ruby/npc/npc_EverydayBusiness_3"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_EverydayBusiness_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_EverydayBusiness_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_EverydayBusiness_4.png",
+      "texturePath": "textures/entity/ruby/npc/npc_EverydayBusiness_4"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_EverydayBusiness_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_EverydayBusiness_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_EverydayBusiness_5.png",
+      "texturePath": "textures/entity/ruby/npc/npc_EverydayBusiness_5"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Kiosk_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Kiosk_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Kiosk_1.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Kiosk_1"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Kiosk_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Kiosk_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Kiosk_2.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Kiosk_2"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Kiosk_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Kiosk_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Kiosk_3.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Kiosk_3"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Kiosk_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Kiosk_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Kiosk_4.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Kiosk_4"
+    },
+    {
+      "identifier": "textures/entity/npc/npc_Kiosk_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\npc\\npc_Kiosk_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\npc\\resource_pack\\textures\\entity\\ruby\\npc\\npc_Kiosk_5.png",
+      "texturePath": "textures/entity/ruby/npc/npc_Kiosk_5"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "identifier": "orespawn:ruby_wither_skeleton",
+  "originalIdentifier": "minecraft:wither_skeleton",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wither_skeleton\\resource_pack\\entity\\ruby_wither_skeleton.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 18,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 6
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.skeleton.wither",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\wither_skeleton.v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wither_skeleton\\resource_pack\\models\\entity\\wither_skeleton.v1.0.geo.json",
+      "relativePath": "models/entity/wither_skeleton.v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_wither_skeleton.humanoid.base_pose.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wither_skeleton\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "relativePath": "animations/skeleton.animations.v1.0.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_wither_skeleton.wither_skeleton.attack",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\wither_skeleton.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wither_skeleton\\resource_pack\\animations\\wither_skeleton.animation.json",
+      "relativePath": "animations/wither_skeleton.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.wither_skeleton",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\wither_skeleton.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wither_skeleton\\resource_pack\\render_controllers\\wither_skeleton.render_controllers.json",
+      "relativePath": "render_controllers/wither_skeleton.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/skeleton/wither_skeleton",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\wither_skeleton.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wither_skeleton\\resource_pack\\textures\\entity\\ruby\\wither_skeleton\\wither_skeleton.png",
+      "relativePath": "textures/entity/ruby/wither_skeleton/wither_skeleton.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_wither_skeleton",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\wither_skeleton.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wither_skeleton\\resource_pack\\entity\\ruby_wither_skeleton.entity.json",
+      "relativePath": "entity/ruby_wither_skeleton.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/skeleton/wither_skeleton",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\wither_skeleton.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wither_skeleton\\resource_pack\\textures\\entity\\ruby\\wither_skeleton\\wither_skeleton.png",
+      "texturePath": "textures/entity/ruby/wither_skeleton/wither_skeleton"
+    }
+  ]
+}

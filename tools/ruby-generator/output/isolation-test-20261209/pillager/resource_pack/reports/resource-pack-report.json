@@ -1,0 +1,79 @@
+{
+  "identifier": "orespawn:ruby_pillager",
+  "originalIdentifier": "minecraft:pillager",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\pillager\\resource_pack\\entity\\ruby_pillager.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 14,
+    "animationControllers": 8,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 8
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.pillager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\pillager.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\pillager\\resource_pack\\models\\entity\\pillager.geo.json",
+      "relativePath": "models/entity/pillager.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_pillager.humanoid.base_pose",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\humanoid.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\pillager\\resource_pack\\animations\\humanoid.animation.json",
+      "relativePath": "animations/humanoid.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_pillager.pillager.crossbow.hold",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\pillager.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\pillager\\resource_pack\\animations\\pillager.animation.json",
+      "relativePath": "animations/pillager.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_pillager.humanoid.base_pose",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\pillager\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "relativePath": "animation_controllers/humanoid.animation_controllers.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_pillager.pillager.attack",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\pillager.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\pillager\\resource_pack\\animation_controllers\\pillager.animation_controllers.json",
+      "relativePath": "animation_controllers/pillager.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_pillager.pillager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\pillager.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\pillager\\resource_pack\\render_controllers\\pillager.render_controllers.json",
+      "relativePath": "render_controllers/pillager.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/pillager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\pillager.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\pillager\\resource_pack\\textures\\entity\\ruby\\pillager\\pillager.png",
+      "relativePath": "textures/entity/ruby/pillager/pillager.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_pillager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\pillager.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\pillager\\resource_pack\\entity\\ruby_pillager.entity.json",
+      "relativePath": "entity/ruby_pillager.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/pillager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\pillager.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\pillager\\resource_pack\\textures\\entity\\ruby\\pillager\\pillager.png",
+      "texturePath": "textures/entity/ruby/pillager/pillager"
+    }
+  ]
+}

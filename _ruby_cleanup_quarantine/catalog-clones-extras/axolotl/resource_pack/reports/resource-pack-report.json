@@ -1,0 +1,189 @@
+{
+  "identifier": "orespawn:ruby_axolotl",
+  "originalIdentifier": "minecraft:axolotl",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\entity\\ruby_axolotl.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 15,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 10,
+    "copiedFiles": 16
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_axolotl.axolotl",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\axolotl.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\models\\entity\\axolotl.geo.json",
+      "relativePath": "models/entity/axolotl.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_axolotl.axolotl.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\baby_axolotl.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\models\\entity\\baby_axolotl.geo.json",
+      "relativePath": "models/entity/baby_axolotl.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_axolotl.axolotl.idle_underwater",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\axolotl.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\animations\\axolotl.animation.json",
+      "relativePath": "animations/axolotl.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_axolotl.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.axolotl.v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\axolotl.v2.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\render_controllers\\axolotl.v2.render_controllers.json",
+      "relativePath": "render_controllers/axolotl.v2.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/axolotl/axolotl_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_blue.png",
+      "relativePath": "textures/entity/ruby/axolotl/axolotl_blue.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/axolotl/axolotl_cyan",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_cyan.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_cyan.png",
+      "relativePath": "textures/entity/ruby/axolotl/axolotl_cyan.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/axolotl/axolotl_gold",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_gold.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_gold.png",
+      "relativePath": "textures/entity/ruby/axolotl/axolotl_gold.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/axolotl/axolotl_lucy",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_lucy.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_lucy.png",
+      "relativePath": "textures/entity/ruby/axolotl/axolotl_lucy.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/axolotl/axolotl_wild",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_wild.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_wild.png",
+      "relativePath": "textures/entity/ruby/axolotl/axolotl_wild.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/axolotl/axolotl_blue_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_blue_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_blue_baby.png",
+      "relativePath": "textures/entity/ruby/axolotl/axolotl_blue_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/axolotl/axolotl_cyan_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_cyan_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_cyan_baby.png",
+      "relativePath": "textures/entity/ruby/axolotl/axolotl_cyan_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/axolotl/axolotl_gold_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_gold_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_gold_baby.png",
+      "relativePath": "textures/entity/ruby/axolotl/axolotl_gold_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/axolotl/axolotl_lucy_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_lucy_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_lucy_baby.png",
+      "relativePath": "textures/entity/ruby/axolotl/axolotl_lucy_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/axolotl/axolotl_wild_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_wild_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_wild_baby.png",
+      "relativePath": "textures/entity/ruby/axolotl/axolotl_wild_baby.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_axolotl",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\axolotl.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\entity\\ruby_axolotl.entity.json",
+      "relativePath": "entity/ruby_axolotl.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/axolotl/axolotl_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_blue.png",
+      "texturePath": "textures/entity/ruby/axolotl/axolotl_blue"
+    },
+    {
+      "identifier": "textures/entity/axolotl/axolotl_cyan",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_cyan.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_cyan.png",
+      "texturePath": "textures/entity/ruby/axolotl/axolotl_cyan"
+    },
+    {
+      "identifier": "textures/entity/axolotl/axolotl_gold",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_gold.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_gold.png",
+      "texturePath": "textures/entity/ruby/axolotl/axolotl_gold"
+    },
+    {
+      "identifier": "textures/entity/axolotl/axolotl_lucy",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_lucy.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_lucy.png",
+      "texturePath": "textures/entity/ruby/axolotl/axolotl_lucy"
+    },
+    {
+      "identifier": "textures/entity/axolotl/axolotl_wild",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_wild.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_wild.png",
+      "texturePath": "textures/entity/ruby/axolotl/axolotl_wild"
+    },
+    {
+      "identifier": "textures/entity/axolotl/axolotl_blue_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_blue_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_blue_baby.png",
+      "texturePath": "textures/entity/ruby/axolotl/axolotl_blue_baby"
+    },
+    {
+      "identifier": "textures/entity/axolotl/axolotl_cyan_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_cyan_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_cyan_baby.png",
+      "texturePath": "textures/entity/ruby/axolotl/axolotl_cyan_baby"
+    },
+    {
+      "identifier": "textures/entity/axolotl/axolotl_gold_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_gold_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_gold_baby.png",
+      "texturePath": "textures/entity/ruby/axolotl/axolotl_gold_baby"
+    },
+    {
+      "identifier": "textures/entity/axolotl/axolotl_lucy_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_lucy_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_lucy_baby.png",
+      "texturePath": "textures/entity/ruby/axolotl/axolotl_lucy_baby"
+    },
+    {
+      "identifier": "textures/entity/axolotl/axolotl_wild_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\axolotl\\axolotl_wild_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\axolotl\\resource_pack\\textures\\entity\\ruby\\axolotl\\axolotl_wild_baby.png",
+      "texturePath": "textures/entity/ruby/axolotl/axolotl_wild_baby"
+    }
+  ]
+}

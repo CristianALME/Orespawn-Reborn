@@ -1,0 +1,104 @@
+{
+  "identifier": "orespawn:ruby_skeleton_horse",
+  "originalIdentifier": "minecraft:skeleton_horse",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\entity\\ruby_skeleton_horse.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 6,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 4,
+    "copiedFiles": 9
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_skeleton_horse.horse.v3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\horse_v3.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\models\\entity\\horse_v3.geo.json",
+      "relativePath": "models/entity/horse_v3.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_skeleton_horse.horse.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\baby_horse.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\models\\entity\\baby_horse.geo.json",
+      "relativePath": "models/entity/baby_horse.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_skeleton_horse.horse.v3.baby_transform",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\horse_v3.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\animations\\horse_v3.animation.json",
+      "relativePath": "animations/horse_v3.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.skeleton_horse.v4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\skeleton_horse.v4.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\render_controllers\\skeleton_horse.v4.render_controllers.json",
+      "relativePath": "render_controllers/skeleton_horse.v4.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/horse2/horse_skeleton",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\horse_skeleton.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\textures\\entity\\ruby\\skeleton_horse\\horse_skeleton.png",
+      "relativePath": "textures/entity/ruby/skeleton_horse/horse_skeleton.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/horse2/horse_markings_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\horse_markings_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\textures\\entity\\ruby\\skeleton_horse\\horse_markings_none.png",
+      "relativePath": "textures/entity/ruby/skeleton_horse/horse_markings_none.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/horse2/armor/horse_armor_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\armor\\horse_armor_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\textures\\entity\\ruby\\skeleton_horse\\horse_armor_none.png",
+      "relativePath": "textures/entity/ruby/skeleton_horse/horse_armor_none.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/horse2/horse_skeleton_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\horse_skeleton_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\textures\\entity\\ruby\\skeleton_horse\\horse_skeleton_baby.png",
+      "relativePath": "textures/entity/ruby/skeleton_horse/horse_skeleton_baby.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_skeleton_horse",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\skeleton_horse_v3.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\entity\\ruby_skeleton_horse.entity.json",
+      "relativePath": "entity/ruby_skeleton_horse.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/horse2/horse_skeleton",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\horse_skeleton.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\textures\\entity\\ruby\\skeleton_horse\\horse_skeleton.png",
+      "texturePath": "textures/entity/ruby/skeleton_horse/horse_skeleton"
+    },
+    {
+      "identifier": "textures/entity/horse2/horse_markings_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\horse_markings_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\textures\\entity\\ruby\\skeleton_horse\\horse_markings_none.png",
+      "texturePath": "textures/entity/ruby/skeleton_horse/horse_markings_none"
+    },
+    {
+      "identifier": "textures/entity/horse2/armor/horse_armor_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\armor\\horse_armor_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\textures\\entity\\ruby\\skeleton_horse\\horse_armor_none.png",
+      "texturePath": "textures/entity/ruby/skeleton_horse/horse_armor_none"
+    },
+    {
+      "identifier": "textures/entity/horse2/horse_skeleton_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\horse_skeleton_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\skeleton_horse\\resource_pack\\textures\\entity\\ruby\\skeleton_horse\\horse_skeleton_baby.png",
+      "texturePath": "textures/entity/ruby/skeleton_horse/horse_skeleton_baby"
+    }
+  ]
+}

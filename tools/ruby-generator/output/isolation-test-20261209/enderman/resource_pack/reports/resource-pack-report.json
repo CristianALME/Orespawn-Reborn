@@ -1,0 +1,72 @@
+{
+  "identifier": "orespawn:ruby_enderman",
+  "originalIdentifier": "minecraft:enderman",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\enderman\\resource_pack\\entity\\ruby_enderman.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 10,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 7
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.enderman",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\enderman_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\enderman\\resource_pack\\models\\entity\\enderman_v1.0.geo.json",
+      "relativePath": "models/entity/enderman_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_enderman.humanoid.look_at_target.default",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\humanoid.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\enderman\\resource_pack\\animations\\humanoid.animation.json",
+      "relativePath": "animations/humanoid.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_enderman.enderman.base_pose_v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\enderman.animation.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\enderman\\resource_pack\\animations\\enderman.animation.v1.0.json",
+      "relativePath": "animations/enderman.animation.v1.0.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_enderman.enderman.arms_legs",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\enderman.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\enderman\\resource_pack\\animations\\enderman.animation.json",
+      "relativePath": "animations/enderman.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_enderman.enderman",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\enderman.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\enderman\\resource_pack\\render_controllers\\enderman.render_controllers.json",
+      "relativePath": "render_controllers/enderman.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/enderman/enderman",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\enderman\\enderman.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\enderman\\resource_pack\\textures\\entity\\ruby\\enderman\\enderman.tga",
+      "relativePath": "textures/entity/ruby/enderman/enderman.tga"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_enderman",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\enderman.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\enderman\\resource_pack\\entity\\ruby_enderman.entity.json",
+      "relativePath": "entity/ruby_enderman.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/enderman/enderman",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\enderman\\enderman.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\enderman\\resource_pack\\textures\\entity\\ruby\\enderman\\enderman.tga",
+      "texturePath": "textures/entity/ruby/enderman/enderman"
+    }
+  ]
+}

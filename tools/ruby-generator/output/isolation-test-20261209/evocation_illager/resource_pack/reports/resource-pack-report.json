@@ -1,0 +1,86 @@
+{
+  "identifier": "orespawn:ruby_evocation_illager",
+  "originalIdentifier": "minecraft:evocation_illager",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\evocation_illager\\resource_pack\\entity\\ruby_evocation_illager.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 5,
+    "animationControllers": 1,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 9
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.evoker",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\evoker_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\evocation_illager\\resource_pack\\models\\entity\\evoker_v1.0.geo.json",
+      "relativePath": "models/entity/evoker_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_evocation_illager.evoker.general.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\evoker.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\evocation_illager\\resource_pack\\animations\\evoker.animation.json",
+      "relativePath": "animations/evoker.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_evocation_illager.humanoid.look_at_target.default.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\evocation_illager\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "relativePath": "animations/skeleton.animations.v1.0.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_evocation_illager.villager.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\villager.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\evocation_illager\\resource_pack\\animations\\villager.animation.json",
+      "relativePath": "animations/villager.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_evocation_illager.humanoid.riding.legs",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\humanoid.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\evocation_illager\\resource_pack\\animations\\humanoid.animation.json",
+      "relativePath": "animations/humanoid.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_evocation_illager.humanoid.riding_legs_only",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\evocation_illager\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "relativePath": "animation_controllers/humanoid.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_evocation_illager.evoker",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\evoker.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\evocation_illager\\resource_pack\\render_controllers\\evoker.render_controllers.json",
+      "relativePath": "render_controllers/evoker.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/illager/evoker",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\illager\\evoker.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\evocation_illager\\resource_pack\\textures\\entity\\ruby\\evocation_illager\\evoker.png",
+      "relativePath": "textures/entity/ruby/evocation_illager/evoker.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_evocation_illager",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\evocation_illager.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\evocation_illager\\resource_pack\\entity\\ruby_evocation_illager.entity.json",
+      "relativePath": "entity/ruby_evocation_illager.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/illager/evoker",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\illager\\evoker.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\evocation_illager\\resource_pack\\textures\\entity\\ruby\\evocation_illager\\evoker.png",
+      "texturePath": "textures/entity/ruby/evocation_illager/evoker"
+    }
+  ]
+}

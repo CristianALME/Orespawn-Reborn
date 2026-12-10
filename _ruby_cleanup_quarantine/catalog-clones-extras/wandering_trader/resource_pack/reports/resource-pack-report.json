@@ -1,0 +1,65 @@
+{
+  "identifier": "orespawn:ruby_wandering_trader",
+  "originalIdentifier": "minecraft:wandering_trader",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wandering_trader\\resource_pack\\entity\\ruby_wandering_trader.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 4,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 6
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_wandering_trader.villager_v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\villager_v2.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wandering_trader\\resource_pack\\models\\entity\\villager_v2.geo.json",
+      "relativePath": "models/entity/villager_v2.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_wandering_trader.villager.general",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\villager.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wandering_trader\\resource_pack\\animations\\villager.animation.json",
+      "relativePath": "animations/villager.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_wandering_trader.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wandering_trader\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.wandering_trader",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\wandering_trader.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wandering_trader\\resource_pack\\render_controllers\\wandering_trader.render_controllers.json",
+      "relativePath": "render_controllers/wandering_trader.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wandering_trader",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wandering_trader.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wandering_trader\\resource_pack\\textures\\entity\\ruby\\wandering_trader\\wandering_trader.png",
+      "relativePath": "textures/entity/ruby/wandering_trader/wandering_trader.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_wandering_trader",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\wandering_trader.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wandering_trader\\resource_pack\\entity\\ruby_wandering_trader.entity.json",
+      "relativePath": "entity/ruby_wandering_trader.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/wandering_trader",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wandering_trader.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\wandering_trader\\resource_pack\\textures\\entity\\ruby\\wandering_trader\\wandering_trader.png",
+      "texturePath": "textures/entity/ruby/wandering_trader/wandering_trader"
+    }
+  ]
+}

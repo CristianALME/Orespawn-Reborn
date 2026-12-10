@@ -1,0 +1,99 @@
+{
+  "identifier": "orespawn:ruby_zombie_generated",
+  "originalIdentifier": "minecraft:zombie",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\entity\\ruby_zombie_generated.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 22,
+    "animationControllers": 16,
+    "renderControllers": 1,
+    "copiedTextures": 2,
+    "copiedFiles": 10
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.zombie.v1.8",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\zombie.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\models\\entity\\zombie.geo.json",
+      "relativePath": "models/entity/zombie.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.zombie.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\baby_zombie.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\models\\entity\\baby_zombie.geo.json",
+      "relativePath": "models/entity/baby_zombie.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.humanoid.big_head",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\humanoid.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\animations\\humanoid.animation.json",
+      "relativePath": "animations/humanoid.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.zombie.attack_bare_hand",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\zombie.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\animations\\zombie.animation.json",
+      "relativePath": "animations/zombie.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.humanoid.baby_big_head",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "relativePath": "animation_controllers/humanoid.animation_controllers.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.zombie.attack_bare_hand",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\zombie.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\animation_controllers\\zombie.animation_controllers.json",
+      "relativePath": "animation_controllers/zombie.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.zombie.v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\zombie.v2.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\render_controllers\\zombie.v2.render_controllers.json",
+      "relativePath": "render_controllers/zombie.v2.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/zombie/zombie",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie\\zombie.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\textures\\entity\\ruby\\zombie\\zombie.png",
+      "relativePath": "textures/entity/ruby/zombie/zombie.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/zombie/zombie_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie\\zombie_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\textures\\entity\\ruby\\zombie\\zombie_baby.png",
+      "relativePath": "textures/entity/ruby/zombie/zombie_baby.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_zombie_generated",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\zombie.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\entity\\ruby_zombie_generated.entity.json",
+      "relativePath": "entity/ruby_zombie_generated.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/zombie/zombie",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie\\zombie.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\textures\\entity\\ruby\\zombie\\zombie.png",
+      "texturePath": "textures/entity/ruby/zombie/zombie"
+    },
+    {
+      "identifier": "textures/entity/zombie/zombie_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie\\zombie_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_zombie\\resource_pack\\textures\\entity\\ruby\\zombie\\zombie_baby.png",
+      "texturePath": "textures/entity/ruby/zombie/zombie_baby"
+    }
+  ]
+}

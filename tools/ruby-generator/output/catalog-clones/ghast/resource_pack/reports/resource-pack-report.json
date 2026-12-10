@@ -1,0 +1,71 @@
+{
+  "identifier": "orespawn:ruby_ghast",
+  "originalIdentifier": "minecraft:ghast",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ghast\\resource_pack\\entity\\ruby_ghast.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 1,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 2,
+    "copiedFiles": 6
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_ghast.ghast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\ghast.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ghast\\resource_pack\\models\\entity\\ghast.geo.json",
+      "relativePath": "models/entity/ghast.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_ghast.ghast.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\ghast.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ghast\\resource_pack\\animations\\ghast.animation.json",
+      "relativePath": "animations/ghast.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_ghast.ghast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\ghast.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ghast\\resource_pack\\render_controllers\\ghast.render_controllers.json",
+      "relativePath": "render_controllers/ghast.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/ghast/ghast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\ghast\\ghast.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ghast\\resource_pack\\textures\\entity\\ruby\\ghast\\ghast.png",
+      "relativePath": "textures/entity/ruby/ghast/ghast.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/ghast/ghast_shooting",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\ghast\\ghast_shooting.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ghast\\resource_pack\\textures\\entity\\ruby\\ghast\\ghast_shooting.png",
+      "relativePath": "textures/entity/ruby/ghast/ghast_shooting.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_ghast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\ghast.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ghast\\resource_pack\\entity\\ruby_ghast.entity.json",
+      "relativePath": "entity/ruby_ghast.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/ghast/ghast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\ghast\\ghast.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ghast\\resource_pack\\textures\\entity\\ruby\\ghast\\ghast.png",
+      "texturePath": "textures/entity/ruby/ghast/ghast"
+    },
+    {
+      "identifier": "textures/entity/ghast/ghast_shooting",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\ghast\\ghast_shooting.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ghast\\resource_pack\\textures\\entity\\ruby\\ghast\\ghast_shooting.png",
+      "texturePath": "textures/entity/ruby/ghast/ghast_shooting"
+    }
+  ]
+}

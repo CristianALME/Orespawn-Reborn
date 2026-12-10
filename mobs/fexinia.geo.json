@@ -1,0 +1,150 @@
+{
+	"format_version": "1.10.0",
+	"geometry.butterfly": {
+		"texturewidth": 64,
+		"textureheight": 32,
+		"visible_bounds_width": 3,
+		"visible_bounds_height": 2.5,
+		"visible_bounds_offset": [0, 0.75, 0],
+		"bones": [
+			{
+				"name": "main",
+				"pivot": [0, 0, 0]
+			},
+			{
+				"name": "wing2",
+				"parent": "main",
+				"pivot": [1, 7, 0]
+			},
+			{
+				"name": "leftwing",
+				"parent": "wing2",
+				"pivot": [1, 7, 0],
+				"rotation": [0, 0, -45],
+				"cubes": [
+					{"origin": [1, 6, -4], "size": [1, 1, 5], "uv": [43, 24]}
+				]
+			},
+			{
+				"name": "leftwing6",
+				"parent": "wing2",
+				"pivot": [1, 7, 0],
+				"rotation": [0, 0, -45],
+				"cubes": [
+					{"origin": [8, 6, -6], "size": [2, 1, 1], "uv": [50, 10]}
+				]
+			},
+			{
+				"name": "leftwing4",
+				"parent": "wing2",
+				"pivot": [1, 7, 0],
+				"rotation": [0, 0, -45],
+				"cubes": [
+					{"origin": [1, 6, 6], "size": [2, 1, 7], "uv": [2, 24]}
+				]
+			},
+			{
+				"name": "leftwing5",
+				"parent": "wing2",
+				"pivot": [1, 7, 0],
+				"rotation": [0, 0, -45],
+				"cubes": [
+					{"origin": [2, 6, -7], "size": [1, 1, 1], "uv": [21, 16]}
+				]
+			},
+			{
+				"name": "leftwing2",
+				"parent": "wing2",
+				"pivot": [1, 7, 0],
+				"rotation": [0, 0, -45],
+				"cubes": [
+					{"origin": [2, 6, -6], "size": [6, 1, 7], "uv": [0, 0]}
+				]
+			},
+			{
+				"name": "leftwing3",
+				"parent": "wing2",
+				"pivot": [1, 7, 0],
+				"rotation": [0, 0, -45],
+				"cubes": [
+					{"origin": [1, 6, 1], "size": [5, 1, 5], "uv": [0, 9]}
+				]
+			},
+			{
+				"name": "wing",
+				"parent": "main",
+				"pivot": [0, 7, 0]
+			},
+			{
+				"name": "rightwing2",
+				"parent": "wing",
+				"pivot": [0, 7, 0],
+				"rotation": [0, 0, 45],
+				"cubes": [
+					{"origin": [-7, 6, -6], "size": [6, 1, 7], "uv": [29, 0]}
+				]
+			},
+			{
+				"name": "rightwing3",
+				"parent": "wing",
+				"pivot": [0, 7, 0],
+				"rotation": [0, 0, 45],
+				"cubes": [
+					{"origin": [-5, 6, 1], "size": [5, 1, 5], "uv": [27, 9]}
+				]
+			},
+			{
+				"name": "rightwing4",
+				"parent": "wing",
+				"pivot": [0, 7, 0],
+				"rotation": [0, 0, 45],
+				"cubes": [
+					{"origin": [-2, 6, 6], "size": [2, 1, 7], "uv": [2, 16]}
+				]
+			},
+			{
+				"name": "rightwing5",
+				"parent": "wing",
+				"pivot": [0, 7, 0],
+				"rotation": [0, 0, 45],
+				"cubes": [
+					{"origin": [-2, 6, -7], "size": [1, 1, 1], "uv": [27, 16]}
+				]
+			},
+			{
+				"name": "rightwing6",
+				"parent": "wing",
+				"pivot": [0, 7, 0],
+				"rotation": [0, 0, 45],
+				"cubes": [
+					{"origin": [-9, 6, -6], "size": [2, 1, 1], "uv": [50, 13]}
+				]
+			},
+			{
+				"name": "rightwing",
+				"parent": "wing",
+				"pivot": [0, 7, 0],
+				"rotation": [0, 0, 45],
+				"cubes": [
+					{"origin": [-1, 6, -4], "size": [1, 1, 5], "uv": [43, 17]}
+				]
+			},
+			{
+				"name": "head",
+				"parent": "main",
+				"pivot": [0, 7, 1],
+				"cubes": [
+					{"origin": [0, 6, -5], "size": [1, 1, 1], "uv": [21, 11]}
+				]
+			},
+			{
+				"name": "body",
+				"parent": "main",
+				"pivot": [0, 7, 0],
+				"cubes": [
+					{"origin": [0, 6, -4], "size": [1, 1, 8], "uv": [21, 19]}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,104 @@
+{
+  "identifier": "orespawn:ruby_ocelot",
+  "originalIdentifier": "minecraft:ocelot",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\entity\\ruby_ocelot.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 7,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 4,
+    "copiedFiles": 9
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ocelot",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\ocelot_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\models\\entity\\ocelot_v1.0.geo.json",
+      "relativePath": "models/entity/ocelot_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_ocelot.ocelot_v1.0.baby_transform",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\ocelot.animations.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\animations\\ocelot.animations.v1.0.json",
+      "relativePath": "animations/ocelot.animations.v1.0.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_ocelot.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ocelot",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\ocelot.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\render_controllers\\ocelot.render_controllers.json",
+      "relativePath": "render_controllers/ocelot.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/cat/blackcat",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cat\\blackcat.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\textures\\entity\\ruby\\ocelot\\blackcat.png",
+      "relativePath": "textures/entity/ruby/ocelot/blackcat.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/cat/red",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cat\\red.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\textures\\entity\\ruby\\ocelot\\red.png",
+      "relativePath": "textures/entity/ruby/ocelot/red.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/cat/siamese",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cat\\siamese.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\textures\\entity\\ruby\\ocelot\\siamese.png",
+      "relativePath": "textures/entity/ruby/ocelot/siamese.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/cat/ocelot",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cat\\ocelot.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\textures\\entity\\ruby\\ocelot\\ocelot.png",
+      "relativePath": "textures/entity/ruby/ocelot/ocelot.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_ocelot",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\ocelot.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\entity\\ruby_ocelot.entity.json",
+      "relativePath": "entity/ruby_ocelot.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/cat/blackcat",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cat\\blackcat.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\textures\\entity\\ruby\\ocelot\\blackcat.png",
+      "texturePath": "textures/entity/ruby/ocelot/blackcat"
+    },
+    {
+      "identifier": "textures/entity/cat/red",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cat\\red.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\textures\\entity\\ruby\\ocelot\\red.png",
+      "texturePath": "textures/entity/ruby/ocelot/red"
+    },
+    {
+      "identifier": "textures/entity/cat/siamese",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cat\\siamese.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\textures\\entity\\ruby\\ocelot\\siamese.png",
+      "texturePath": "textures/entity/ruby/ocelot/siamese"
+    },
+    {
+      "identifier": "textures/entity/cat/ocelot",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cat\\ocelot.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\ocelot\\resource_pack\\textures\\entity\\ruby\\ocelot\\ocelot.png",
+      "texturePath": "textures/entity/ruby/ocelot/ocelot"
+    }
+  ]
+}

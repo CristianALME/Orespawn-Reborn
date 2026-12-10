@@ -1,0 +1,58 @@
+{
+  "identifier": "orespawn:ruby_cod",
+  "originalIdentifier": "minecraft:cod",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cod\\resource_pack\\entity\\ruby_cod.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 2,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 5
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.cod",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\cod.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cod\\resource_pack\\models\\entity\\cod.geo.json",
+      "relativePath": "models/entity/cod.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_cod.cod.flop",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\cod.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cod\\resource_pack\\animations\\cod.animation.json",
+      "relativePath": "animations/cod.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.cod",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\cod.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cod\\resource_pack\\render_controllers\\cod.render_controllers.json",
+      "relativePath": "render_controllers/cod.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/cod",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\cod.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cod\\resource_pack\\textures\\entity\\ruby\\cod\\cod.png",
+      "relativePath": "textures/entity/ruby/cod/cod.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_cod",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\cod.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cod\\resource_pack\\entity\\ruby_cod.entity.json",
+      "relativePath": "entity/ruby_cod.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/fish/cod",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\cod.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cod\\resource_pack\\textures\\entity\\ruby\\cod\\cod.png",
+      "texturePath": "textures/entity/ruby/cod/cod"
+    }
+  ]
+}

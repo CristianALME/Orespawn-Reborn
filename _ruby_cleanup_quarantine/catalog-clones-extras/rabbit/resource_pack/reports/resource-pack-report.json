@@ -1,0 +1,143 @@
+{
+  "identifier": "orespawn:ruby_rabbit",
+  "originalIdentifier": "minecraft:rabbit",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\entity\\ruby_rabbit.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 3,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 7,
+    "copiedFiles": 12
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.rabbit",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\rabbit_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\models\\entity\\rabbit_v1.0.geo.json",
+      "relativePath": "models/entity/rabbit_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_rabbit.rabbit.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\rabbit.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\animations\\rabbit.animation.json",
+      "relativePath": "animations/rabbit.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_rabbit.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.rabbit",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\rabbit.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\render_controllers\\rabbit.render_controllers.json",
+      "relativePath": "render_controllers/rabbit.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/rabbit/brown",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\brown.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\brown.png",
+      "relativePath": "textures/entity/ruby/rabbit/brown.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/rabbit/white",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\white.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\white.png",
+      "relativePath": "textures/entity/ruby/rabbit/white.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/rabbit/blackrabbit",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\blackrabbit.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\blackrabbit.png",
+      "relativePath": "textures/entity/ruby/rabbit/blackrabbit.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/rabbit/white_splotched",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\white_splotched.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\white_splotched.png",
+      "relativePath": "textures/entity/ruby/rabbit/white_splotched.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/rabbit/gold",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\gold.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\gold.png",
+      "relativePath": "textures/entity/ruby/rabbit/gold.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/rabbit/salt",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\salt.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\salt.png",
+      "relativePath": "textures/entity/ruby/rabbit/salt.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/rabbit/toast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\toast.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\toast.png",
+      "relativePath": "textures/entity/ruby/rabbit/toast.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_rabbit",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\rabbit.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\entity\\ruby_rabbit.entity.json",
+      "relativePath": "entity/ruby_rabbit.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/rabbit/brown",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\brown.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\brown.png",
+      "texturePath": "textures/entity/ruby/rabbit/brown"
+    },
+    {
+      "identifier": "textures/entity/rabbit/white",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\white.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\white.png",
+      "texturePath": "textures/entity/ruby/rabbit/white"
+    },
+    {
+      "identifier": "textures/entity/rabbit/blackrabbit",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\blackrabbit.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\blackrabbit.png",
+      "texturePath": "textures/entity/ruby/rabbit/blackrabbit"
+    },
+    {
+      "identifier": "textures/entity/rabbit/white_splotched",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\white_splotched.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\white_splotched.png",
+      "texturePath": "textures/entity/ruby/rabbit/white_splotched"
+    },
+    {
+      "identifier": "textures/entity/rabbit/gold",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\gold.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\gold.png",
+      "texturePath": "textures/entity/ruby/rabbit/gold"
+    },
+    {
+      "identifier": "textures/entity/rabbit/salt",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\salt.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\salt.png",
+      "texturePath": "textures/entity/ruby/rabbit/salt"
+    },
+    {
+      "identifier": "textures/entity/rabbit/toast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\rabbit\\toast.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\rabbit\\resource_pack\\textures\\entity\\ruby\\rabbit\\toast.png",
+      "texturePath": "textures/entity/ruby/rabbit/toast"
+    }
+  ]
+}

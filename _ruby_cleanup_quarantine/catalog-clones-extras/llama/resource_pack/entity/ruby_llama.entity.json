@@ -1,0 +1,59 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_llama",
+      "materials": {
+        "default": "llama"
+      },
+      "textures": {
+        "creamy": "textures/entity/ruby/llama/llama_creamy",
+        "white": "textures/entity/ruby/llama/llama_white",
+        "brown": "textures/entity/ruby/llama/llama_brown",
+        "gray": "textures/entity/ruby/llama/llama_gray",
+        "decor_none": "textures/entity/ruby/llama/decor_none",
+        "decor_white": "textures/entity/ruby/llama/decor_white",
+        "decor_orange": "textures/entity/ruby/llama/decor_orange",
+        "decor_magenta": "textures/entity/ruby/llama/decor_magenta",
+        "decor_light_blue": "textures/entity/ruby/llama/decor_light_blue",
+        "decor_yellow": "textures/entity/ruby/llama/decor_yellow",
+        "decor_lime": "textures/entity/ruby/llama/decor_lime",
+        "decor_pink": "textures/entity/ruby/llama/decor_pink",
+        "decor_gray": "textures/entity/ruby/llama/decor_gray",
+        "decor_silver": "textures/entity/ruby/llama/decor_silver",
+        "decor_cyan": "textures/entity/ruby/llama/decor_cyan",
+        "decor_purple": "textures/entity/ruby/llama/decor_purple",
+        "decor_blue": "textures/entity/ruby/llama/decor_blue",
+        "decor_brown": "textures/entity/ruby/llama/decor_brown",
+        "decor_green": "textures/entity/ruby/llama/decor_green",
+        "decor_red": "textures/entity/ruby/llama/decor_red",
+        "decor_black": "textures/entity/ruby/llama/decor_black",
+        "decor_wandering_trader": "textures/entity/ruby/llama/trader_llama_decor"
+      },
+      "geometry": {
+        "default": "geometry.llama"
+      },
+      "animations": {
+        "setup": "animation.ruby_llama.llama.setup.v1.0",
+        "walk": "animation.ruby_llama.quadruped.walk",
+        "look_at_target": "animation.ruby_llama.common.look_at_target",
+        "baby_transform": "animation.ruby_llama.llama.baby_transform.v1.0"
+      },
+      "animation_controllers": [
+        {
+          "move": "controller.animation.llama.move"
+        },
+        {
+          "baby": "controller.animation.llama.baby"
+        }
+      ],
+      "render_controllers": [
+        "controller.render.llama"
+      ],
+      "spawn_egg": {
+        "texture": "spawn_egg",
+        "texture_index": 38
+      }
+    }
+  }
+}

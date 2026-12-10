@@ -1,0 +1,74 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_breeze",
+      "materials": {
+        "default": "breeze",
+        "breeze_eyes": "breeze_eyes",
+        "breeze_wind": "breeze_wind"
+      },
+      "textures": {
+        "default": "textures/entity/ruby/breeze/breeze",
+        "breeze_wind": "textures/entity/ruby/breeze/breeze_wind",
+        "breeze_eyes": "textures/entity/ruby/breeze/breeze_eyes"
+      },
+      "geometry": {
+        "default": "geometry.ruby_breeze.breeze",
+        "breeze_eyes": "geometry.ruby_breeze.breeze_eyes",
+        "breeze_wind_top": "geometry.ruby_breeze.breeze_wind_top",
+        "breeze_wind_mid": "geometry.ruby_breeze.breeze_wind_mid",
+        "breeze_wind_bottom": "geometry.ruby_breeze.breeze_wind_bottom"
+      },
+      "spawn_egg": {
+        "texture": "spawn_egg_breeze"
+      },
+      "scripts": {
+        "animate": [
+          "look_at_controller",
+          "idle_controller",
+          "move_controller",
+          "ground_particles_controller",
+          "shoot_controller",
+          "jump_controller"
+        ],
+        "should_update_effects_offscreen": "1.0"
+      },
+      "animations": {
+        "look_at": "animation.ruby_breeze.common.look_at_target",
+        "idle": "animation.ruby_breeze.breeze.idle",
+        "jump": "animation.ruby_breeze.breeze.jump",
+        "shoot": "animation.ruby_breeze.breeze.shoot",
+        "slide": "animation.ruby_breeze.breeze.slide",
+        "idle_ground_particles": "animation.ruby_breeze.breeze.idle_ground_particles",
+        "slide_ground_particles": "animation.ruby_breeze.breeze.slide_ground_particles",
+        "whirl_sound": "animation.ruby_breeze.breeze.whirl_sound",
+        "idle_ground_sound": "animation.breeze.idle_ground_sound",
+        "look_at_controller": "controller.animation.ruby_breeze.breeze.look_at",
+        "idle_controller": "controller.animation.ruby_breeze.breeze.idle",
+        "move_controller": "controller.animation.ruby_breeze.breeze.move",
+        "ground_particles_controller": "controller.animation.ruby_breeze.breeze.ground_particles",
+        "shoot_controller": "controller.animation.ruby_breeze.breeze.shoot",
+        "jump_controller": "controller.animation.ruby_breeze.breeze.jump",
+        "idle_ground_sound_controller": "controller.animation.breeze.idle_ground_sound"
+      },
+      "render_controllers": [
+        "controller.render.ruby_breeze.breeze",
+        "controller.render.ruby_breeze.breeze_eyes",
+        "controller.render.ruby_breeze.breeze_wind_top",
+        "controller.render.ruby_breeze.breeze_wind_mid",
+        "controller.render.ruby_breeze.breeze_wind_bottom"
+      ],
+      "sound_effects": {
+        "charge": "mob.breeze.charge",
+        "inhale": "mob.breeze.inhale",
+        "slide": "mob.breeze.slide",
+        "whirl": "mob.breeze.whirl",
+        "idle_ground_sound": "mob.breeze.idle_ground"
+      },
+      "particle_effects": {
+        "ground_particles": "minecraft:breeze_ground_particle"
+      }
+    }
+  }
+}

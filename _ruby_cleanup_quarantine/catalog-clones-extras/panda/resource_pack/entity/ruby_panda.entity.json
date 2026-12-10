@@ -1,0 +1,64 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_panda",
+      "materials": {
+        "default": "panda"
+      },
+      "textures": {
+        "default": "textures/entity/ruby/panda/panda",
+        "lazy": "textures/entity/ruby/panda/panda_lazy",
+        "worried": "textures/entity/ruby/panda/panda_worried",
+        "playful": "textures/entity/ruby/panda/panda_playful",
+        "brown": "textures/entity/ruby/panda/panda_brown",
+        "weak": "textures/entity/ruby/panda/panda_sneezy",
+        "aggressive": "textures/entity/ruby/panda/panda_aggressive",
+        "baby_default": "textures/entity/ruby/panda/panda_baby",
+        "baby_lazy": "textures/entity/ruby/panda/panda_lazy_baby",
+        "baby_worried": "textures/entity/ruby/panda/panda_worried_baby",
+        "baby_playful": "textures/entity/ruby/panda/panda_playful_baby",
+        "baby_brown": "textures/entity/ruby/panda/panda_brown_baby",
+        "baby_weak": "textures/entity/ruby/panda/panda_weak_baby",
+        "baby_aggressive": "textures/entity/ruby/panda/panda_aggressive_baby"
+      },
+      "geometry": {
+        "default": "geometry.panda",
+        "baby": "geometry.ruby_panda.panda.baby"
+      },
+      "animations": {
+        "unhappy": "animation.ruby_panda.panda.unhappy",
+        "sneezing": "animation.ruby_panda.panda.sneezing",
+        "walk": "animation.ruby_panda.quadruped.walk",
+        "look_at_target": "animation.ruby_panda.common.look_at_target",
+        "baby_transform": "animation.ruby_panda.panda.baby_transform",
+        "sitting": "animation.ruby_panda.panda.sitting",
+        "rolling": "animation.ruby_panda.panda.rolling",
+        "lying": "animation.ruby_panda.panda.lying",
+        "baby_sitting": "animation.ruby_panda.panda.baby_sitting",
+        "baby_rolling": "animation.ruby_panda.panda.baby_rolling",
+        "baby_lying": "animation.ruby_panda.panda.baby_lying"
+      },
+      "animation_controllers": [
+        {
+          "move": "controller.animation.panda.move"
+        },
+        {
+          "unhappy": "controller.animation.panda.unhappy"
+        },
+        {
+          "sneezing": "controller.animation.panda.sneezing"
+        }
+      ],
+      "render_controllers": [
+        "controller.render.panda.v2"
+      ],
+      "spawn_egg": {
+        "texture": "spawn_egg_panda"
+      },
+      "scripts": {
+        "scale": "query.is_baby ? (1 / 0.4) : 1.0"
+      }
+    }
+  }
+}

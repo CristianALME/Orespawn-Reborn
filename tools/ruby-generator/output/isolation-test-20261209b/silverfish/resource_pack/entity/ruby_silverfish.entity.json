@@ -1,0 +1,32 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_silverfish",
+      "materials": {
+        "default": "silverfish",
+        "body_layer": "silverfish_layers"
+      },
+      "textures": {
+        "default": "textures/entity/ruby/silverfish/silverfish"
+      },
+      "geometry": {
+        "default": "geometry.ruby_silverfish.silverfish"
+      },
+      "animations": {
+        "move": "animation.ruby_silverfish.silverfish.move"
+      },
+      "animation_controllers": [
+        {
+          "move": "controller.animation.silverfish.move"
+        }
+      ],
+      "render_controllers": [
+        "controller.render.ruby_silverfish.silverfish"
+      ],
+      "spawn_egg": {
+        "texture": "spawn_egg_silverfish"
+      }
+    }
+  }
+}

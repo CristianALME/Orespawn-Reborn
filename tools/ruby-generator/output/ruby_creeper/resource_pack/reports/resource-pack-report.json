@@ -1,0 +1,92 @@
+{
+  "identifier": "orespawn:ruby_creeper_generated",
+  "originalIdentifier": "minecraft:creeper",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\entity\\ruby_creeper_generated.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 3,
+    "animationControllers": 3,
+    "renderControllers": 2,
+    "copiedTextures": 2,
+    "copiedFiles": 9
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.creeper.v1.8",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\creeper.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\models\\entity\\creeper.geo.json",
+      "relativePath": "models/entity/creeper.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.creeper.legs",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\creeper.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\animations\\creeper.animation.json",
+      "relativePath": "animations/creeper.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.creeper.head",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\creeper.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\animation_controllers\\creeper.animation_controllers.json",
+      "relativePath": "animation_controllers/creeper.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.creeper",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\creeper.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\render_controllers\\creeper.render_controllers.json",
+      "relativePath": "render_controllers/creeper.render_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.creeper_armor",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\creeper_armor.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\render_controllers\\creeper_armor.render_controllers.json",
+      "relativePath": "render_controllers/creeper_armor.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/creeper/creeper",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\creeper\\creeper.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\textures\\entity\\ruby\\creeper\\creeper.png",
+      "relativePath": "textures/entity/ruby/creeper/creeper.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/creeper/creeper_armor",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\creeper\\creeper_armor.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\textures\\entity\\ruby\\creeper\\creeper_armor.png",
+      "relativePath": "textures/entity/ruby/creeper/creeper_armor.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_creeper_generated",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\creeper.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\entity\\ruby_creeper_generated.entity.json",
+      "relativePath": "entity/ruby_creeper_generated.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/creeper/creeper",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\creeper\\creeper.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\textures\\entity\\ruby\\creeper\\creeper.png",
+      "texturePath": "textures/entity/ruby/creeper/creeper"
+    },
+    {
+      "identifier": "textures/entity/creeper/creeper_armor",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\creeper\\creeper_armor.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\textures\\entity\\ruby\\creeper\\creeper_armor.png",
+      "texturePath": "textures/entity/ruby/creeper/creeper_armor"
+    }
+  ]
+}

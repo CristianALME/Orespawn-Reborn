@@ -1,0 +1,98 @@
+{
+  "identifier": "orespawn:ruby_breeze",
+  "originalIdentifier": "minecraft:breeze",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\entity\\ruby_breeze.entity.json",
+  "summary": {
+    "geometries": 5,
+    "animations": 8,
+    "animationControllers": 6,
+    "renderControllers": 5,
+    "copiedTextures": 3,
+    "copiedFiles": 9
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_breeze.breeze",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\breeze.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\models\\entity\\breeze.geo.json",
+      "relativePath": "models/entity/breeze.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_breeze.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_breeze.breeze.idle",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\breeze.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\animations\\breeze.animation.json",
+      "relativePath": "animations/breeze.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_breeze.breeze.look_at",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\breeze.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\animation_controllers\\breeze.animation_controllers.json",
+      "relativePath": "animation_controllers/breeze.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_breeze.breeze",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\breeze.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\render_controllers\\breeze.render_controllers.json",
+      "relativePath": "render_controllers/breeze.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/breeze/breeze",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\breeze\\breeze.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\textures\\entity\\ruby\\breeze\\breeze.png",
+      "relativePath": "textures/entity/ruby/breeze/breeze.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/breeze/breeze_wind",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\breeze\\breeze_wind.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\textures\\entity\\ruby\\breeze\\breeze_wind.png",
+      "relativePath": "textures/entity/ruby/breeze/breeze_wind.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/breeze/breeze_eyes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\breeze\\breeze_eyes.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\textures\\entity\\ruby\\breeze\\breeze_eyes.png",
+      "relativePath": "textures/entity/ruby/breeze/breeze_eyes.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_breeze",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\breeze.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\entity\\ruby_breeze.entity.json",
+      "relativePath": "entity/ruby_breeze.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/breeze/breeze",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\breeze\\breeze.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\textures\\entity\\ruby\\breeze\\breeze.png",
+      "texturePath": "textures/entity/ruby/breeze/breeze"
+    },
+    {
+      "identifier": "textures/entity/breeze/breeze_wind",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\breeze\\breeze_wind.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\textures\\entity\\ruby\\breeze\\breeze_wind.png",
+      "texturePath": "textures/entity/ruby/breeze/breeze_wind"
+    },
+    {
+      "identifier": "textures/entity/breeze/breeze_eyes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\breeze\\breeze_eyes.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\breeze\\resource_pack\\textures\\entity\\ruby\\breeze\\breeze_eyes.png",
+      "texturePath": "textures/entity/ruby/breeze/breeze_eyes"
+    }
+  ]
+}

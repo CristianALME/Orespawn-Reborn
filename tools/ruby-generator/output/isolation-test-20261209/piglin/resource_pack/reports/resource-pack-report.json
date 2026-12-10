@@ -1,0 +1,99 @@
+{
+  "identifier": "orespawn:ruby_piglin",
+  "originalIdentifier": "minecraft:piglin",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\entity\\ruby_piglin.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 18,
+    "animationControllers": 4,
+    "renderControllers": 1,
+    "copiedTextures": 2,
+    "copiedFiles": 10
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_piglin.piglin",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\piglin.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\models\\entity\\piglin.geo.json",
+      "relativePath": "models/entity/piglin.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_piglin.piglin.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\baby_piglin.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\models\\entity\\baby_piglin.geo.json",
+      "relativePath": "models/entity/baby_piglin.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_piglin.piglin.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\piglin.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\animations\\piglin.animation.json",
+      "relativePath": "animations/piglin.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_piglin.humanoid.bob",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\humanoid.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\animations\\humanoid.animation.json",
+      "relativePath": "animations/humanoid.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_piglin.humanoid.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "relativePath": "animation_controllers/humanoid.animation_controllers.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_piglin.piglin.attack",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\piglin.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\animation_controllers\\piglin.animation_controllers.json",
+      "relativePath": "animation_controllers/piglin.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_piglin.piglin.v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\piglin.v2.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\render_controllers\\piglin.v2.render_controllers.json",
+      "relativePath": "render_controllers/piglin.v2.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/piglin/piglin",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\piglin\\piglin.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\textures\\entity\\ruby\\piglin\\piglin.png",
+      "relativePath": "textures/entity/ruby/piglin/piglin.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/piglin/piglin_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\piglin\\piglin_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\textures\\entity\\ruby\\piglin\\piglin_baby.png",
+      "relativePath": "textures/entity/ruby/piglin/piglin_baby.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_piglin",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\piglin.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\entity\\ruby_piglin.entity.json",
+      "relativePath": "entity/ruby_piglin.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/piglin/piglin",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\piglin\\piglin.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\textures\\entity\\ruby\\piglin\\piglin.png",
+      "texturePath": "textures/entity/ruby/piglin/piglin"
+    },
+    {
+      "identifier": "textures/entity/piglin/piglin_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\piglin\\piglin_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\piglin\\resource_pack\\textures\\entity\\ruby\\piglin\\piglin_baby.png",
+      "texturePath": "textures/entity/ruby/piglin/piglin_baby"
+    }
+  ]
+}

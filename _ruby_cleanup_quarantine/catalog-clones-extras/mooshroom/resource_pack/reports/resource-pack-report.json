@@ -1,0 +1,85 @@
+{
+  "identifier": "orespawn:ruby_mooshroom",
+  "originalIdentifier": "minecraft:mooshroom",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mooshroom\\resource_pack\\entity\\ruby_mooshroom.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 4,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 2,
+    "copiedFiles": 8
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.mooshroom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\mooshroom_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mooshroom\\resource_pack\\models\\entity\\mooshroom_v1.0.geo.json",
+      "relativePath": "models/entity/mooshroom_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_mooshroom.mooshroom.setup.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\mooshroom.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mooshroom\\resource_pack\\animations\\mooshroom.animation.json",
+      "relativePath": "animations/mooshroom.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_mooshroom.quadruped.walk",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\quadruped.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mooshroom\\resource_pack\\animations\\quadruped.animation.json",
+      "relativePath": "animations/quadruped.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_mooshroom.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mooshroom\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.mooshroom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\mooshroom.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mooshroom\\resource_pack\\render_controllers\\mooshroom.render_controllers.json",
+      "relativePath": "render_controllers/mooshroom.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/cow/mooshroom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cow\\mooshroom.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mooshroom\\resource_pack\\textures\\entity\\ruby\\mooshroom\\mooshroom.png",
+      "relativePath": "textures/entity/ruby/mooshroom/mooshroom.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/cow/brown_mooshroom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cow\\brown_mooshroom.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mooshroom\\resource_pack\\textures\\entity\\ruby\\mooshroom\\brown_mooshroom.png",
+      "relativePath": "textures/entity/ruby/mooshroom/brown_mooshroom.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_mooshroom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\mooshroom.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mooshroom\\resource_pack\\entity\\ruby_mooshroom.entity.json",
+      "relativePath": "entity/ruby_mooshroom.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/cow/mooshroom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cow\\mooshroom.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mooshroom\\resource_pack\\textures\\entity\\ruby\\mooshroom\\mooshroom.png",
+      "texturePath": "textures/entity/ruby/mooshroom/mooshroom"
+    },
+    {
+      "identifier": "textures/entity/cow/brown_mooshroom",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cow\\brown_mooshroom.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mooshroom\\resource_pack\\textures\\entity\\ruby\\mooshroom\\brown_mooshroom.png",
+      "texturePath": "textures/entity/ruby/mooshroom/brown_mooshroom"
+    }
+  ]
+}

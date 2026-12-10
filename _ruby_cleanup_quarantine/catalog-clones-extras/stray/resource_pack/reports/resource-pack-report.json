@@ -1,0 +1,92 @@
+{
+  "identifier": "orespawn:ruby_stray",
+  "originalIdentifier": "minecraft:stray",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\entity\\ruby_stray.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 18,
+    "animationControllers": 0,
+    "renderControllers": 2,
+    "copiedTextures": 2,
+    "copiedFiles": 9
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.skeleton.stray",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\stray_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\models\\entity\\stray_v1.0.geo.json",
+      "relativePath": "models/entity/stray_v1.0.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.stray.armor",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\stray_armor_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\models\\entity\\stray_armor_v1.0.geo.json",
+      "relativePath": "models/entity/stray_armor_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_stray.humanoid.base_pose.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "relativePath": "animations/skeleton.animations.v1.0.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_stray.skeleton.attack",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\skeleton.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\animations\\skeleton.animation.json",
+      "relativePath": "animations/skeleton.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.stray_clothes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\stray_clothes.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\render_controllers\\stray_clothes.render_controllers.json",
+      "relativePath": "render_controllers/stray_clothes.render_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.stray",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\stray.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\render_controllers\\stray.render_controllers.json",
+      "relativePath": "render_controllers/stray.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/skeleton/stray",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\stray.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\textures\\entity\\ruby\\stray\\stray.png",
+      "relativePath": "textures/entity/ruby/stray/stray.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/skeleton/stray_overlay",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\stray_overlay.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\textures\\entity\\ruby\\stray\\stray_overlay.png",
+      "relativePath": "textures/entity/ruby/stray/stray_overlay.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_stray",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\stray.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\entity\\ruby_stray.entity.json",
+      "relativePath": "entity/ruby_stray.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/skeleton/stray",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\stray.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\textures\\entity\\ruby\\stray\\stray.png",
+      "texturePath": "textures/entity/ruby/stray/stray"
+    },
+    {
+      "identifier": "textures/entity/skeleton/stray_overlay",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\stray_overlay.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\stray\\resource_pack\\textures\\entity\\ruby\\stray\\stray_overlay.png",
+      "texturePath": "textures/entity/ruby/stray/stray_overlay"
+    }
+  ]
+}

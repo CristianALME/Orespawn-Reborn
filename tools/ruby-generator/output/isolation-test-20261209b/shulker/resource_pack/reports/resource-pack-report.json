@@ -1,0 +1,273 @@
+{
+  "identifier": "orespawn:ruby_shulker",
+  "originalIdentifier": "minecraft:shulker",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\entity\\ruby_shulker.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 3,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 17,
+    "copiedFiles": 22
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_shulker.shulker",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\shulker_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\models\\entity\\shulker_v1.0.geo.json",
+      "relativePath": "models/entity/shulker_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_shulker.shulker.facing.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\shulker.animations.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\animations\\shulker.animations.v1.0.json",
+      "relativePath": "animations/shulker.animations.v1.0.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_shulker.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_shulker.shulker",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\shulker.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\render_controllers\\shulker.render_controllers.json",
+      "relativePath": "render_controllers/shulker.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_undyed",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_undyed.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_undyed.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_undyed.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_white",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_white.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_white.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_white.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_orange",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_orange.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_orange.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_orange.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_magenta",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_magenta.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_magenta.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_magenta.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_light_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_light_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_light_blue.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_light_blue.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_yellow",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_yellow.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_yellow.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_yellow.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_lime",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_lime.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_lime.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_lime.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_pink",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_pink.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_pink.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_pink.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_gray",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_gray.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_gray.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_gray.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_silver",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_silver.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_silver.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_silver.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_cyan",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_cyan.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_cyan.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_cyan.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_purple",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_purple.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_purple.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_purple.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_blue.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_blue.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_brown",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_brown.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_brown.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_brown.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_green",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_green.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_green.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_green.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_red",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_red.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_red.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_red.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/shulker/shulker_black",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_black.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_black.png",
+      "relativePath": "textures/entity/ruby/shulker/shulker_black.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_shulker",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\shulker.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\entity\\ruby_shulker.entity.json",
+      "relativePath": "entity/ruby_shulker.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/shulker/shulker_undyed",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_undyed.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_undyed.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_undyed"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_white",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_white.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_white.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_white"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_orange",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_orange.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_orange.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_orange"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_magenta",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_magenta.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_magenta.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_magenta"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_light_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_light_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_light_blue.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_light_blue"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_yellow",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_yellow.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_yellow.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_yellow"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_lime",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_lime.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_lime.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_lime"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_pink",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_pink.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_pink.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_pink"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_gray",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_gray.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_gray.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_gray"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_silver",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_silver.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_silver.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_silver"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_cyan",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_cyan.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_cyan.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_cyan"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_purple",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_purple.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_purple.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_purple"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_blue.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_blue"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_brown",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_brown.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_brown.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_brown"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_green",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_green.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_green.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_green"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_red",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_red.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_red.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_red"
+    },
+    {
+      "identifier": "textures/entity/shulker/shulker_black",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\shulker\\shulker_black.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209b\\shulker\\resource_pack\\textures\\entity\\ruby\\shulker\\shulker_black.png",
+      "texturePath": "textures/entity/ruby/shulker/shulker_black"
+    }
+  ]
+}

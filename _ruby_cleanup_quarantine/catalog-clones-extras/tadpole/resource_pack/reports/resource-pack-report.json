@@ -1,0 +1,58 @@
+{
+  "identifier": "orespawn:ruby_tadpole",
+  "originalIdentifier": "minecraft:tadpole",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tadpole\\resource_pack\\entity\\ruby_tadpole.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 1,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 5
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_tadpole.tadpole",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\tadpole.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tadpole\\resource_pack\\models\\entity\\tadpole.geo.json",
+      "relativePath": "models/entity/tadpole.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_tadpole.tadpole.swim",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\tadpole.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tadpole\\resource_pack\\animations\\tadpole.animation.json",
+      "relativePath": "animations/tadpole.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.tadpole",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\tadpole.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tadpole\\resource_pack\\render_controllers\\tadpole.render_controllers.json",
+      "relativePath": "render_controllers/tadpole.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/tadpole/tadpole",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\tadpole\\tadpole.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tadpole\\resource_pack\\textures\\entity\\ruby\\tadpole\\tadpole.png",
+      "relativePath": "textures/entity/ruby/tadpole/tadpole.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_tadpole",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\tadpole.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tadpole\\resource_pack\\entity\\ruby_tadpole.entity.json",
+      "relativePath": "entity/ruby_tadpole.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/tadpole/tadpole",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\tadpole\\tadpole.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tadpole\\resource_pack\\textures\\entity\\ruby\\tadpole\\tadpole.png",
+      "texturePath": "textures/entity/ruby/tadpole/tadpole"
+    }
+  ]
+}

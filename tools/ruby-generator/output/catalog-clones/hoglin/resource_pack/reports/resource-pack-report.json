@@ -1,0 +1,78 @@
+{
+  "identifier": "orespawn:ruby_hoglin",
+  "originalIdentifier": "minecraft:hoglin",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\hoglin\\resource_pack\\entity\\ruby_hoglin.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 4,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 2,
+    "copiedFiles": 7
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_hoglin.hoglin",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\hoglin.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\hoglin\\resource_pack\\models\\entity\\hoglin.geo.json",
+      "relativePath": "models/entity/hoglin.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_hoglin.hoglin.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\baby_hoglin.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\hoglin\\resource_pack\\models\\entity\\baby_hoglin.geo.json",
+      "relativePath": "models/entity/baby_hoglin.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_hoglin.hoglin.walk",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\hoglin.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\hoglin\\resource_pack\\animations\\hoglin.animation.json",
+      "relativePath": "animations/hoglin.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_hoglin.hoglin.v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\hoglin.v2.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\hoglin\\resource_pack\\render_controllers\\hoglin.v2.render_controllers.json",
+      "relativePath": "render_controllers/hoglin.v2.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/hoglin/hoglin",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\hoglin\\hoglin.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\hoglin\\resource_pack\\textures\\entity\\ruby\\hoglin\\hoglin.png",
+      "relativePath": "textures/entity/ruby/hoglin/hoglin.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/hoglin/hoglin_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\hoglin\\hoglin_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\hoglin\\resource_pack\\textures\\entity\\ruby\\hoglin\\hoglin_baby.png",
+      "relativePath": "textures/entity/ruby/hoglin/hoglin_baby.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_hoglin",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\hoglin.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\hoglin\\resource_pack\\entity\\ruby_hoglin.entity.json",
+      "relativePath": "entity/ruby_hoglin.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/hoglin/hoglin",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\hoglin\\hoglin.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\hoglin\\resource_pack\\textures\\entity\\ruby\\hoglin\\hoglin.png",
+      "texturePath": "textures/entity/ruby/hoglin/hoglin"
+    },
+    {
+      "identifier": "textures/entity/hoglin/hoglin_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\hoglin\\hoglin_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\hoglin\\resource_pack\\textures\\entity\\ruby\\hoglin\\hoglin_baby.png",
+      "texturePath": "textures/entity/ruby/hoglin/hoglin_baby"
+    }
+  ]
+}

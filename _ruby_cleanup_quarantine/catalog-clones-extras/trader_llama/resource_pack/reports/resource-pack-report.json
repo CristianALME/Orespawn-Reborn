@@ -1,0 +1,417 @@
+{
+  "identifier": "orespawn:ruby_trader_llama",
+  "originalIdentifier": "minecraft:trader_llama",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\entity\\ruby_trader_llama.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 4,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 27,
+    "copiedFiles": 34
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_trader_llama.llama.v1.8",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\llama.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\models\\entity\\llama.geo.json",
+      "relativePath": "models/entity/llama.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_trader_llama.llama.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\baby_llama.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\models\\entity\\baby_llama.geo.json",
+      "relativePath": "models/entity/baby_llama.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_trader_llama.llama.setup",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\llama.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\animations\\llama.animation.json",
+      "relativePath": "animations/llama.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_trader_llama.quadruped.walk",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\quadruped.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\animations\\quadruped.animation.json",
+      "relativePath": "animations/quadruped.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_trader_llama.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.llama.v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\llama.v2.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\render_controllers\\llama.v2.render_controllers.json",
+      "relativePath": "render_controllers/llama.v2.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/llama_creamy",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_creamy.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_creamy.png",
+      "relativePath": "textures/entity/ruby/trader_llama/llama_creamy.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/llama_white",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_white.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_white.png",
+      "relativePath": "textures/entity/ruby/trader_llama/llama_white.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/llama_brown",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_brown.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_brown.png",
+      "relativePath": "textures/entity/ruby/trader_llama/llama_brown.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/llama_gray",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_gray.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_gray.png",
+      "relativePath": "textures/entity/ruby/trader_llama/llama_gray.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_none.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_none.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_white",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_white.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_white.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_white.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_orange",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_orange.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_orange.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_orange.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_magenta",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_magenta.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_magenta.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_magenta.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_light_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_light_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_light_blue.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_light_blue.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_yellow",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_yellow.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_yellow.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_yellow.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_lime",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_lime.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_lime.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_lime.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_pink",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_pink.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_pink.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_pink.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_gray",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_gray.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_gray.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_gray.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_silver",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_silver.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_silver.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_silver.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_cyan",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_cyan.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_cyan.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_cyan.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_purple",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_purple.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_purple.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_purple.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_blue.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_blue.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_brown",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_brown.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_brown.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_brown.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_green",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_green.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_green.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_green.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_red",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_red.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_red.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_red.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/decor_black",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_black.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_black.png",
+      "relativePath": "textures/entity/ruby/trader_llama/decor_black.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/decor/trader_llama_decor",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\trader_llama_decor.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\trader_llama_decor.png",
+      "relativePath": "textures/entity/ruby/trader_llama/trader_llama_decor.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/llama_creamy_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_creamy_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_creamy_baby.png",
+      "relativePath": "textures/entity/ruby/trader_llama/llama_creamy_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/llama_white_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_white_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_white_baby.png",
+      "relativePath": "textures/entity/ruby/trader_llama/llama_white_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/llama_brown_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_brown_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_brown_baby.png",
+      "relativePath": "textures/entity/ruby/trader_llama/llama_brown_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/llama_gray_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_gray_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_gray_baby.png",
+      "relativePath": "textures/entity/ruby/trader_llama/llama_gray_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/llama/trader_llama_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\trader_llama_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\trader_llama_baby.png",
+      "relativePath": "textures/entity/ruby/trader_llama/trader_llama_baby.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_trader_llama",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\trader_llama.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\entity\\ruby_trader_llama.entity.json",
+      "relativePath": "entity/ruby_trader_llama.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/llama/llama_creamy",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_creamy.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_creamy.png",
+      "texturePath": "textures/entity/ruby/trader_llama/llama_creamy"
+    },
+    {
+      "identifier": "textures/entity/llama/llama_white",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_white.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_white.png",
+      "texturePath": "textures/entity/ruby/trader_llama/llama_white"
+    },
+    {
+      "identifier": "textures/entity/llama/llama_brown",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_brown.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_brown.png",
+      "texturePath": "textures/entity/ruby/trader_llama/llama_brown"
+    },
+    {
+      "identifier": "textures/entity/llama/llama_gray",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_gray.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_gray.png",
+      "texturePath": "textures/entity/ruby/trader_llama/llama_gray"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_none.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_none"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_white",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_white.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_white.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_white"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_orange",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_orange.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_orange.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_orange"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_magenta",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_magenta.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_magenta.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_magenta"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_light_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_light_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_light_blue.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_light_blue"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_yellow",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_yellow.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_yellow.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_yellow"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_lime",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_lime.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_lime.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_lime"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_pink",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_pink.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_pink.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_pink"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_gray",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_gray.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_gray.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_gray"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_silver",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_silver.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_silver.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_silver"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_cyan",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_cyan.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_cyan.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_cyan"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_purple",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_purple.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_purple.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_purple"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_blue.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_blue"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_brown",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_brown.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_brown.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_brown"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_green",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_green.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_green.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_green"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_red",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_red.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_red.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_red"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/decor_black",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\decor_black.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\decor_black.png",
+      "texturePath": "textures/entity/ruby/trader_llama/decor_black"
+    },
+    {
+      "identifier": "textures/entity/llama/decor/trader_llama_decor",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\decor\\trader_llama_decor.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\trader_llama_decor.png",
+      "texturePath": "textures/entity/ruby/trader_llama/trader_llama_decor"
+    },
+    {
+      "identifier": "textures/entity/llama/llama_creamy_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_creamy_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_creamy_baby.png",
+      "texturePath": "textures/entity/ruby/trader_llama/llama_creamy_baby"
+    },
+    {
+      "identifier": "textures/entity/llama/llama_white_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_white_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_white_baby.png",
+      "texturePath": "textures/entity/ruby/trader_llama/llama_white_baby"
+    },
+    {
+      "identifier": "textures/entity/llama/llama_brown_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_brown_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_brown_baby.png",
+      "texturePath": "textures/entity/ruby/trader_llama/llama_brown_baby"
+    },
+    {
+      "identifier": "textures/entity/llama/llama_gray_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\llama_gray_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\llama_gray_baby.png",
+      "texturePath": "textures/entity/ruby/trader_llama/llama_gray_baby"
+    },
+    {
+      "identifier": "textures/entity/llama/trader_llama_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\llama\\trader_llama_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\trader_llama\\resource_pack\\textures\\entity\\ruby\\trader_llama\\trader_llama_baby.png",
+      "texturePath": "textures/entity/ruby/trader_llama/trader_llama_baby"
+    }
+  ]
+}

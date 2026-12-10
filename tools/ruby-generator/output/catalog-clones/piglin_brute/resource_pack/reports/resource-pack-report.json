@@ -1,0 +1,79 @@
+{
+  "identifier": "orespawn:ruby_piglin_brute",
+  "originalIdentifier": "minecraft:piglin_brute",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\piglin_brute\\resource_pack\\entity\\ruby_piglin_brute.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 13,
+    "animationControllers": 3,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 8
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_piglin_brute.piglin",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\piglin.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\piglin_brute\\resource_pack\\models\\entity\\piglin.geo.json",
+      "relativePath": "models/entity/piglin.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_piglin_brute.piglin.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\piglin.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\piglin_brute\\resource_pack\\animations\\piglin.animation.json",
+      "relativePath": "animations/piglin.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_piglin_brute.humanoid.bob",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\humanoid.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\piglin_brute\\resource_pack\\animations\\humanoid.animation.json",
+      "relativePath": "animations/humanoid.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_piglin_brute.humanoid.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\piglin_brute\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "relativePath": "animation_controllers/humanoid.animation_controllers.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_piglin_brute.piglin.attack",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\piglin.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\piglin_brute\\resource_pack\\animation_controllers\\piglin.animation_controllers.json",
+      "relativePath": "animation_controllers/piglin.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_piglin_brute.piglin_brute",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\piglin_brute.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\piglin_brute\\resource_pack\\render_controllers\\piglin_brute.render_controllers.json",
+      "relativePath": "render_controllers/piglin_brute.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/piglin/piglin_brute",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\piglin\\piglin_brute.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\piglin_brute\\resource_pack\\textures\\entity\\ruby\\piglin_brute\\piglin_brute.png",
+      "relativePath": "textures/entity/ruby/piglin_brute/piglin_brute.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_piglin_brute",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\piglin_brute.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\piglin_brute\\resource_pack\\entity\\ruby_piglin_brute.entity.json",
+      "relativePath": "entity/ruby_piglin_brute.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/piglin/piglin_brute",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\piglin\\piglin_brute.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\piglin_brute\\resource_pack\\textures\\entity\\ruby\\piglin_brute\\piglin_brute.png",
+      "texturePath": "textures/entity/ruby/piglin_brute/piglin_brute"
+    }
+  ]
+}

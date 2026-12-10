@@ -1,0 +1,86 @@
+{
+  "identifier": "orespawn:ruby_drowned",
+  "originalIdentifier": "minecraft:drowned",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\drowned\\resource_pack\\entity\\ruby_drowned.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 17,
+    "animationControllers": 2,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 9
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_drowned.zombie.drowned",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\drowned_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\drowned\\resource_pack\\models\\entity\\drowned_v1.0.geo.json",
+      "relativePath": "models/entity/drowned_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_drowned.humanoid.big_head.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\drowned\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "relativePath": "animations/skeleton.animations.v1.0.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_drowned.humanoid.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\drowned\\resource_pack\\animation_controllers\\humanoid.animation_controllers.json",
+      "relativePath": "animation_controllers/humanoid.animation_controllers.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_drowned.drowned.attack.rotations",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\drowned.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\drowned\\resource_pack\\animation_controllers\\drowned.animation_controllers.json",
+      "relativePath": "animation_controllers/drowned.animation_controllers.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_drowned.zombie.attack_bare_hand",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\zombie.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\drowned\\resource_pack\\animations\\zombie.animation.json",
+      "relativePath": "animations/zombie.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_drowned.drowned.attack.rotations.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\drowned.animation.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\drowned\\resource_pack\\animations\\drowned.animation.v1.0.json",
+      "relativePath": "animations/drowned.animation.v1.0.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.drowned",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\drowned.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\drowned\\resource_pack\\render_controllers\\drowned.render_controllers.json",
+      "relativePath": "render_controllers/drowned.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/zombie/drowned",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie\\drowned.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\drowned\\resource_pack\\textures\\entity\\ruby\\drowned\\drowned.tga",
+      "relativePath": "textures/entity/ruby/drowned/drowned.tga"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_drowned",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\drowned.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\drowned\\resource_pack\\entity\\ruby_drowned.entity.json",
+      "relativePath": "entity/ruby_drowned.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/zombie/drowned",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\zombie\\drowned.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\drowned\\resource_pack\\textures\\entity\\ruby\\drowned\\drowned.tga",
+      "texturePath": "textures/entity/ruby/drowned/drowned"
+    }
+  ]
+}

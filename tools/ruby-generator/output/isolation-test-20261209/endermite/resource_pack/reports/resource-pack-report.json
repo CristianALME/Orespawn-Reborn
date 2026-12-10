@@ -1,0 +1,58 @@
+{
+  "identifier": "orespawn:ruby_endermite",
+  "originalIdentifier": "minecraft:endermite",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\endermite\\resource_pack\\entity\\ruby_endermite.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 1,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 5
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.endermite",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\endermite.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\endermite\\resource_pack\\models\\entity\\endermite.geo.json",
+      "relativePath": "models/entity/endermite.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_endermite.endermite.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\endermite.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\endermite\\resource_pack\\animations\\endermite.animation.json",
+      "relativePath": "animations/endermite.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_endermite.endermite",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\endermite.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\endermite\\resource_pack\\render_controllers\\endermite.render_controllers.json",
+      "relativePath": "render_controllers/endermite.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/endermite",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\endermite.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\endermite\\resource_pack\\textures\\entity\\ruby\\endermite\\endermite.png",
+      "relativePath": "textures/entity/ruby/endermite/endermite.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_endermite",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\endermite.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\endermite\\resource_pack\\entity\\ruby_endermite.entity.json",
+      "relativePath": "entity/ruby_endermite.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/endermite",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\endermite.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\endermite\\resource_pack\\textures\\entity\\ruby\\endermite\\endermite.png",
+      "texturePath": "textures/entity/ruby/endermite/endermite"
+    }
+  ]
+}

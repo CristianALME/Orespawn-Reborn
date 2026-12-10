@@ -1,0 +1,257 @@
+ORESPAWN REBORN - CATÁLOGO DE ENTIDADES
+========================================
+
+Entidades encontradas: 128
+Archivos BP examinados: 128
+Archivos RP examinados: 180
+Con entidad visual asociada: 124
+Sin entidad visual asociada: 4
+
+CLASIFICACIÓN RUBY
+------------------
+Candidatos Ruby: 89
+Excluidos: 2
+Ramas principales: 90
+Subramas: 1
+
+COMBATE
+-------
+Entidades con componentes de ataque: 82
+Entidades con referencias a proyectiles: 3
+Entidades con referencias a efectos: 53
+
+ENTIDADES CANDIDATAS
+--------------------
+minecraft:allay -> orespawn:ruby_allay | sin ataque detectado
+minecraft:armadillo -> orespawn:ruby_armadillo | sin ataque detectado
+minecraft:axolotl -> orespawn:ruby_axolotl | minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.melee_box_attack, minecraft:attack_cooldown
+minecraft:bat -> orespawn:ruby_bat | sin ataque detectado
+minecraft:bee -> orespawn:ruby_bee | minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:attack, minecraft:attack
+minecraft:blaze -> orespawn:ruby_blaze | minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter
+minecraft:bogged -> orespawn:ruby_bogged | minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:behavior.ranged_attack, minecraft:shooter
+minecraft:breeze -> orespawn:ruby_breeze | minecraft:behavior.nearest_attackable_target, minecraft:reflect_projectiles
+minecraft:camel -> orespawn:ruby_camel | sin ataque detectado
+minecraft:camel_husk -> orespawn:ruby_camel_husk | sin ataque detectado
+minecraft:cat -> orespawn:ruby_cat | minecraft:attack_damage, minecraft:behavior.leap_at_target, minecraft:behavior.ocelotattack, minecraft:behavior.nearest_attackable_target
+minecraft:cave_spider -> orespawn:ruby_cave_spider | minecraft:behavior.leap_at_target, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.leap_at_target, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:attack, minecraft:attack
+minecraft:chicken -> orespawn:ruby_chicken | sin ataque detectado
+minecraft:cod -> orespawn:ruby_cod | sin ataque detectado
+minecraft:copper_golem -> orespawn:ruby_copper_golem | minecraft:attack
+minecraft:cow -> orespawn:ruby_cow | sin ataque detectado
+minecraft:creaking -> orespawn:ruby_creaking | minecraft:attack, minecraft:behavior.melee_box_attack
+minecraft:creeper -> orespawn:ruby_creeper | minecraft:attack, minecraft:behavior.melee_attack, minecraft:behavior.nearest_attackable_target, minecraft:is_charged, minecraft:explode, minecraft:explode, minecraft:explode, minecraft:explode
+minecraft:dolphin -> orespawn:ruby_dolphin | minecraft:attack, minecraft:behavior.melee_box_attack
+minecraft:donkey -> orespawn:ruby_donkey | sin ataque detectado
+minecraft:drowned -> orespawn:ruby_drowned | minecraft:behavior.nearest_attackable_target, minecraft:behavior.stomp_turtle_egg, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter
+minecraft:elder_guardian -> orespawn:ruby_elder_guardian | minecraft:attack, minecraft:behavior.guardian_attack, minecraft:behavior.nearest_attackable_target
+minecraft:enderman -> orespawn:ruby_enderman | minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.melee_box_attack
+minecraft:endermite -> orespawn:ruby_endermite | minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target
+minecraft:evocation_illager -> orespawn:ruby_evocation_illager | minecraft:behavior.nearest_attackable_target
+minecraft:fox -> orespawn:ruby_fox | minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_prioritized_attackable_target, minecraft:behavior.nearest_prioritized_attackable_target
+minecraft:frog -> orespawn:ruby_frog | minecraft:behavior.nearest_attackable_target
+minecraft:ghast -> orespawn:ruby_ghast | minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:cannot_be_attacked, minecraft:shooter
+minecraft:glow_squid -> orespawn:ruby_glow_squid | sin ataque detectado
+minecraft:goat -> orespawn:ruby_goat | minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:attack, minecraft:behavior.ram_attack, minecraft:behavior.ram_attack, minecraft:attack_cooldown
+minecraft:guardian -> orespawn:ruby_guardian | minecraft:attack, minecraft:behavior.guardian_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.guardian_attack, minecraft:behavior.nearest_attackable_target
+minecraft:happy_ghast -> orespawn:ruby_happy_ghast | sin ataque detectado
+minecraft:hoglin -> orespawn:ruby_hoglin | minecraft:behavior.nearest_attackable_target, minecraft:attack_cooldown, minecraft:behavior.melee_box_attack, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:attack
+minecraft:horse -> orespawn:ruby_horse | sin ataque detectado
+minecraft:husk -> orespawn:ruby_husk | minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.stomp_turtle_egg
+minecraft:iron_golem -> orespawn:ruby_iron_golem | minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target
+minecraft:llama -> orespawn:ruby_llama | minecraft:shooter, minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:behavior.ranged_attack
+minecraft:magma_cube -> orespawn:ruby_magma_cube | minecraft:behavior.nearest_attackable_target, minecraft:behavior.slime_attack, minecraft:area_attack, minecraft:attack, minecraft:area_attack, minecraft:attack, minecraft:area_attack, minecraft:attack
+minecraft:mooshroom -> orespawn:ruby_mooshroom | sin ataque detectado
+minecraft:mule -> orespawn:ruby_mule | sin ataque detectado
+minecraft:nautilus -> orespawn:ruby_nautilus | minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.aquatic_charge_attack
+minecraft:npc -> orespawn:ruby_npc | sin ataque detectado
+minecraft:ocelot -> orespawn:ruby_ocelot | minecraft:attack_damage, minecraft:behavior.nearest_attackable_target, minecraft:behavior.leap_at_target, minecraft:behavior.ocelotattack
+minecraft:panda -> orespawn:ruby_panda | minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:attack, minecraft:behavior.melee_box_attack
+minecraft:parched -> orespawn:ruby_parched | minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:behavior.ranged_attack, minecraft:shooter
+minecraft:parrot -> orespawn:ruby_parrot | sin ataque detectado
+minecraft:phantom -> orespawn:ruby_phantom | minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.swoop_attack
+minecraft:pig -> orespawn:ruby_pig | sin ataque detectado
+minecraft:piglin -> orespawn:ruby_piglin | minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:behavior.charge_held_item, minecraft:behavior.melee_box_attack, minecraft:attack, minecraft:attack_cooldown, minecraft:behavior.nearest_attackable_target, minecraft:behavior.nearest_attackable_target
+minecraft:piglin_brute -> orespawn:ruby_piglin_brute | minecraft:behavior.nearest_prioritized_attackable_target, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.melee_box_attack
+minecraft:pillager -> orespawn:ruby_pillager | minecraft:behavior.charge_held_item, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter
+minecraft:polar_bear -> orespawn:ruby_polar_bear | minecraft:behavior.nearest_attackable_target, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.stomp_attack
+minecraft:pufferfish -> orespawn:ruby_pufferfish | minecraft:area_attack
+minecraft:rabbit -> orespawn:ruby_rabbit | sin ataque detectado
+minecraft:ravager -> orespawn:ruby_ravager | minecraft:attack, minecraft:behavior.delayed_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.knockback_roar
+minecraft:salmon -> orespawn:ruby_salmon | sin ataque detectado
+minecraft:sheep -> orespawn:ruby_sheep | sin ataque detectado
+minecraft:shulker -> orespawn:ruby_shulker | minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:shooter
+minecraft:silverfish -> orespawn:ruby_silverfish | minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.melee_box_attack
+minecraft:skeleton -> orespawn:ruby_skeleton | minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:behavior.ranged_attack, minecraft:shooter
+minecraft:skeleton_horse -> orespawn:ruby_skeleton_horse | sin ataque detectado
+minecraft:slime -> orespawn:ruby_slime | minecraft:behavior.nearest_attackable_target, minecraft:behavior.slime_attack, minecraft:area_attack, minecraft:attack, minecraft:area_attack, minecraft:attack, minecraft:attack
+minecraft:sniffer -> orespawn:ruby_sniffer | sin ataque detectado
+minecraft:snow_golem -> orespawn:ruby_snow_golem | minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:shooter
+minecraft:spider -> orespawn:ruby_spider | minecraft:attack, minecraft:behavior.leap_at_target, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target
+minecraft:squid -> orespawn:ruby_squid | sin ataque detectado
+minecraft:stray -> orespawn:ruby_stray | minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:behavior.ranged_attack, minecraft:shooter
+minecraft:strider -> orespawn:ruby_strider | sin ataque detectado
+minecraft:sulfur_cube -> orespawn:ruby_sulfur_cube | minecraft:explode, minecraft:explode, minecraft:area_attack
+minecraft:tadpole -> orespawn:ruby_tadpole | sin ataque detectado
+minecraft:trader_llama -> orespawn:ruby_trader_llama | minecraft:behavior.nearest_attackable_target, minecraft:shooter, minecraft:behavior.ranged_attack, minecraft:behavior.ranged_attack, minecraft:behavior.ranged_attack
+minecraft:tropicalfish -> orespawn:ruby_tropicalfish | sin ataque detectado
+minecraft:turtle -> orespawn:ruby_turtle | sin ataque detectado
+minecraft:vex -> orespawn:ruby_vex | minecraft:attack, minecraft:behavior.charge_attack, minecraft:behavior.nearest_attackable_target
+minecraft:villager -> orespawn:ruby_villager | sin ataque detectado
+minecraft:villager_v2 -> orespawn:ruby_villager_v2 | sin ataque detectado
+minecraft:vindicator -> orespawn:ruby_vindicator | minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.nearest_attackable_target
+minecraft:wandering_trader -> orespawn:ruby_wandering_trader | sin ataque detectado
+minecraft:warden -> orespawn:ruby_warden | minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.roar
+minecraft:witch -> orespawn:ruby_witch | minecraft:behavior.nearest_prioritized_attackable_target, minecraft:behavior.ranged_attack, minecraft:shooter
+minecraft:wither -> orespawn:ruby_wither | minecraft:behavior.nearest_attackable_target, minecraft:behavior.wither_random_attack_pos_goal
+minecraft:wither_skeleton -> orespawn:ruby_wither_skeleton | minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target
+minecraft:wolf -> orespawn:ruby_wolf | minecraft:attack, minecraft:behavior.leap_at_target, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.nearest_attackable_target
+minecraft:zoglin -> orespawn:ruby_zoglin | minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:attack
+minecraft:zombie -> orespawn:ruby_zombie | minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.stomp_turtle_egg
+minecraft:zombie_horse -> orespawn:ruby_zombie_horse | sin ataque detectado
+minecraft:zombie_nautilus -> orespawn:ruby_zombie_nautilus | minecraft:attack, minecraft:behavior.aquatic_charge_attack, minecraft:behavior.nearest_attackable_target
+minecraft:zombie_pigman -> orespawn:ruby_zombie_pigman | minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.stomp_turtle_egg
+minecraft:zombie_villager -> orespawn:ruby_zombie_villager | minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.stomp_turtle_egg
+
+ENTIDADES EXCLUIDAS
+-------------------
+minecraft:ender_dragon | Jefe excluido: no tendrá versión Ruby.
+minecraft:zombie_villager_v2 | Implementación de subrama: no generar como rama principal.
+
+DETALLE DE COMBATE
+------------------
+minecraft:allay | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: no
+minecraft:area_effect_cloud | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:armadillo | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:armor_stand | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:arrow | Ataques: minecraft:projectile, minecraft:projectile, minecraft:projectile, minecraft:projectile, minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:axolotl | Ataques: minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.melee_box_attack, minecraft:attack_cooldown | Proyectiles: ninguno detectado | Efectos: yes
+minecraft:bat | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: no
+minecraft:bee | Ataques: minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:attack, minecraft:attack | Proyectiles: ninguno detectado | Efectos: no, poison, wither
+minecraft:blaze | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: no
+minecraft:boat | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:bogged | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:behavior.ranged_attack, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:breeze | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:reflect_projectiles | Proyectiles: minecraft:breeze_wind_charge_projectile | Efectos: no
+minecraft:breeze_wind_charge_projectile | Ataques: minecraft:explode, minecraft:projectile | Proyectiles: ninguno detectado | Efectos: breeze_wind_burst, breeze_wind_charge.burst
+minecraft:camel | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: yes
+minecraft:camel_husk | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: yes
+minecraft:cat | Ataques: minecraft:attack_damage, minecraft:behavior.leap_at_target, minecraft:behavior.ocelotattack, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: no
+minecraft:cave_spider | Ataques: minecraft:behavior.leap_at_target, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.leap_at_target, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:attack, minecraft:attack | Proyectiles: ninguno detectado | Efectos: poison
+minecraft:chest_boat | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:chest_minecart | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:chicken | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: no
+minecraft:cod | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:command_block_minecart | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:copper_golem | Ataques: minecraft:attack | Proyectiles: ninguno detectado | Efectos: no
+minecraft:cow | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:creaking | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack | Proyectiles: ninguno detectado | Efectos: yes, no_but_side_effects_apply
+minecraft:creeper | Ataques: minecraft:attack, minecraft:behavior.melee_attack, minecraft:behavior.nearest_attackable_target, minecraft:is_charged, minecraft:explode, minecraft:explode, minecraft:explode, minecraft:explode | Proyectiles: ninguno detectado | Efectos: no
+minecraft:cushion | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:dolphin | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:donkey | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:dragon_fireball | Ataques: minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:drowned | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:behavior.stomp_turtle_egg, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:egg | Ataques: minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:elder_guardian | Ataques: minecraft:attack, minecraft:behavior.guardian_attack, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:ender_crystal | Ataques: minecraft:explode | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:ender_dragon | Ataques: minecraft:attack, minecraft:behavior.dragonchargeplayer, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: no
+minecraft:ender_pearl | Ataques: minecraft:projectile, minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:enderman | Ataques: minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.melee_box_attack | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:endermite | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:evocation_illager | Ataques: minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:eye_of_ender_signal | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:fireball | Ataques: minecraft:projectile, minecraft:explode | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:fireworks_rocket | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:fishing_hook | Ataques: minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:fox | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_prioritized_attackable_target, minecraft:behavior.nearest_prioritized_attackable_target | Proyectiles: ninguno detectado | Efectos: no
+minecraft:frog | Ataques: minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: yes
+minecraft:ghast | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:cannot_be_attacked, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: no
+minecraft:glow_squid | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:goat | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:attack, minecraft:behavior.ram_attack, minecraft:behavior.ram_attack, minecraft:attack_cooldown | Proyectiles: ninguno detectado | Efectos: yes, ram_impact, ram_impact.screamer
+minecraft:guardian | Ataques: minecraft:attack, minecraft:behavior.guardian_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.guardian_attack, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:happy_ghast | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: no
+minecraft:hoglin | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:attack_cooldown, minecraft:behavior.melee_box_attack, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:attack | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:hopper_minecart | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:horse | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:husk | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.stomp_turtle_egg | Proyectiles: ninguno detectado | Efectos: hunger
+minecraft:iron_golem | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: no
+minecraft:lightning_bolt | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:lingering_potion | Ataques: minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:llama | Ataques: minecraft:shooter, minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:behavior.ranged_attack | Proyectiles: ninguno detectado | Efectos: yes
+minecraft:llama_spit | Ataques: minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:magma_cube | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:behavior.slime_attack, minecraft:area_attack, minecraft:attack, minecraft:area_attack, minecraft:attack, minecraft:area_attack, minecraft:attack | Proyectiles: ninguno detectado | Efectos: no
+minecraft:minecart | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:mooshroom | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: no, convert_mooshroom
+minecraft:mule | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:nautilus | Ataques: minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.aquatic_charge_attack | Proyectiles: ninguno detectado | Efectos: breath_of_the_nautilus
+minecraft:npc | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: no
+minecraft:ocelot | Ataques: minecraft:attack_damage, minecraft:behavior.nearest_attackable_target, minecraft:behavior.leap_at_target, minecraft:behavior.ocelotattack | Proyectiles: ninguno detectado | Efectos: no
+minecraft:ominous_item_spawner | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:panda | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:attack, minecraft:behavior.melee_box_attack | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:parched | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:behavior.ranged_attack, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:parrot | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: no
+minecraft:phantom | Ataques: minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.swoop_attack | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:pig | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: no
+minecraft:piglin | Ataques: minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:behavior.charge_held_item, minecraft:behavior.melee_box_attack, minecraft:attack, minecraft:attack_cooldown, minecraft:behavior.nearest_attackable_target, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:piglin_brute | Ataques: minecraft:behavior.nearest_prioritized_attackable_target, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.melee_box_attack | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:pillager | Ataques: minecraft:behavior.charge_held_item, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:player | Ataques: minecraft:attack | Proyectiles: ninguno detectado | Efectos: hit_direction, multiply_reduced, raid_omen, bad_omen
+minecraft:polar_bear | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.stomp_attack | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:pufferfish | Ataques: minecraft:area_attack | Proyectiles: ninguno detectado | Efectos: poison
+minecraft:rabbit | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:ravager | Ataques: minecraft:attack, minecraft:behavior.delayed_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.knockback_roar | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:salmon | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:sheep | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:shulker | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:shulker_bullet | Ataques: minecraft:projectile | Proyectiles: ninguno detectado | Efectos: levitation
+minecraft:silverfish | Ataques: minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.melee_box_attack | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:skeleton | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:behavior.ranged_attack, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: no
+minecraft:skeleton_horse | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: no
+minecraft:slime | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:behavior.slime_attack, minecraft:area_attack, minecraft:attack, minecraft:area_attack, minecraft:attack, minecraft:attack | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:small_fireball | Ataques: minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:sniffer | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:snow_golem | Ataques: minecraft:attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: no
+minecraft:snowball | Ataques: minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:spider | Ataques: minecraft:attack, minecraft:behavior.leap_at_target, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:splash_potion | Ataques: minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:squid | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:stray | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.ranged_attack, minecraft:shooter, minecraft:behavior.ranged_attack, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: slowness
+minecraft:strider | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:sulfur_cube | Ataques: minecraft:explode, minecraft:explode, minecraft:area_attack | Proyectiles: ninguno detectado | Efectos: no_but_entity_effects_apply, yes
+minecraft:tadpole | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:thrown_trident | Ataques: minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:tnt | Ataques: minecraft:explode, minecraft:explode | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:tnt_minecart | Ataques: minecraft:explode, minecraft:explode | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:trader_llama | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:shooter, minecraft:behavior.ranged_attack, minecraft:behavior.ranged_attack, minecraft:behavior.ranged_attack | Proyectiles: ninguno detectado | Efectos: yes
+minecraft:tripod_camera | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:tropicalfish | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:turtle | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: yes
+minecraft:vex | Ataques: minecraft:attack, minecraft:behavior.charge_attack, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:villager | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: no
+minecraft:villager_v2 | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: no
+minecraft:vindicator | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:wandering_trader | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: yes
+minecraft:warden | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.roar | Proyectiles: ninguno detectado | Efectos: darkness
+minecraft:wind_charge_projectile | Ataques: minecraft:explode, minecraft:projectile | Proyectiles: ninguno detectado | Efectos: wind_burst, wind_charge.burst
+minecraft:witch | Ataques: minecraft:behavior.nearest_prioritized_attackable_target, minecraft:behavior.ranged_attack, minecraft:shooter | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:wither | Ataques: minecraft:behavior.nearest_attackable_target, minecraft:behavior.wither_random_attack_pos_goal | Proyectiles: ninguno detectado | Efectos: no
+minecraft:wither_skeleton | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: wither
+minecraft:wither_skull | Ataques: minecraft:projectile, minecraft:explode | Proyectiles: bow | Efectos: wither
+minecraft:wither_skull_dangerous | Ataques: minecraft:projectile, minecraft:explode | Proyectiles: bow | Efectos: wither
+minecraft:wolf | Ataques: minecraft:attack, minecraft:behavior.leap_at_target, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:xp_bottle | Ataques: minecraft:projectile | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:xp_orb | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:zoglin | Ataques: minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:attack, minecraft:attack | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:zombie | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.stomp_turtle_egg | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:zombie_horse | Ataques: ninguno detectado | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:zombie_nautilus | Ataques: minecraft:attack, minecraft:behavior.aquatic_charge_attack, minecraft:behavior.nearest_attackable_target | Proyectiles: ninguno detectado | Efectos: breath_of_the_nautilus
+minecraft:zombie_pigman | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.stomp_turtle_egg | Proyectiles: ninguno detectado | Efectos: ninguno detectado
+minecraft:zombie_villager | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.stomp_turtle_egg | Proyectiles: ninguno detectado | Efectos: strength, heal, weakness
+minecraft:zombie_villager_v2 | Ataques: minecraft:attack, minecraft:behavior.melee_box_attack, minecraft:behavior.nearest_attackable_target, minecraft:behavior.stomp_turtle_egg | Proyectiles: ninguno detectado | Efectos: strength, heal, weakness
+
+PROBLEMAS BP
+------------
+
+PROBLEMAS RP
+------------
+
+FIN DEL INFORME

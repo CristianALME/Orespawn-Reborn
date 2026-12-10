@@ -1,0 +1,91 @@
+{
+  "identifier": "orespawn:ruby_happy_ghast",
+  "originalIdentifier": "minecraft:happy_ghast",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\entity\\ruby_happy_ghast.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 2,
+    "animationControllers": 2,
+    "renderControllers": 2,
+    "copiedTextures": 3,
+    "copiedFiles": 8
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_happy_ghast.happy_ghast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\happy_ghast.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\models\\entity\\happy_ghast.geo.json",
+      "relativePath": "models/entity/happy_ghast.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_happy_ghast.happy_ghast.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\happy_ghast.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\animations\\happy_ghast.animation.json",
+      "relativePath": "animations/happy_ghast.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_happy_ghast.happy_ghast.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\happy_ghast.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\animation_controllers\\happy_ghast.animation_controllers.json",
+      "relativePath": "animation_controllers/happy_ghast.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.happy_ghast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\happy_ghast.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\render_controllers\\happy_ghast.render_controllers.json",
+      "relativePath": "render_controllers/happy_ghast.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/happy_ghast/ghastling",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\happy_ghast\\ghastling.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\textures\\entity\\ruby\\happy_ghast\\ghastling.png",
+      "relativePath": "textures/entity/ruby/happy_ghast/ghastling.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/happy_ghast/happy_ghast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\happy_ghast\\happy_ghast.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\textures\\entity\\ruby\\happy_ghast\\happy_ghast.png",
+      "relativePath": "textures/entity/ruby/happy_ghast/happy_ghast.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/happy_ghast/happy_ghast_ropes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\happy_ghast\\happy_ghast_ropes.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\textures\\entity\\ruby\\happy_ghast\\happy_ghast_ropes.png",
+      "relativePath": "textures/entity/ruby/happy_ghast/happy_ghast_ropes.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_happy_ghast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\happy_ghast.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\entity\\ruby_happy_ghast.entity.json",
+      "relativePath": "entity/ruby_happy_ghast.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/happy_ghast/ghastling",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\happy_ghast\\ghastling.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\textures\\entity\\ruby\\happy_ghast\\ghastling.png",
+      "texturePath": "textures/entity/ruby/happy_ghast/ghastling"
+    },
+    {
+      "identifier": "textures/entity/happy_ghast/happy_ghast",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\happy_ghast\\happy_ghast.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\textures\\entity\\ruby\\happy_ghast\\happy_ghast.png",
+      "texturePath": "textures/entity/ruby/happy_ghast/happy_ghast"
+    },
+    {
+      "identifier": "textures/entity/happy_ghast/happy_ghast_ropes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\happy_ghast\\happy_ghast_ropes.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\happy_ghast\\resource_pack\\textures\\entity\\ruby\\happy_ghast\\happy_ghast_ropes.png",
+      "texturePath": "textures/entity/ruby/happy_ghast/happy_ghast_ropes"
+    }
+  ]
+}

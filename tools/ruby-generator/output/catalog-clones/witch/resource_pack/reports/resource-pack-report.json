@@ -1,0 +1,72 @@
+{
+  "identifier": "orespawn:ruby_witch",
+  "originalIdentifier": "minecraft:witch",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\witch\\resource_pack\\entity\\ruby_witch.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 4,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 7
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.villager.witch",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\witch_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\witch\\resource_pack\\models\\entity\\witch_v1.0.geo.json",
+      "relativePath": "models/entity/witch_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_witch.villager.general.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\villager.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\witch\\resource_pack\\animations\\villager.animation.json",
+      "relativePath": "animations/villager.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_witch.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\witch\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_witch.witch.general",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\witch.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\witch\\resource_pack\\animations\\witch.animation.json",
+      "relativePath": "animations/witch.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_witch.witch.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\witch.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\witch\\resource_pack\\render_controllers\\witch.render_controllers.json",
+      "relativePath": "render_controllers/witch.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/witch",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\witch.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\witch\\resource_pack\\textures\\entity\\ruby\\witch\\witch.png",
+      "relativePath": "textures/entity/ruby/witch/witch.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_witch",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\witch.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\witch\\resource_pack\\entity\\ruby_witch.entity.json",
+      "relativePath": "entity/ruby_witch.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/witch",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\witch.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\witch\\resource_pack\\textures\\entity\\ruby\\witch\\witch.png",
+      "texturePath": "textures/entity/ruby/witch/witch"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "identifier": "orespawn:ruby_sulfur_cube",
+  "originalIdentifier": "minecraft:sulfur_cube",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\entity\\ruby_sulfur_cube.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 2,
+    "animationControllers": 2,
+    "renderControllers": 2,
+    "copiedTextures": 5,
+    "copiedFiles": 11
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_sulfur_cube.sulfur_cube",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\sulfur_cube.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\models\\entity\\sulfur_cube.geo.json",
+      "relativePath": "models/entity/sulfur_cube.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_sulfur_cube.sulfur_cube.small",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\sulfur_cube_small.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\models\\entity\\sulfur_cube_small.geo.json",
+      "relativePath": "models/entity/sulfur_cube_small.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_sulfur_cube.sulfur_cube.offset",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\sulfur_cube.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\animations\\sulfur_cube.animation.json",
+      "relativePath": "animations/sulfur_cube.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_sulfur_cube.sulfur_cube.offset",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\sulfur_cube.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\animation_controllers\\sulfur_cube.animation_controllers.json",
+      "relativePath": "animation_controllers/sulfur_cube.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.sulfur_cube",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\sulfur_cube.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\render_controllers\\sulfur_cube.render_controllers.json",
+      "relativePath": "render_controllers/sulfur_cube.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/sulfur_cube/sulfur_cube_inner",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sulfur_cube\\sulfur_cube_inner.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\textures\\entity\\ruby\\sulfur_cube\\sulfur_cube_inner.png",
+      "relativePath": "textures/entity/ruby/sulfur_cube/sulfur_cube_inner.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/sulfur_cube/sulfur_cube_inner_small",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sulfur_cube\\sulfur_cube_inner_small.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\textures\\entity\\ruby\\sulfur_cube\\sulfur_cube_inner_small.png",
+      "relativePath": "textures/entity/ruby/sulfur_cube/sulfur_cube_inner_small.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/sulfur_cube/sulfur_cube_tnt",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sulfur_cube\\sulfur_cube_tnt.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\textures\\entity\\ruby\\sulfur_cube\\sulfur_cube_tnt.png",
+      "relativePath": "textures/entity/ruby/sulfur_cube/sulfur_cube_tnt.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/sulfur_cube/sulfur_cube_outer",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sulfur_cube\\sulfur_cube_outer.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\textures\\entity\\ruby\\sulfur_cube\\sulfur_cube_outer.png",
+      "relativePath": "textures/entity/ruby/sulfur_cube/sulfur_cube_outer.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/sulfur_cube/sulfur_cube_outer_small",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sulfur_cube\\sulfur_cube_outer_small.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\textures\\entity\\ruby\\sulfur_cube\\sulfur_cube_outer_small.png",
+      "relativePath": "textures/entity/ruby/sulfur_cube/sulfur_cube_outer_small.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_sulfur_cube",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\sulfur_cube.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\entity\\ruby_sulfur_cube.entity.json",
+      "relativePath": "entity/ruby_sulfur_cube.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/sulfur_cube/sulfur_cube_inner",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sulfur_cube\\sulfur_cube_inner.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\textures\\entity\\ruby\\sulfur_cube\\sulfur_cube_inner.png",
+      "texturePath": "textures/entity/ruby/sulfur_cube/sulfur_cube_inner"
+    },
+    {
+      "identifier": "textures/entity/sulfur_cube/sulfur_cube_inner_small",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sulfur_cube\\sulfur_cube_inner_small.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\textures\\entity\\ruby\\sulfur_cube\\sulfur_cube_inner_small.png",
+      "texturePath": "textures/entity/ruby/sulfur_cube/sulfur_cube_inner_small"
+    },
+    {
+      "identifier": "textures/entity/sulfur_cube/sulfur_cube_tnt",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sulfur_cube\\sulfur_cube_tnt.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\textures\\entity\\ruby\\sulfur_cube\\sulfur_cube_tnt.png",
+      "texturePath": "textures/entity/ruby/sulfur_cube/sulfur_cube_tnt"
+    },
+    {
+      "identifier": "textures/entity/sulfur_cube/sulfur_cube_outer",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sulfur_cube\\sulfur_cube_outer.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\textures\\entity\\ruby\\sulfur_cube\\sulfur_cube_outer.png",
+      "texturePath": "textures/entity/ruby/sulfur_cube/sulfur_cube_outer"
+    },
+    {
+      "identifier": "textures/entity/sulfur_cube/sulfur_cube_outer_small",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sulfur_cube\\sulfur_cube_outer_small.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sulfur_cube\\resource_pack\\textures\\entity\\ruby\\sulfur_cube\\sulfur_cube_outer_small.png",
+      "texturePath": "textures/entity/ruby/sulfur_cube/sulfur_cube_outer_small"
+    }
+  ]
+}

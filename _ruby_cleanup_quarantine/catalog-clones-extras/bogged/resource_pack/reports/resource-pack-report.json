@@ -1,0 +1,99 @@
+{
+  "identifier": "orespawn:ruby_bogged",
+  "originalIdentifier": "minecraft:bogged",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\entity\\ruby_bogged.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 18,
+    "animationControllers": 0,
+    "renderControllers": 2,
+    "copiedTextures": 2,
+    "copiedFiles": 10
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_bogged.skeleton.bogged",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\bogged.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\models\\entity\\bogged.geo.json",
+      "relativePath": "models/entity/bogged.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.bogged.armor",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\bogged_armor.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\models\\entity\\bogged_armor.geo.json",
+      "relativePath": "models/entity/bogged_armor.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_bogged.humanoid.look_at_target.default",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\humanoid.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\animations\\humanoid.animation.json",
+      "relativePath": "animations/humanoid.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_bogged.zombie.swimming",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\zombie.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\animations\\zombie.animation.json",
+      "relativePath": "animations/zombie.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_bogged.skeleton.attack",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\skeleton.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\animations\\skeleton.animation.json",
+      "relativePath": "animations/skeleton.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.bogged_clothes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\bogged_clothes.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\render_controllers\\bogged_clothes.render_controllers.json",
+      "relativePath": "render_controllers/bogged_clothes.render_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.bogged",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\bogged.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\render_controllers\\bogged.render_controllers.json",
+      "relativePath": "render_controllers/bogged.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/skeleton/bogged",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\bogged.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\textures\\entity\\ruby\\bogged\\bogged.png",
+      "relativePath": "textures/entity/ruby/bogged/bogged.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/skeleton/bogged_clothes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\bogged_clothes.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\textures\\entity\\ruby\\bogged\\bogged_clothes.png",
+      "relativePath": "textures/entity/ruby/bogged/bogged_clothes.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_bogged",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\bogged.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\entity\\ruby_bogged.entity.json",
+      "relativePath": "entity/ruby_bogged.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/skeleton/bogged",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\bogged.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\textures\\entity\\ruby\\bogged\\bogged.png",
+      "texturePath": "textures/entity/ruby/bogged/bogged"
+    },
+    {
+      "identifier": "textures/entity/skeleton/bogged_clothes",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\bogged_clothes.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\bogged\\resource_pack\\textures\\entity\\ruby\\bogged\\bogged_clothes.png",
+      "texturePath": "textures/entity/ruby/bogged/bogged_clothes"
+    }
+  ]
+}

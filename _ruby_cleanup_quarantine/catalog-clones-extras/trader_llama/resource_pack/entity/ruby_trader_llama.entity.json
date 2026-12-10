@@ -1,0 +1,64 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_trader_llama",
+      "materials": {
+        "default": "llama"
+      },
+      "textures": {
+        "creamy": "textures/entity/ruby/trader_llama/llama_creamy",
+        "white": "textures/entity/ruby/trader_llama/llama_white",
+        "brown": "textures/entity/ruby/trader_llama/llama_brown",
+        "gray": "textures/entity/ruby/trader_llama/llama_gray",
+        "decor_none": "textures/entity/ruby/trader_llama/decor_none",
+        "decor_white": "textures/entity/ruby/trader_llama/decor_white",
+        "decor_orange": "textures/entity/ruby/trader_llama/decor_orange",
+        "decor_magenta": "textures/entity/ruby/trader_llama/decor_magenta",
+        "decor_light_blue": "textures/entity/ruby/trader_llama/decor_light_blue",
+        "decor_yellow": "textures/entity/ruby/trader_llama/decor_yellow",
+        "decor_lime": "textures/entity/ruby/trader_llama/decor_lime",
+        "decor_pink": "textures/entity/ruby/trader_llama/decor_pink",
+        "decor_gray": "textures/entity/ruby/trader_llama/decor_gray",
+        "decor_silver": "textures/entity/ruby/trader_llama/decor_silver",
+        "decor_cyan": "textures/entity/ruby/trader_llama/decor_cyan",
+        "decor_purple": "textures/entity/ruby/trader_llama/decor_purple",
+        "decor_blue": "textures/entity/ruby/trader_llama/decor_blue",
+        "decor_brown": "textures/entity/ruby/trader_llama/decor_brown",
+        "decor_green": "textures/entity/ruby/trader_llama/decor_green",
+        "decor_red": "textures/entity/ruby/trader_llama/decor_red",
+        "decor_black": "textures/entity/ruby/trader_llama/decor_black",
+        "decor_wandering_trader": "textures/entity/ruby/trader_llama/trader_llama_decor",
+        "baby_creamy": "textures/entity/ruby/trader_llama/llama_creamy_baby",
+        "baby_white": "textures/entity/ruby/trader_llama/llama_white_baby",
+        "baby_brown": "textures/entity/ruby/trader_llama/llama_brown_baby",
+        "baby_gray": "textures/entity/ruby/trader_llama/llama_gray_baby",
+        "baby_decor_wandering_trader": "textures/entity/ruby/trader_llama/trader_llama_baby"
+      },
+      "geometry": {
+        "default": "geometry.ruby_trader_llama.llama.v1.8",
+        "baby": "geometry.ruby_trader_llama.llama.baby"
+      },
+      "animations": {
+        "setup": "animation.ruby_trader_llama.llama.setup",
+        "walk": "animation.ruby_trader_llama.quadruped.walk",
+        "look_at_target": "animation.ruby_trader_llama.common.look_at_target",
+        "baby_transform": "animation.ruby_trader_llama.llama.baby_transform"
+      },
+      "animation_controllers": [
+        {
+          "move": "controller.animation.llama.move"
+        }
+      ],
+      "render_controllers": [
+        "controller.render.llama.v2"
+      ],
+      "spawn_egg": {
+        "texture": "spawn_egg_trader_llama"
+      },
+      "scripts": {
+        "scale": "query.is_baby ? 2.0 : 1.0"
+      }
+    }
+  }
+}

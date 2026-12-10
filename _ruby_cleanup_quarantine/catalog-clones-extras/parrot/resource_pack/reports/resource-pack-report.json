@@ -1,0 +1,117 @@
+{
+  "identifier": "orespawn:ruby_parrot",
+  "originalIdentifier": "minecraft:parrot",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\entity\\ruby_parrot.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 7,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 5,
+    "copiedFiles": 10
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_parrot.parrot",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\parrot.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\models\\entity\\parrot.geo.json",
+      "relativePath": "models/entity/parrot.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_parrot.parrot.moving",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\parrot.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\animations\\parrot.animation.json",
+      "relativePath": "animations/parrot.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_parrot.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.parrot",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\parrot.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\render_controllers\\parrot.render_controllers.json",
+      "relativePath": "render_controllers/parrot.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/parrot/parrot_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parrot\\parrot_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\textures\\entity\\ruby\\parrot\\parrot_blue.png",
+      "relativePath": "textures/entity/ruby/parrot/parrot_blue.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/parrot/parrot_green",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parrot\\parrot_green.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\textures\\entity\\ruby\\parrot\\parrot_green.png",
+      "relativePath": "textures/entity/ruby/parrot/parrot_green.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/parrot/parrot_red_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parrot\\parrot_red_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\textures\\entity\\ruby\\parrot\\parrot_red_blue.png",
+      "relativePath": "textures/entity/ruby/parrot/parrot_red_blue.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/parrot/parrot_yellow_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parrot\\parrot_yellow_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\textures\\entity\\ruby\\parrot\\parrot_yellow_blue.png",
+      "relativePath": "textures/entity/ruby/parrot/parrot_yellow_blue.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/parrot/parrot_grey",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parrot\\parrot_grey.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\textures\\entity\\ruby\\parrot\\parrot_grey.png",
+      "relativePath": "textures/entity/ruby/parrot/parrot_grey.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_parrot",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\parrot.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\entity\\ruby_parrot.entity.json",
+      "relativePath": "entity/ruby_parrot.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/parrot/parrot_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parrot\\parrot_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\textures\\entity\\ruby\\parrot\\parrot_blue.png",
+      "texturePath": "textures/entity/ruby/parrot/parrot_blue"
+    },
+    {
+      "identifier": "textures/entity/parrot/parrot_green",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parrot\\parrot_green.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\textures\\entity\\ruby\\parrot\\parrot_green.png",
+      "texturePath": "textures/entity/ruby/parrot/parrot_green"
+    },
+    {
+      "identifier": "textures/entity/parrot/parrot_red_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parrot\\parrot_red_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\textures\\entity\\ruby\\parrot\\parrot_red_blue.png",
+      "texturePath": "textures/entity/ruby/parrot/parrot_red_blue"
+    },
+    {
+      "identifier": "textures/entity/parrot/parrot_yellow_blue",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parrot\\parrot_yellow_blue.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\textures\\entity\\ruby\\parrot\\parrot_yellow_blue.png",
+      "texturePath": "textures/entity/ruby/parrot/parrot_yellow_blue"
+    },
+    {
+      "identifier": "textures/entity/parrot/parrot_grey",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\parrot\\parrot_grey.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\parrot\\resource_pack\\textures\\entity\\ruby\\parrot\\parrot_grey.png",
+      "texturePath": "textures/entity/ruby/parrot/parrot_grey"
+    }
+  ]
+}

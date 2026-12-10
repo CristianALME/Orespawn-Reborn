@@ -1,0 +1,183 @@
+{
+  "identifier": "orespawn:ruby_nautilus",
+  "originalIdentifier": "minecraft:nautilus",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\entity\\ruby_nautilus.entity.json",
+  "summary": {
+    "geometries": 4,
+    "animations": 4,
+    "animationControllers": 2,
+    "renderControllers": 3,
+    "copiedTextures": 9,
+    "copiedFiles": 16
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_nautilus.nautilus",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\nautilus.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\models\\entity\\nautilus.geo.json",
+      "relativePath": "models/entity/nautilus.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_nautilus.nautilus.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\nautilus_baby.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\models\\entity\\nautilus_baby.geo.json",
+      "relativePath": "models/entity/nautilus_baby.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_nautilus.nautilus_armor",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\nautilus_armor.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\models\\entity\\nautilus_armor.geo.json",
+      "relativePath": "models/entity/nautilus_armor.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_nautilus.nautilus.breathe",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\nautilus.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\animations\\nautilus.animation.json",
+      "relativePath": "animations/nautilus.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_nautilus.nautilus.sound",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\nautilus.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\animation_controllers\\nautilus.animation_controllers.json",
+      "relativePath": "animation_controllers/nautilus.animation_controllers.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_nautilus.nautilus",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\nautilus.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\render_controllers\\nautilus.render_controllers.json",
+      "relativePath": "render_controllers/nautilus.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/nautilus/nautilus",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\nautilus.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus.png",
+      "relativePath": "textures/entity/ruby/nautilus/nautilus.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/nautilus/nautilus_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\nautilus_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_baby.png",
+      "relativePath": "textures/entity/ruby/nautilus/nautilus_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/nautilus/nautilus_saddle",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\nautilus_saddle.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_saddle.png",
+      "relativePath": "textures/entity/ruby/nautilus/nautilus_saddle.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/horse2/armor/horse_armor_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\armor\\horse_armor_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\horse_armor_none.png",
+      "relativePath": "textures/entity/ruby/nautilus/horse_armor_none.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/nautilus/armor/nautilus_armor_copper",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\armor\\nautilus_armor_copper.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_armor_copper.png",
+      "relativePath": "textures/entity/ruby/nautilus/nautilus_armor_copper.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/nautilus/armor/nautilus_armor_iron",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\armor\\nautilus_armor_iron.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_armor_iron.png",
+      "relativePath": "textures/entity/ruby/nautilus/nautilus_armor_iron.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/nautilus/armor/nautilus_armor_gold",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\armor\\nautilus_armor_gold.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_armor_gold.png",
+      "relativePath": "textures/entity/ruby/nautilus/nautilus_armor_gold.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/nautilus/armor/nautilus_armor_diamond",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\armor\\nautilus_armor_diamond.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_armor_diamond.png",
+      "relativePath": "textures/entity/ruby/nautilus/nautilus_armor_diamond.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/nautilus/armor/nautilus_armor_netherite",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\armor\\nautilus_armor_netherite.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_armor_netherite.png",
+      "relativePath": "textures/entity/ruby/nautilus/nautilus_armor_netherite.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_nautilus",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\nautilus.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\entity\\ruby_nautilus.entity.json",
+      "relativePath": "entity/ruby_nautilus.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/nautilus/nautilus",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\nautilus.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus.png",
+      "texturePath": "textures/entity/ruby/nautilus/nautilus"
+    },
+    {
+      "identifier": "textures/entity/nautilus/nautilus_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\nautilus_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_baby.png",
+      "texturePath": "textures/entity/ruby/nautilus/nautilus_baby"
+    },
+    {
+      "identifier": "textures/entity/nautilus/nautilus_saddle",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\nautilus_saddle.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_saddle.png",
+      "texturePath": "textures/entity/ruby/nautilus/nautilus_saddle"
+    },
+    {
+      "identifier": "textures/entity/horse2/armor/horse_armor_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\armor\\horse_armor_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\horse_armor_none.png",
+      "texturePath": "textures/entity/ruby/nautilus/horse_armor_none"
+    },
+    {
+      "identifier": "textures/entity/nautilus/armor/nautilus_armor_copper",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\armor\\nautilus_armor_copper.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_armor_copper.png",
+      "texturePath": "textures/entity/ruby/nautilus/nautilus_armor_copper"
+    },
+    {
+      "identifier": "textures/entity/nautilus/armor/nautilus_armor_iron",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\armor\\nautilus_armor_iron.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_armor_iron.png",
+      "texturePath": "textures/entity/ruby/nautilus/nautilus_armor_iron"
+    },
+    {
+      "identifier": "textures/entity/nautilus/armor/nautilus_armor_gold",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\armor\\nautilus_armor_gold.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_armor_gold.png",
+      "texturePath": "textures/entity/ruby/nautilus/nautilus_armor_gold"
+    },
+    {
+      "identifier": "textures/entity/nautilus/armor/nautilus_armor_diamond",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\armor\\nautilus_armor_diamond.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_armor_diamond.png",
+      "texturePath": "textures/entity/ruby/nautilus/nautilus_armor_diamond"
+    },
+    {
+      "identifier": "textures/entity/nautilus/armor/nautilus_armor_netherite",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\nautilus\\armor\\nautilus_armor_netherite.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\nautilus\\resource_pack\\textures\\entity\\ruby\\nautilus\\nautilus_armor_netherite.png",
+      "texturePath": "textures/entity/ruby/nautilus/nautilus_armor_netherite"
+    }
+  ]
+}

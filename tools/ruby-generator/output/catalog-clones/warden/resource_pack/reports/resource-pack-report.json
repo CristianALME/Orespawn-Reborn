@@ -1,0 +1,137 @@
+{
+  "identifier": "orespawn:ruby_warden",
+  "originalIdentifier": "minecraft:warden",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\entity\\ruby_warden.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 12,
+    "animationControllers": 5,
+    "renderControllers": 6,
+    "copiedTextures": 6,
+    "copiedFiles": 12
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_warden.warden",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\warden.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\models\\entity\\warden.geo.json",
+      "relativePath": "models/entity/warden.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_warden.warden.emerge",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\warden.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\animations\\warden.animation.json",
+      "relativePath": "animations/warden.animation.json"
+    },
+    {
+      "category": "animation_controllers",
+      "identifier": "controller.animation.ruby_warden.warden.sniff",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animation_controllers\\warden.animation_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\animation_controllers\\warden.animation_controllers.json",
+      "relativePath": "animation_controllers/warden.animation_controllers.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_warden.humanoid.base_pose.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\animations\\skeleton.animations.v1.0.json",
+      "relativePath": "animations/skeleton.animations.v1.0.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_warden.warden",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\warden.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\render_controllers\\warden.render_controllers.json",
+      "relativePath": "render_controllers/warden.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/warden/warden",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden.png",
+      "relativePath": "textures/entity/ruby/warden/warden.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/warden/warden_bioluminescent_layer",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden_bioluminescent_layer.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden_bioluminescent_layer.png",
+      "relativePath": "textures/entity/ruby/warden/warden_bioluminescent_layer.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/warden/warden_pulsating_spots_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden_pulsating_spots_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden_pulsating_spots_1.png",
+      "relativePath": "textures/entity/ruby/warden/warden_pulsating_spots_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/warden/warden_pulsating_spots_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden_pulsating_spots_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden_pulsating_spots_2.png",
+      "relativePath": "textures/entity/ruby/warden/warden_pulsating_spots_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/warden/warden_tendrils",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden_tendrils.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden_tendrils.png",
+      "relativePath": "textures/entity/ruby/warden/warden_tendrils.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/warden/warden_heart",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden_heart.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden_heart.png",
+      "relativePath": "textures/entity/ruby/warden/warden_heart.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_warden",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\warden.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\entity\\ruby_warden.entity.json",
+      "relativePath": "entity/ruby_warden.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/warden/warden",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden.png",
+      "texturePath": "textures/entity/ruby/warden/warden"
+    },
+    {
+      "identifier": "textures/entity/warden/warden_bioluminescent_layer",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden_bioluminescent_layer.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden_bioluminescent_layer.png",
+      "texturePath": "textures/entity/ruby/warden/warden_bioluminescent_layer"
+    },
+    {
+      "identifier": "textures/entity/warden/warden_pulsating_spots_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden_pulsating_spots_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden_pulsating_spots_1.png",
+      "texturePath": "textures/entity/ruby/warden/warden_pulsating_spots_1"
+    },
+    {
+      "identifier": "textures/entity/warden/warden_pulsating_spots_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden_pulsating_spots_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden_pulsating_spots_2.png",
+      "texturePath": "textures/entity/ruby/warden/warden_pulsating_spots_2"
+    },
+    {
+      "identifier": "textures/entity/warden/warden_tendrils",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden_tendrils.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden_tendrils.png",
+      "texturePath": "textures/entity/ruby/warden/warden_tendrils"
+    },
+    {
+      "identifier": "textures/entity/warden/warden_heart",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\warden\\warden_heart.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\warden\\resource_pack\\textures\\entity\\ruby\\warden\\warden_heart.png",
+      "texturePath": "textures/entity/ruby/warden/warden_heart"
+    }
+  ]
+}

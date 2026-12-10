@@ -1,0 +1,66 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_axolotl",
+      "materials": {
+        "default": "axolotl",
+        "limbs": "axolotl_limbs"
+      },
+      "textures": {
+        "blue": "textures/entity/ruby/axolotl/axolotl_blue",
+        "cyan": "textures/entity/ruby/axolotl/axolotl_cyan",
+        "gold": "textures/entity/ruby/axolotl/axolotl_gold",
+        "lucy": "textures/entity/ruby/axolotl/axolotl_lucy",
+        "wild": "textures/entity/ruby/axolotl/axolotl_wild",
+        "baby_blue": "textures/entity/ruby/axolotl/axolotl_blue_baby",
+        "baby_cyan": "textures/entity/ruby/axolotl/axolotl_cyan_baby",
+        "baby_gold": "textures/entity/ruby/axolotl/axolotl_gold_baby",
+        "baby_lucy": "textures/entity/ruby/axolotl/axolotl_lucy_baby",
+        "baby_wild": "textures/entity/ruby/axolotl/axolotl_wild_baby"
+      },
+      "geometry": {
+        "default": "geometry.ruby_axolotl.axolotl",
+        "baby": "geometry.ruby_axolotl.axolotl.baby"
+      },
+      "animations": {
+        "idle_float": "animation.ruby_axolotl.axolotl.idle_underwater",
+        "idle_floor": "animation.ruby_axolotl.axolotl.idle_floor",
+        "idle_floor_water": "animation.ruby_axolotl.axolotl.idle_floor_underwater",
+        "swim": "animation.ruby_axolotl.axolotl.swim",
+        "walk_floor": "animation.ruby_axolotl.axolotl.walk_floor",
+        "walk_floor_water": "animation.ruby_axolotl.axolotl.walk_floor_underwater",
+        "play_dead": "animation.ruby_axolotl.axolotl.play_dead",
+        "swim_angle": "animation.ruby_axolotl.axolotl.swim_angle",
+        "look_at_target": "animation.ruby_axolotl.common.look_at_target",
+        "baby_idle_floor": "animation.ruby_axolotl.axolotl.baby_idle_floor",
+        "baby_idle_floor_water": "animation.ruby_axolotl.axolotl.baby_idle_floor_underwater",
+        "baby_idle_float": "animation.ruby_axolotl.axolotl.baby_idle_underwater",
+        "baby_swim": "animation.ruby_axolotl.axolotl.baby_swim",
+        "baby_walk_floor": "animation.ruby_axolotl.axolotl.baby_walk_floor",
+        "baby_walk_floor_water": "animation.ruby_axolotl.axolotl.baby_walk_floor_underwater"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.moving = query.ground_speed > 0 || query.vertical_speed > 0;",
+          "variable.pitch = query.body_x_rotation;"
+        ],
+        "scale": "query.is_baby ? 2.0 : 1.0"
+      },
+      "animation_controllers": [
+        {
+          "general": "controller.animation.axolotl.general"
+        },
+        {
+          "move": "controller.animation.axolotl.move.v2"
+        }
+      ],
+      "render_controllers": [
+        "controller.render.axolotl.v2"
+      ],
+      "spawn_egg": {
+        "texture": "spawn_egg_axolotl"
+      }
+    }
+  }
+}

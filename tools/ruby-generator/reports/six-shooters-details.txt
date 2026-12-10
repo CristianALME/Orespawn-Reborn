@@ -1,0 +1,1061 @@
+﻿
+========================================
+ENTIDAD: llama.json
+IDENTIFICADOR: minecraft:llama
+========================================
+SHOOTER:
+{
+    "def":  "minecraft:llama_spit"
+}
+GRUPO: minecraft:llama_angry
+RANGED ATTACK:
+{
+    "priority":  2,
+    "attack_range":  {
+                         "max":  64.0
+                     },
+    "charge_shoot_trigger":  2,
+    "charge_charged_trigger":  1
+}
+GRUPO: minecraft:llama_angry_wolf
+RANGED ATTACK:
+{
+    "priority":  2,
+    "attack_range":  {
+                         "max":  64.0
+                     },
+    "charge_shoot_trigger":  2,
+    "charge_charged_trigger":  1
+}
+
+========================================
+ENTIDAD: shulker.json
+IDENTIFICADOR: minecraft:shulker
+========================================
+SHOOTER:
+{
+    "def":  "minecraft:shulker_bullet"
+}
+RANGED ATTACK EN COMPONENTS:
+{
+    "attack_interval":  {
+                            "min":  1,
+                            "max":  3
+                        },
+    "attack_range":  {
+                         "min":  0,
+                         "max":  15
+                     },
+    "set_persistent":  true
+}
+
+========================================
+ENTIDAD: skeleton.json
+IDENTIFICADOR: minecraft:skeleton
+========================================
+SHOOTER:
+{
+    "def":  "minecraft:arrow"
+}
+RANGED ATTACK EN COMPONENTS:
+{
+    "attack_interval":  {
+                            "min":  3.0,
+                            "max":  3.0
+                        },
+    "attack_range":  {
+                         "min":  0.0,
+                         "max":  15.0
+                     },
+    "priority":  0
+}
+GRUPO: minecraft:ranged_attack
+SHOOTER:
+{
+    "def":  "minecraft:arrow",
+    "sound":  "bow"
+}
+RANGED ATTACK:
+{
+    "attack_interval":  {
+                            "min":  3.0,
+                            "max":  3.0
+                        },
+    "attack_range":  {
+                         "min":  0.0,
+                         "max":  15.0
+                     },
+    "priority":  0
+}
+GRUPO: minecraft:ranged_attack_hard
+SHOOTER:
+{
+    "def":  "minecraft:arrow",
+    "sound":  "bow"
+}
+RANGED ATTACK:
+{
+    "attack_interval":  {
+                            "min":  2.0,
+                            "max":  2.0
+                        },
+    "attack_range":  {
+                         "min":  0.0,
+                         "max":  15.0
+                     },
+    "priority":  0
+}
+EVENTO: minecraft:switch_to_hard_ranged
+{
+    "add":  {
+                "component_groups":  [
+                                         "minecraft:ranged_attack_hard"
+                                     ]
+            },
+    "remove":  {
+                   "component_groups":  [
+                                            "minecraft:ranged_attack"
+                                        ]
+               }
+}
+EVENTO: minecraft:switch_to_normal_ranged
+{
+    "add":  {
+                "component_groups":  [
+                                         "minecraft:ranged_attack"
+                                     ]
+            },
+    "remove":  {
+                   "component_groups":  [
+                                            "minecraft:ranged_attack_hard"
+                                        ]
+               }
+}
+EVENTO: minecraft:melee_mode
+{
+    "add":  {
+                "component_groups":  [
+                                         "minecraft:melee_attack"
+                                     ]
+            },
+    "remove":  {
+                   "component_groups":  [
+                                            "minecraft:ranged_attack",
+                                            "minecraft:ranged_attack_hard",
+                                            "got_out_of_powder_snow_environment_sensor"
+                                        ]
+               }
+}
+EVENTO: minecraft:entity_spawned
+{
+    "sequence":  [
+                     {
+                         "filters":  {
+                                         "test":  "is_difficulty",
+                                         "value":  "hard"
+                                     },
+                         "add":  {
+                                     "component_groups":  [
+                                                              "minecraft:ranged_attack_hard"
+                                                          ]
+                                 }
+                     },
+                     {
+                         "filters":  {
+                                         "test":  "is_difficulty",
+                                         "operator":  "!=",
+                                         "value":  "hard"
+                                     },
+                         "add":  {
+                                     "component_groups":  [
+                                                              "minecraft:ranged_attack"
+                                                          ]
+                                 }
+                     }
+                 ]
+}
+EVENTO: minecraft:ranged_mode
+{
+    "sequence":  [
+                     {
+                         "filters":  {
+                                         "test":  "is_difficulty",
+                                         "value":  "hard"
+                                     },
+                         "add":  {
+                                     "component_groups":  [
+                                                              "minecraft:ranged_attack_hard"
+                                                          ]
+                                 },
+                         "remove":  {
+                                        "component_groups":  [
+                                                                 "minecraft:melee_attack",
+                                                                 "minecraft:ranged_attack",
+                                                                 "got_out_of_powder_snow_environment_sensor"
+                                                             ]
+                                    }
+                     },
+                     {
+                         "filters":  {
+                                         "test":  "is_difficulty",
+                                         "operator":  "!=",
+                                         "value":  "hard"
+                                     },
+                         "add":  {
+                                     "component_groups":  [
+                                                              "minecraft:ranged_attack"
+                                                          ]
+                                 },
+                         "remove":  {
+                                        "component_groups":  [
+                                                                 "minecraft:melee_attack",
+                                                                 "minecraft:ranged_attack_hard",
+                                                                 "got_out_of_powder_snow_environment_sensor"
+                                                             ]
+                                    }
+                     }
+                 ]
+}
+
+========================================
+ENTIDAD: snow_golem.json
+IDENTIFICADOR: minecraft:snow_golem
+========================================
+SHOOTER:
+{
+    "def":  "minecraft:snowball"
+}
+RANGED ATTACK EN COMPONENTS:
+{
+    "attack_interval":  {
+                            "min":  1.0,
+                            "max":  1.0
+                        },
+    "attack_range":  {
+                         "min":  0,
+                         "max":  10
+                     },
+    "priority":  1,
+    "speed_multiplier":  1.25
+}
+
+========================================
+ENTIDAD: stray.json
+IDENTIFICADOR: minecraft:stray
+========================================
+SHOOTER:
+{
+    "aux_val":  19,
+    "def":  "minecraft:arrow"
+}
+RANGED ATTACK EN COMPONENTS:
+{
+    "attack_interval":  {
+                            "min":  3.0,
+                            "max":  3.0
+                        },
+    "attack_range":  {
+                         "min":  0.0,
+                         "max":  15.0
+                     },
+    "priority":  0
+}
+GRUPO: minecraft:ranged_attack
+SHOOTER:
+{
+    "aux_val":  19,
+    "def":  "minecraft:arrow",
+    "sound":  "bow"
+}
+RANGED ATTACK:
+{
+    "attack_interval":  {
+                            "min":  3.0,
+                            "max":  3.0
+                        },
+    "attack_range":  {
+                         "min":  0.0,
+                         "max":  15.0
+                     },
+    "priority":  0
+}
+GRUPO: minecraft:ranged_attack_hard
+SHOOTER:
+{
+    "aux_val":  19,
+    "def":  "minecraft:arrow",
+    "sound":  "bow"
+}
+RANGED ATTACK:
+{
+    "attack_interval":  {
+                            "min":  2.0,
+                            "max":  2.0
+                        },
+    "attack_range":  {
+                         "min":  0.0,
+                         "max":  15.0
+                     },
+    "priority":  0
+}
+EVENTO: minecraft:melee_mode
+{
+    "add":  {
+                "component_groups":  [
+                                         "minecraft:melee_attack"
+                                     ]
+            },
+    "remove":  {
+                   "component_groups":  [
+                                            "minecraft:ranged_attack",
+                                            "minecraft:ranged_attack_hard"
+                                        ]
+               }
+}
+EVENTO: minecraft:entity_spawned
+{
+    "sequence":  [
+                     {
+                         "filters":  {
+                                         "test":  "is_difficulty",
+                                         "value":  "hard"
+                                     },
+                         "add":  {
+                                     "component_groups":  [
+                                                              "minecraft:ranged_attack_hard"
+                                                          ]
+                                 }
+                     },
+                     {
+                         "filters":  {
+                                         "test":  "is_difficulty",
+                                         "operator":  "!=",
+                                         "value":  "hard"
+                                     },
+                         "add":  {
+                                     "component_groups":  [
+                                                              "minecraft:ranged_attack"
+                                                          ]
+                                 }
+                     }
+                 ]
+}
+EVENTO: minecraft:switch_to_hard_ranged
+{
+    "add":  {
+                "component_groups":  [
+                                         "minecraft:ranged_attack_hard"
+                                     ]
+            },
+    "remove":  {
+                   "component_groups":  [
+                                            "minecraft:ranged_attack"
+                                        ]
+               }
+}
+EVENTO: minecraft:switch_to_normal_ranged
+{
+    "add":  {
+                "component_groups":  [
+                                         "minecraft:ranged_attack"
+                                     ]
+            },
+    "remove":  {
+                   "component_groups":  [
+                                            "minecraft:ranged_attack_hard"
+                                        ]
+               }
+}
+EVENTO: minecraft:ranged_mode
+{
+    "sequence":  [
+                     {
+                         "filters":  {
+                                         "test":  "is_difficulty",
+                                         "value":  "hard"
+                                     },
+                         "add":  {
+                                     "component_groups":  [
+                                                              "minecraft:ranged_attack_hard"
+                                                          ]
+                                 },
+                         "remove":  {
+                                        "component_groups":  [
+                                                                 "minecraft:melee_attack",
+                                                                 "minecraft:ranged_attack"
+                                                             ]
+                                    }
+                     },
+                     {
+                         "filters":  {
+                                         "test":  "is_difficulty",
+                                         "operator":  "!=",
+                                         "value":  "hard"
+                                     },
+                         "add":  {
+                                     "component_groups":  [
+                                                              "minecraft:ranged_attack"
+                                                          ]
+                                 },
+                         "remove":  {
+                                        "component_groups":  [
+                                                                 "minecraft:melee_attack",
+                                                                 "minecraft:ranged_attack_hard"
+                                                             ]
+                                    }
+                     }
+                 ]
+}
+
+========================================
+ENTIDAD: trader_llama.json
+IDENTIFICADOR: minecraft:trader_llama
+========================================
+SHOOTER:
+{
+    "def":  "minecraft:llama_spit"
+}
+GRUPO: minecraft:llama_angry
+RANGED ATTACK:
+{
+    "priority":  2,
+    "attack_range":  {
+                         "max":  64.0
+                     },
+    "charge_shoot_trigger":  2,
+    "charge_charged_trigger":  1
+}
+GRUPO: minecraft:llama_angry_wolf
+RANGED ATTACK:
+{
+    "priority":  2,
+    "attack_range":  {
+                         "max":  64.0
+                     },
+    "charge_shoot_trigger":  2,
+    "charge_charged_trigger":  1
+}
+GRUPO: minecraft:llama_defend_trader
+RANGED ATTACK:
+{
+    "priority":  2,
+    "attack_range":  {
+                         "max":  64.0
+                     },
+    "charge_shoot_trigger":  2,
+    "charge_charged_trigger":  1
+}
+
+========================================
+DEFINICIONES DE PROYECTILES
+========================================
+
+PROYECTIL: arrow.json
+IDENTIFICADOR: minecraft:arrow
+{
+    "anchor":  "eye_height",
+    "gravity":  0.05,
+    "power":  1.1,
+    "hit_sound":  "bow.hit",
+    "on_hit":  {
+                   "arrow_effect":  {
+                                        "apply_effect_to_blocking_targets":  false
+                                    },
+                   "impact_damage":  {
+                                         "apply_knockback_to_blocking_targets":  true,
+                                         "damage":  {
+                                                        "min":  0,
+                                                        "max":  0
+                                                    },
+                                         "power_multiplier":  2.0,
+                                         "ceil_pre_critical_damage":  true,
+                                         "knockback":  true,
+                                         "destroy_on_hit":  true
+                                     },
+                   "stick_in_ground":  {
+                                           "shake_time":  0.35
+                                       }
+               },
+    "offset":  [
+                   0,
+                   -0.1,
+                   0
+               ],
+    "should_bounce":  "if_no_damage_dealt",
+    "uncertainty_base":  16,
+    "uncertainty_multiplier":  4,
+    "isolated_physics":  false
+}
+
+PROYECTIL: breeze_wind_charge_projectile.json
+IDENTIFICADOR: minecraft:breeze_wind_charge_projectile
+{
+    "gravity":  0.0,
+    "uncertainty_base":  5.0,
+    "inertia":  1.0,
+    "ignored_entities":  [
+                             "ender_crystal",
+                             "wind_charge_projectile",
+                             "breeze_wind_charge_projectile"
+                         ],
+    "liquid_inertia":  1.0,
+    "on_hit":  {
+                   "impact_damage":  {
+                                         "apply_knockback_to_blocking_targets":  true,
+                                         "damage":  {
+                                                        "min":  1,
+                                                        "max":  1
+                                                    },
+                                         "knockback":  true
+                                     },
+                   "wind_burst_on_hit":  {
+
+                                         }
+               },
+    "reflect_on_hurt":  true,
+    "power":  0.7,
+    "uncertainty_multiplier":  4.0,
+    "isolated_physics":  false
+}
+
+PROYECTIL: dragon_fireball.json
+IDENTIFICADOR: minecraft:dragon_fireball
+{
+    "anchor":  "middle",
+    "gravity":  0.0,
+    "reflect_on_hurt":  true,
+    "hit_sound":  "explode",
+    "power":  1.3,
+    "inertia":  1,
+    "on_hit":  {
+                   "remove_on_hit":  {
+
+                                     },
+                   "spawn_aoe_cloud":  {
+                                           "affect_owner":  false,
+                                           "duration":  120,
+                                           "particle":  "dragonbreath",
+                                           "potion":  23,
+                                           "reapplication_delay":  20,
+                                           "radius":  6.0,
+                                           "radius_on_use":  0
+                                       }
+               },
+    "offset":  [
+                   0,
+                   0.5,
+                   0
+               ],
+    "uncertainty_base":  10.0,
+    "isolated_physics":  false
+}
+
+PROYECTIL: egg.json
+IDENTIFICADOR: minecraft:egg
+{
+    "angle_offset":  0.0,
+    "on_hit":  {
+                   "impact_damage":  {
+                                         "apply_knockback_to_blocking_targets":  true,
+                                         "damage":  {
+                                                        "min":  0,
+                                                        "max":  0
+                                                    },
+                                         "knockback":  true,
+                                         "destroy_on_hit":  true
+                                     },
+                   "spawn_chance":  {
+                                        "first_spawn_chance":  0.125,
+                                        "first_spawn_count":  1,
+                                        "spawn_baby":  true,
+                                        "on_spawn":  [
+                                                         {
+                                                             "event":  "minecraft:hatch_warm",
+                                                             "filters":  {
+                                                                             "domain":  "minecraft:climate_variant",
+                                                                             "subject":  "other",
+                                                                             "test":  "enum_property",
+                                                                             "value":  "warm"
+                                                                         }
+                                                         },
+                                                         {
+                                                             "event":  "minecraft:hatch_cold",
+                                                             "filters":  {
+                                                                             "domain":  "minecraft:climate_variant",
+                                                                             "subject":  "other",
+                                                                             "test":  "enum_property",
+                                                                             "value":  "cold"
+                                                                         }
+                                                         }
+                                                     ],
+                                        "spawn_definition":  "minecraft:chicken",
+                                        "second_spawn_chance":  0.03125,
+                                        "second_spawn_count":  4
+                                    },
+                   "particle_on_hit":  {
+                                           "num_particles":  6,
+                                           "on_other_hit":  true,
+                                           "on_entity_hit":  true,
+                                           "particle_type":  "iconcrack",
+                                           "particle_item_name":  {
+                                                                      "blue_egg":  {
+                                                                                       "domain":  "minecraft:climate_variant",
+                                                                                       "test":  "enum_property",
+                                                                                       "value":  "cold"
+                                                                                   },
+                                                                      "brown_egg":  {
+                                                                                        "domain":  "minecraft:climate_variant",
+                                                                                        "test":  "enum_property",
+                                                                                        "value":  "warm"
+                                                                                    }
+                                                                  }
+                                       },
+                   "remove_on_hit":  {
+
+                                     }
+               },
+    "gravity":  0.03,
+    "power":  1.5,
+    "isolated_physics":  false
+}
+
+PROYECTIL: ender_pearl.json
+IDENTIFICADOR: minecraft:ender_pearl
+{
+    "angle_offset":  0.0,
+    "on_hit":  {
+                   "spawn_chance":  {
+                                        "first_spawn_count":  1,
+                                        "first_spawn_chance":  0.05,
+                                        "spawn_definition":  "minecraft:endermite"
+                                    },
+                   "remove_on_hit":  {
+
+                                     },
+                   "teleport_owner":  {
+
+                                      }
+               },
+    "gravity":  0.025,
+    "inertia":  1,
+    "liquid_inertia":  1,
+    "power":  1.5,
+    "isolated_physics":  false
+}
+
+PROYECTIL: fireball.json
+IDENTIFICADOR: minecraft:fireball
+{
+    "anchor":  "middle",
+    "gravity":  0.0,
+    "catch_fire":  false,
+    "spread_fire":  false,
+    "inertia":  1,
+    "liquid_inertia":  1,
+    "on_hit":  {
+                   "definition_event":  {
+                                            "affect_projectile":  true,
+                                            "event_trigger":  {
+                                                                  "event":  "minecraft:explode",
+                                                                  "target":  "self"
+                                                              }
+                                        },
+                   "impact_damage":  {
+                                         "apply_knockback_to_blocking_targets":  true,
+                                         "damage":  {
+                                                        "min":  6,
+                                                        "max":  6
+                                                    },
+                                         "knockback":  false
+                                     }
+               },
+    "offset":  [
+                   0,
+                   -1.5,
+                   0
+               ],
+    "power":  1.6,
+    "reflect_on_hurt":  true,
+    "uncertainty_base":  0,
+    "uncertainty_multiplier":  0,
+    "isolated_physics":  false
+}
+
+PROYECTIL: fishing_hook.json
+IDENTIFICADOR: minecraft:fishing_hook
+{
+    "on_hit":  {
+                   "stick_in_ground":  {
+
+                                       }
+               },
+    "isolated_physics":  false
+}
+
+PROYECTIL: lingering_potion.json
+IDENTIFICADOR: minecraft:lingering_potion
+{
+    "angle_offset":  -20.0,
+    "on_hit":  {
+                   "douse_fire":  {
+
+                                  },
+                   "remove_on_hit":  {
+
+                                     },
+                   "spawn_aoe_cloud":  {
+                                           "duration":  30,
+                                           "radius":  3.0,
+                                           "radius_on_use":  -0.5,
+                                           "reapplication_delay":  40
+                                       }
+               },
+    "gravity":  0.05,
+    "hit_sound":  "glass",
+    "power":  0.5,
+    "isolated_physics":  false
+}
+
+PROYECTIL: llama_spit.json
+IDENTIFICADOR: minecraft:llama_spit
+{
+    "anchor":  "eye_height",
+    "gravity":  0.06,
+    "uncertainty_base":  10,
+    "inertia":  1,
+    "on_hit":  {
+                   "impact_damage":  {
+                                         "apply_knockback_to_blocking_targets":  true,
+                                         "damage":  {
+                                                        "min":  1,
+                                                        "max":  1
+                                                    },
+                                         "knockback":  false
+                                     },
+                   "remove_on_hit":  {
+
+                                     }
+               },
+    "offset":  [
+                   0,
+                   -0.1,
+                   0
+               ],
+    "reflect_on_hurt":  true,
+    "power":  1.5,
+    "uncertainty_multiplier":  4,
+    "isolated_physics":  false
+}
+
+PROYECTIL: shulker_bullet.json
+IDENTIFICADOR: minecraft:shulker_bullet
+{
+    "anchor":  "eye_height",
+    "crit_particle_on_hurt":  true,
+    "homing":  true,
+    "destroy_on_hurt":  true,
+    "gravity":  0.05,
+    "hit_sound":  "bullet.hit",
+    "on_hit":  {
+                   "impact_damage":  {
+                                         "apply_knockback_to_blocking_targets":  true,
+                                         "damage":  {
+                                                        "min":  4,
+                                                        "max":  4
+                                                    },
+                                         "knockback":  true
+                                     },
+                   "mob_effect":  {
+                                      "effects":  [
+                                                      {
+                                                          "amplifier":  0,
+                                                          "durationhard":  200,
+                                                          "effect":  "levitation",
+                                                          "durationeasy":  200,
+                                                          "durationnormal":  200
+                                                      }
+                                                  ]
+                                  },
+                   "particle_on_hit":  {
+                                           "on_other_hit":  true,
+                                           "particle_type":  "largeexplode"
+                                       },
+                   "remove_on_hit":  {
+
+                                     }
+               },
+    "offset":  [
+                   0,
+                   -0.1,
+                   0
+               ],
+    "power":  1.6,
+    "should_bounce":  "if_no_damage_dealt",
+    "uncertainty_base":  16,
+    "uncertainty_multiplier":  4,
+    "isolated_physics":  false
+}
+
+PROYECTIL: small_fireball.json
+IDENTIFICADOR: minecraft:small_fireball
+{
+    "anchor":  "middle",
+    "gravity":  0.0,
+    "inertia":  1,
+    "liquid_inertia":  1,
+    "on_hit":  {
+                   "catch_fire":  {
+                                      "fire_affected_by_griefing":  true
+                                  },
+                   "remove_on_hit":  {
+
+                                     },
+                   "impact_damage":  {
+                                         "apply_knockback_to_blocking_targets":  true,
+                                         "catch_fire":  true,
+                                         "damage":  {
+                                                        "min":  5,
+                                                        "max":  5
+                                                    },
+                                         "knockback":  true
+                                     }
+               },
+    "offset":  [
+                   0,
+                   0.5,
+                   0
+               ],
+    "reflect_on_hurt":  true,
+    "power":  1.3,
+    "uncertainty_base":  10.0,
+    "isolated_physics":  false
+}
+
+PROYECTIL: snowball.json
+IDENTIFICADOR: minecraft:snowball
+{
+    "anchor":  "eye_height",
+    "angle_offset":  0.0,
+    "offset":  [
+                   0,
+                   -0.1,
+                   0
+               ],
+    "on_hit":  {
+                   "impact_damage":  {
+                                         "apply_knockback_to_blocking_targets":  true,
+                                         "damage":  {
+                                                        "min":  3,
+                                                        "max":  3
+                                                    },
+                                         "knockback":  true,
+                                         "filter":  "blaze"
+                                     },
+                   "particle_on_hit":  {
+                                           "num_particles":  6,
+                                           "on_other_hit":  true,
+                                           "on_entity_hit":  true,
+                                           "particle_type":  "snowballpoof"
+                                       },
+                   "remove_on_hit":  {
+
+                                     }
+               },
+    "gravity":  0.03,
+    "power":  1.5,
+    "isolated_physics":  false
+}
+
+PROYECTIL: splash_potion.json
+IDENTIFICADOR: minecraft:splash_potion
+{
+    "angle_offset":  -20.0,
+    "on_hit":  {
+                   "douse_fire":  {
+
+                                  },
+                   "remove_on_hit":  {
+
+                                     },
+                   "thrown_potion_effect":  {
+
+                                            }
+               },
+    "gravity":  0.05,
+    "hit_sound":  "glass",
+    "power":  0.5,
+    "isolated_physics":  false
+}
+
+PROYECTIL: thrown_trident.json
+IDENTIFICADOR: minecraft:thrown_trident
+{
+    "hit_ground_sound":  "item.trident.hit_ground",
+    "anchor":  "eye_height",
+    "gravity":  0.1,
+    "hit_sound":  "item.trident.hit",
+    "multiple_targets":  false,
+    "liquid_inertia":  0.99,
+    "on_hit":  {
+                   "impact_damage":  {
+                                         "apply_knockback_to_blocking_targets":  true,
+                                         "damage":  {
+                                                        "min":  8,
+                                                        "max":  8
+                                                    },
+                                         "knockback":  true,
+                                         "destroy_on_hit":  false
+                                     },
+                   "stick_in_ground":  {
+                                           "shake_time":  0
+                                       }
+               },
+    "offset":  [
+                   0,
+                   -0.1,
+                   0
+               ],
+    "power":  4,
+    "should_bounce":  "if_no_damage_dealt",
+    "stop_on_hurt":  true,
+    "uncertainty_base":  1,
+    "uncertainty_multiplier":  0,
+    "isolated_physics":  false
+}
+
+PROYECTIL: wind_charge_projectile.json
+IDENTIFICADOR: minecraft:wind_charge_projectile
+{
+    "reflect_immunity":  0.5,
+    "gravity":  0.0,
+    "inertia":  1.0,
+    "ignored_entities":  [
+                             "ender_crystal",
+                             "wind_charge_projectile",
+                             "breeze_wind_charge_projectile"
+                         ],
+    "multiple_targets":  false,
+    "liquid_inertia":  1.0,
+    "on_hit":  {
+                   "impact_damage":  {
+                                         "apply_knockback_to_blocking_targets":  true,
+                                         "damage":  {
+                                                        "min":  1,
+                                                        "max":  1
+                                                    },
+                                         "knockback":  true,
+                                         "max_critical_damage":  1
+                                     },
+                   "wind_burst_on_hit":  {
+
+                                         }
+               },
+    "power":  1.5,
+    "reflect_on_hurt":  true,
+    "uncertainty_base":  1.0,
+    "uncertainty_multiplier":  0.0,
+    "isolated_physics":  false
+}
+
+PROYECTIL: wither_skull.json
+IDENTIFICADOR: minecraft:wither_skull
+{
+    "anchor":  "eye_height",
+    "gravity":  0.0,
+    "power":  1.2,
+    "hit_sound":  "bow.hit",
+    "inertia":  1.0,
+    "liquid_inertia":  1.0,
+    "on_hit":  {
+                   "definition_event":  {
+                                            "affect_projectile":  true,
+                                            "event_trigger":  {
+                                                                  "event":  "minecraft:explode",
+                                                                  "target":  "self"
+                                                              }
+                                        },
+                   "mob_effect":  {
+                                      "effects":  [
+                                                      {
+                                                          "amplifier":  1,
+                                                          "durationhard":  800,
+                                                          "effect":  "wither",
+                                                          "durationeasy":  0,
+                                                          "durationnormal":  200
+                                                      }
+                                                  ]
+                                  }
+               },
+    "offset":  [
+                   0,
+                   -0.1,
+                   0
+               ],
+    "shoot_sound":  "bow",
+    "shoot_target":  false,
+    "uncertainty_base":  7.5,
+    "uncertainty_multiplier":  1,
+    "isolated_physics":  false
+}
+
+PROYECTIL: wither_skull_dangerous.json
+IDENTIFICADOR: minecraft:wither_skull_dangerous
+{
+    "anchor":  "eye_height",
+    "gravity":  0.0,
+    "is_dangerous":  true,
+    "hit_sound":  "bow.hit",
+    "reflect_on_hurt":  true,
+    "inertia":  1.0,
+    "liquid_inertia":  1.0,
+    "on_hit":  {
+                   "definition_event":  {
+                                            "affect_projectile":  true,
+                                            "event_trigger":  {
+                                                                  "event":  "minecraft:explode",
+                                                                  "target":  "self"
+                                                              }
+                                        },
+                   "mob_effect":  {
+                                      "effects":  [
+                                                      {
+                                                          "amplifier":  1,
+                                                          "durationhard":  800,
+                                                          "effect":  "wither",
+                                                          "durationeasy":  0,
+                                                          "durationnormal":  200
+                                                      }
+                                                  ]
+                                  }
+               },
+    "offset":  [
+                   0,
+                   -0.1,
+                   0
+               ],
+    "power":  0.6,
+    "shoot_sound":  "bow",
+    "shoot_target":  false,
+    "uncertainty_base":  7.5,
+    "uncertainty_multiplier":  1,
+    "isolated_physics":  false
+}
+
+PROYECTIL: xp_bottle.json
+IDENTIFICADOR: minecraft:xp_bottle
+{
+    "angle_offset":  -20.0,
+    "on_hit":  {
+                   "grant_xp":  {
+                                    "maxXP":  11,
+                                    "minXP":  3
+                                },
+                   "remove_on_hit":  {
+
+                                     }
+               },
+    "gravity":  0.05,
+    "hit_sound":  "glass",
+    "power":  0.5,
+    "isolated_physics":  false
+}

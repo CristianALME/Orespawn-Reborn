@@ -1,0 +1,421 @@
+﻿INSPECCION DEL ATAQUE ORIGINAL DEL WITHER
+Version de samples: 1.26.60.5.5
+Behavior Pack: C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack
+Resource Pack: C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack
+
+==================================================
+ENTIDAD WITHER ORIGINAL
+ARCHIVO: C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither.json
+==================================================
+
+--- components ---
+
+[minecraft:behavior.hurt_by_target]
+{
+    "priority":  2
+}
+
+[minecraft:behavior.look_at_target]
+{
+    "look_time":  {
+                      "min":  1,
+                      "max":  2
+                  },
+    "priority":  5
+}
+
+[minecraft:behavior.nearest_attackable_target]
+{
+    "must_see":  true,
+    "entity_types":  [
+                         {
+                             "filters":  {
+                                             "AND":  [
+                                                         {
+                                                             "test":  "is_family",
+                                                             "subject":  1,
+                                                             "operator":  0,
+                                                             "value":  "player"
+                                                         }
+                                                     ]
+                                         },
+                             "max_dist":  70
+                         },
+                         {
+                             "filters":  {
+                                             "AND":  [
+                                                         {
+                                                             "test":  "is_family",
+                                                             "subject":  1,
+                                                             "operator":  1,
+                                                             "value":  "undead"
+                                                         },
+                                                         {
+                                                             "test":  "is_family",
+                                                             "subject":  1,
+                                                             "operator":  1,
+                                                             "value":  "inanimate"
+                                                         }
+                                                     ]
+                                         },
+                             "max_dist":  70
+                         }
+                     ],
+    "priority":  3
+}
+
+[minecraft:behavior.wither_random_attack_pos_goal]
+{
+    "priority":  3
+}
+
+[minecraft:behavior.wither_target_highest_damage]
+{
+    "priority":  1
+}
+
+[minecraft:damage_sensor]
+{
+    "triggers":  {
+                     "deals_damage":  "no",
+                     "on_damage":  {
+                                       "filters":  {
+                                                       "subject":  "other",
+                                                       "test":  "is_family",
+                                                       "value":  "undead"
+                                                   }
+                                   }
+                 }
+}
+
+--- events ---
+
+==================================================
+PROYECTIL: wither_skull.json
+ARCHIVO: C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither_skull.json
+==================================================
+
+--- components ---
+
+[minecraft:projectile]
+{
+    "anchor":  "eye_height",
+    "gravity":  0.0,
+    "power":  1.2,
+    "hit_sound":  "bow.hit",
+    "inertia":  1.0,
+    "liquid_inertia":  1.0,
+    "on_hit":  {
+                   "definition_event":  {
+                                            "affect_projectile":  true,
+                                            "event_trigger":  {
+                                                                  "event":  "minecraft:explode",
+                                                                  "target":  "self"
+                                                              }
+                                        },
+                   "mob_effect":  {
+                                      "effects":  [
+                                                      {
+                                                          "amplifier":  1,
+                                                          "durationhard":  800,
+                                                          "effect":  "wither",
+                                                          "durationeasy":  0,
+                                                          "durationnormal":  200
+                                                      }
+                                                  ]
+                                  }
+               },
+    "offset":  [
+                   0,
+                   -0.1,
+                   0
+               ],
+    "shoot_sound":  "bow",
+    "shoot_target":  false,
+    "uncertainty_base":  7.5,
+    "uncertainty_multiplier":  1,
+    "isolated_physics":  false
+}
+
+--- component_groups ---
+
+--- events ---
+
+[minecraft:explode]
+{
+    "add":  {
+                "component_groups":  [
+                                         "minecraft:exploding"
+                                     ]
+            }
+}
+
+==================================================
+PROYECTIL: wither_skull_dangerous.json
+ARCHIVO: C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither_skull_dangerous.json
+==================================================
+
+--- components ---
+
+[minecraft:projectile]
+{
+    "anchor":  "eye_height",
+    "gravity":  0.0,
+    "is_dangerous":  true,
+    "hit_sound":  "bow.hit",
+    "reflect_on_hurt":  true,
+    "inertia":  1.0,
+    "liquid_inertia":  1.0,
+    "on_hit":  {
+                   "definition_event":  {
+                                            "affect_projectile":  true,
+                                            "event_trigger":  {
+                                                                  "event":  "minecraft:explode",
+                                                                  "target":  "self"
+                                                              }
+                                        },
+                   "mob_effect":  {
+                                      "effects":  [
+                                                      {
+                                                          "amplifier":  1,
+                                                          "durationhard":  800,
+                                                          "effect":  "wither",
+                                                          "durationeasy":  0,
+                                                          "durationnormal":  200
+                                                      }
+                                                  ]
+                                  }
+               },
+    "offset":  [
+                   0,
+                   -0.1,
+                   0
+               ],
+    "power":  0.6,
+    "shoot_sound":  "bow",
+    "shoot_target":  false,
+    "uncertainty_base":  7.5,
+    "uncertainty_multiplier":  1,
+    "isolated_physics":  false
+}
+
+--- component_groups ---
+
+--- events ---
+
+[minecraft:explode]
+{
+    "add":  {
+                "component_groups":  [
+                                         "minecraft:exploding"
+                                     ]
+            }
+}
+
+==================================================
+ARCHIVOS VANILLA CON NOMBRE RELACIONADO
+==================================================
+
+CARPETA: C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither_skeleton.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither_skull.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither_skull_dangerous.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\loot_tables\entities\wither_boss.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\loot_tables\entities\wither_skeleton.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\loot_tables\entities\wither_skeleton_gear.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\recipes\banner_pattern_skull.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\recipes\black_dye_from_wither_rose.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\recipes\suspicious_stew_from_wither_rose.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\spawn_rules\wither_skeleton.json
+
+CARPETA: C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\animations\wither_boss.animation.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\animations\wither_skeleton.animation.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\animations\wither_skull.animation.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\animation_controllers\wither_boss.animation_controllers.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\animation_controllers\wither_skeleton.animation_controllers.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\skull.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither.v1.0.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither_skeleton.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither_skeleton.v1.0.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither_skull.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither_skull_dangerous.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_boss.geo.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_boss_armor.geo.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_boss_armor.v1.0.geo.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_skeleton.geo.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_skeleton.v1.0.geo.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_skull.geo.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\particles\wither_boss_invulnerable.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\render_controllers\wither_boss.render_controllers.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\render_controllers\wither_boss_armor.render_controllers.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\render_controllers\wither_skeleton.render_controllers.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\render_controllers\wither_skull.render_controllers.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\blocks\flower_wither_rose.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\blocks\flower_wither_rose.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\blocks\flower_wither_rose_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\blocks\skull_pottery_pattern.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\blocks\skull_pottery_pattern.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\blocks\skull_pottery_pattern_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\banner\banner_skull.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\banner\banner_skull.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\banner\banner_skull.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\banner\banner_skull_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\shield_patterns\skull.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\shield_patterns\skull.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\shield_patterns\skull_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skeleton\wither_skeleton.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skeleton\wither_skeleton.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skeleton\wither_skeleton_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skulls\wither_skeleton.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skulls\wither_skeleton.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skulls\wither_skeleton_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_blue.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_blue.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_blue_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_white.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_white.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_white_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_invulnerable.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_invulnerable.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_invulnerable_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\gui\newgui\mob_effects\wither_effect.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\egg_wither.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\potion_bottle_lingering_wither.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\potion_bottle_lingering_wither.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\potion_bottle_lingering_wither_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\potion_bottle_splash_wither.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\potion_bottle_splash_wither.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\potion_bottle_splash_wither_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\potion_bottle_wither.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\potion_bottle_wither.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\potion_bottle_wither_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\skull_banner_pattern.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\skull_banner_pattern.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\skull_banner_pattern_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\skull_pottery_sherd.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\skull_pottery_sherd.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\skull_pottery_sherd_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\tipped_arrow_wither.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\tipped_arrow_wither.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\tipped_arrow_wither_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\spawn_eggs\spawn_egg_wither.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\spawn_eggs\spawn_egg_wither.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\spawn_eggs\spawn_egg_wither_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\spawn_eggs\spawn_egg_wither_skeleton.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\spawn_eggs\spawn_egg_wither_skeleton.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\items\spawn_eggs\spawn_egg_wither_skeleton_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\ui\wither_effect.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\ui\wither_heart.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\ui\wither_heart_flash.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\ui\wither_heart_flash_half.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\ui\wither_heart_half.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\ui\hardcore\wither_heart.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\ui\hardcore\wither_heart_flash.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\ui\hardcore\wither_heart_flash_half.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\ui\hardcore\wither_heart_half.png
+
+==================================================
+REFERENCIAS ESPECIFICAS DEL ATAQUE
+==================================================
+
+BUSCANDO: minecraft:wither_skull
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither_skull.json | Linea 5 | "identifier": "minecraft:wither_skull",
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither_skull_dangerous.json | Linea 5 | "identifier": "minecraft:wither_skull_dangerous",
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither_skull.entity.json | Linea 5 | "identifier": "minecraft:wither_skull",
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither_skull_dangerous.entity.json | Linea 5 | "identifier": "minecraft:wither_skull_dangerous",
+
+BUSCANDO: minecraft:wither_skull_dangerous
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither_skull_dangerous.json | Linea 5 | "identifier": "minecraft:wither_skull_dangerous",
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither_skull_dangerous.entity.json | Linea 5 | "identifier": "minecraft:wither_skull_dangerous",
+
+BUSCANDO: minecraft:behavior.wither_random_attack_pos_goal
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither.json | Linea 77 | "minecraft:behavior.wither_random_attack_pos_goal": {
+
+BUSCANDO: minecraft:behavior.wither_target_highest_damage
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither.json | Linea 80 | "minecraft:behavior.wither_target_highest_damage": {
+
+==================================================
+RECURSOS VISUALES RELACIONADOS
+==================================================
+
+CARPETA: entity
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\skull.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither.v1.0.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither_skeleton.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither_skeleton.v1.0.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither_skull.entity.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\entity\wither_skull_dangerous.entity.json
+
+CARPETA: models\entity
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_boss.geo.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_boss_armor.geo.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_boss_armor.v1.0.geo.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_skeleton.geo.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_skeleton.v1.0.geo.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\models\entity\wither_skull.geo.json
+
+CARPETA: animations
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\animations\wither_boss.animation.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\animations\wither_skeleton.animation.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\animations\wither_skull.animation.json
+
+CARPETA: animation_controllers
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\animation_controllers\wither_boss.animation_controllers.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\animation_controllers\wither_skeleton.animation_controllers.json
+
+CARPETA: render_controllers
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\render_controllers\wither_boss.render_controllers.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\render_controllers\wither_boss_armor.render_controllers.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\render_controllers\wither_skeleton.render_controllers.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\render_controllers\wither_skull.render_controllers.json
+
+CARPETA: textures\entity
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\banner\banner_skull.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\banner\banner_skull.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\banner\banner_skull.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\banner\banner_skull_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\shield_patterns\skull.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\shield_patterns\skull.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\shield_patterns\skull_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skeleton\wither_skeleton.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skeleton\wither_skeleton.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skeleton\wither_skeleton_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skulls\wither_skeleton.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skulls\wither_skeleton.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\skulls\wither_skeleton_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_blue.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_blue.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_blue_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_white.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_white.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_armor_white_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_invulnerable.png
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_invulnerable.texture_set.json
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_invulnerable_mers.tga
+C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\resource_pack\textures\entity\wither_boss\wither_mers.tga
+
+==================================================
+COMPONENTES GENERICOS DE LOS PROYECTILES
+==================================================
+
+ARCHIVO: C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither.json
+[ENCONTRADO] minecraft:damage_sensor
+
+ARCHIVO: C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither_skeleton.json
+
+ARCHIVO: C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither_skull.json
+[ENCONTRADO] minecraft:projectile
+[ENCONTRADO] minecraft:explode
+
+ARCHIVO: C:\Users\Crist\Downloads\bedrock-samples-v1.26.60.5-full\behavior_pack\entities\wither_skull_dangerous.json
+[ENCONTRADO] minecraft:projectile
+[ENCONTRADO] minecraft:explode

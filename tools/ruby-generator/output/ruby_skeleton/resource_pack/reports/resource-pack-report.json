@@ -1,0 +1,72 @@
+{
+  "identifier": "orespawn:ruby_skeleton_generated",
+  "originalIdentifier": "minecraft:skeleton",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_skeleton\\resource_pack\\entity\\ruby_skeleton_generated.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 18,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 7
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.skeleton.v1.8",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\skeleton.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_skeleton\\resource_pack\\models\\entity\\skeleton.geo.json",
+      "relativePath": "models/entity/skeleton.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.humanoid.look_at_target.default",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\humanoid.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_skeleton\\resource_pack\\animations\\humanoid.animation.json",
+      "relativePath": "animations/humanoid.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.zombie.swimming",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\zombie.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_skeleton\\resource_pack\\animations\\zombie.animation.json",
+      "relativePath": "animations/zombie.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.skeleton.attack",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\skeleton.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_skeleton\\resource_pack\\animations\\skeleton.animation.json",
+      "relativePath": "animations/skeleton.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.skeleton",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\skeleton.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_skeleton\\resource_pack\\render_controllers\\skeleton.render_controllers.json",
+      "relativePath": "render_controllers/skeleton.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/skeleton/skeleton",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\skeleton.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_skeleton\\resource_pack\\textures\\entity\\ruby\\skeleton\\skeleton.png",
+      "relativePath": "textures/entity/ruby/skeleton/skeleton.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_skeleton_generated",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\skeleton.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_skeleton\\resource_pack\\entity\\ruby_skeleton_generated.entity.json",
+      "relativePath": "entity/ruby_skeleton_generated.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/skeleton/skeleton",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\skeleton\\skeleton.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_skeleton\\resource_pack\\textures\\entity\\ruby\\skeleton\\skeleton.png",
+      "texturePath": "textures/entity/ruby/skeleton/skeleton"
+    }
+  ]
+}

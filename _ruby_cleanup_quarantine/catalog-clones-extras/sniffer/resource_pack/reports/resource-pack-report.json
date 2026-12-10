@@ -1,0 +1,85 @@
+{
+  "identifier": "orespawn:ruby_sniffer",
+  "originalIdentifier": "minecraft:sniffer",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sniffer\\resource_pack\\entity\\ruby_sniffer.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 9,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 2,
+    "copiedFiles": 8
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_sniffer.sniffer",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\sniffer.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sniffer\\resource_pack\\models\\entity\\sniffer.geo.json",
+      "relativePath": "models/entity/sniffer.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_sniffer.sniffer.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\snifflet.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sniffer\\resource_pack\\models\\entity\\snifflet.geo.json",
+      "relativePath": "models/entity/snifflet.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_sniffer.sniffer.baby_transform",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\sniffer.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sniffer\\resource_pack\\animations\\sniffer.animation.json",
+      "relativePath": "animations/sniffer.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_sniffer.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sniffer\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.sniffer.v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\sniffer.v2.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sniffer\\resource_pack\\render_controllers\\sniffer.v2.render_controllers.json",
+      "relativePath": "render_controllers/sniffer.v2.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/sniffer/sniffer",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sniffer\\sniffer.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sniffer\\resource_pack\\textures\\entity\\ruby\\sniffer\\sniffer.png",
+      "relativePath": "textures/entity/ruby/sniffer/sniffer.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/sniffer/snifflet",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sniffer\\snifflet.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sniffer\\resource_pack\\textures\\entity\\ruby\\sniffer\\snifflet.png",
+      "relativePath": "textures/entity/ruby/sniffer/snifflet.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_sniffer",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\sniffer.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sniffer\\resource_pack\\entity\\ruby_sniffer.entity.json",
+      "relativePath": "entity/ruby_sniffer.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/sniffer/sniffer",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sniffer\\sniffer.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sniffer\\resource_pack\\textures\\entity\\ruby\\sniffer\\sniffer.png",
+      "texturePath": "textures/entity/ruby/sniffer/sniffer"
+    },
+    {
+      "identifier": "textures/entity/sniffer/snifflet",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\sniffer\\snifflet.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\sniffer\\resource_pack\\textures\\entity\\ruby\\sniffer\\snifflet.png",
+      "texturePath": "textures/entity/ruby/sniffer/snifflet"
+    }
+  ]
+}

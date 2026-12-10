@@ -1,0 +1,133 @@
+{
+  "generator": "Orespawn Ruby Generator",
+  "version": "0.3.0",
+  "profile": "Ruby Creeper",
+  "profileId": "ruby_creeper",
+  "identifier": "orespawn:ruby_creeper_generated",
+  "source": {
+    "behaviorEntity": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\behavior_pack\\entities\\creeper.json",
+    "clientEntity": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\creeper.entity.json"
+  },
+  "behaviorPack": {
+    "valid": true,
+    "output": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\behavior_pack\\entities\\ruby_creeper.json",
+    "errors": [],
+    "changes": [
+      {
+        "type": "IDENTIFIER",
+        "from": "minecraft:creeper",
+        "to": "orespawn:ruby_creeper_generated"
+      },
+      {
+        "operation": "delete",
+        "path": [
+          "minecraft:entity",
+          "components",
+          "minecraft:behavior.hurt_by_target"
+        ],
+        "oldValue": {
+          "priority": 2
+        }
+      },
+      {
+        "operation": "set",
+        "path": [
+          "minecraft:entity",
+          "components",
+          "minecraft:behavior.nearest_attackable_target",
+          "entity_types"
+        ],
+        "oldValue": [
+          {
+            "filters": {
+              "AND": [
+                {
+                  "test": "is_family",
+                  "subject": 1,
+                  "operator": 0,
+                  "value": "player"
+                }
+              ]
+            }
+          }
+        ],
+        "newValue": [
+          {
+            "filters": {
+              "AND": [
+                {
+                  "test": "is_family",
+                  "subject": 1,
+                  "operator": 0,
+                  "value": "monster"
+                },
+                {
+                  "test": "is_family",
+                  "subject": 1,
+                  "operator": 1,
+                  "value": "player"
+                },
+                {
+                  "test": "is_family",
+                  "subject": 1,
+                  "operator": 1,
+                  "value": "orespawn_ruby_ally"
+                },
+                {
+                  "test": "is_family",
+                  "subject": 1,
+                  "operator": 1,
+                  "value": "orespawn_boss"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "operation": "set",
+        "path": [
+          "minecraft:entity",
+          "components",
+          "minecraft:type_family",
+          "family"
+        ],
+        "oldValue": [
+          "creeper",
+          "monster",
+          "mob"
+        ],
+        "newValue": [
+          "creeper",
+          "monster",
+          "mob",
+          "orespawn_ruby_ally"
+        ]
+      },
+      {
+        "operation": "applyRubyCombatRules",
+        "component": "minecraft:behavior.nearest_attackable_target",
+        "hostileFamilies": 38,
+        "excludedFamilies": 41
+      }
+    ],
+    "combatRules": {
+      "applied": true,
+      "componentsModified": 1
+    }
+  },
+  "resourcePack": {
+    "valid": true,
+    "output": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\ruby_creeper\\resource_pack\\entity\\ruby_creeper_generated.entity.json",
+    "copiedFiles": 9,
+    "textures": 2,
+    "dependencies": 12,
+    "traversal": {
+      "visitedResources": 6,
+      "pendingResources": 0
+    },
+    "unresolved": [],
+    "errors": []
+  },
+  "complete": true
+}

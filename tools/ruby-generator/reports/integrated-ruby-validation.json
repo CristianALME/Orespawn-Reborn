@@ -1,0 +1,555 @@
+{
+  "generatedAt": "2026-12-09T02:11:44.994Z",
+  "resourcePack": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP",
+  "total": 30,
+  "valid": 12,
+  "failed": 18,
+  "results": [
+    {
+      "mob": "bee",
+      "identifier": "orespawn:ruby_bee",
+      "valid": false,
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "checkedFiles": 6
+      },
+      "errors": [
+        {
+          "category": "render_texture",
+          "identifier": "query.is_baby ? array.baby_skins[query.property('minecraft:has_nectar') + query.is_angry * 2] : array.skins[query.property('minecraft:has_nectar') + query.is_angry * 2]",
+          "message": "No existe la textura referenciada por controller.render.ruby_bee.bee.v2.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "blaze",
+      "identifier": "orespawn:ruby_blaze",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "breeze",
+      "identifier": "orespawn:ruby_breeze",
+      "valid": false,
+      "summary": {
+        "errors": 2,
+        "warnings": 0,
+        "checkedFiles": 6
+      },
+      "errors": [
+        {
+          "category": "animations",
+          "identifier": "animation.breeze.idle_ground_sound",
+          "message": "No se encontrÃ³ la definiciÃ³n.",
+          "file": null
+        },
+        {
+          "category": "animation_controllers",
+          "identifier": "controller.animation.breeze.idle_ground_sound",
+          "message": "No se encontrÃ³ la definiciÃ³n.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "cave_spider",
+      "identifier": "orespawn:ruby_cave_spider",
+      "valid": false,
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "checkedFiles": 3
+      },
+      "errors": [
+        {
+          "category": "geometry",
+          "identifier": "geometry.spider",
+          "message": "DefiniciÃ³n duplicada en 2 archivos.",
+          "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\cave_spider\\spider_v1.0.geo.json; C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\spider\\spider_v1.0.geo.json"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "creaking",
+      "identifier": "orespawn:ruby_creaking",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "elder_guardian",
+      "identifier": "orespawn:ruby_elder_guardian",
+      "valid": false,
+      "summary": {
+        "errors": 3,
+        "warnings": 0,
+        "checkedFiles": 5
+      },
+      "errors": [
+        {
+          "category": "geometry",
+          "identifier": "geometry.guardian",
+          "message": "DefiniciÃ³n duplicada en 2 archivos.",
+          "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\elder_guardian\\guardian.v1.0.geo.json; C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\guardian\\guardian.v1.0.geo.json"
+        },
+        {
+          "category": "geometry",
+          "identifier": "geometry.guardian",
+          "message": "DefiniciÃ³n duplicada en 2 archivos.",
+          "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\elder_guardian\\guardian.v1.0.geo.json; C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\guardian\\guardian.v1.0.geo.json"
+        },
+        {
+          "category": "render_texture",
+          "identifier": "query.is_elder ? Texture.elder : Texture.default",
+          "message": "No existe la textura referenciada por controller.render.ruby_elder_guardian.guardian.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "enderman",
+      "identifier": "orespawn:ruby_enderman",
+      "valid": false,
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "checkedFiles": 6
+      },
+      "errors": [
+        {
+          "category": "geometry_structure",
+          "identifier": "geometry.enderman",
+          "message": "No se encontrÃ³ una definiciÃ³n de geometrÃ­a vÃ¡lida.",
+          "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\enderman\\enderman_v1.0.geo.json"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "endermite",
+      "identifier": "orespawn:ruby_endermite",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 4
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "evocation_illager",
+      "identifier": "orespawn:ruby_evocation_illager",
+      "valid": false,
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "checkedFiles": 8
+      },
+      "errors": [
+        {
+          "category": "geometry_structure",
+          "identifier": "geometry.evoker",
+          "message": "No se encontrÃ³ una definiciÃ³n de geometrÃ­a vÃ¡lida.",
+          "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\evocation_illager\\evoker_v1.0.geo.json"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "ghast",
+      "identifier": "orespawn:ruby_ghast",
+      "valid": false,
+      "summary": {
+        "errors": 2,
+        "warnings": 0,
+        "checkedFiles": 4
+      },
+      "errors": [
+        {
+          "category": "animations",
+          "identifier": "animation.ghast.scale",
+          "message": "No se encontrÃ³ la definiciÃ³n.",
+          "file": null
+        },
+        {
+          "category": "render_texture",
+          "identifier": "Array.skins[variable.ischarging]",
+          "message": "No existe la textura referenciada por controller.render.ruby_ghast.ghast.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "guardian",
+      "identifier": "orespawn:ruby_guardian",
+      "valid": false,
+      "summary": {
+        "errors": 3,
+        "warnings": 0,
+        "checkedFiles": 5
+      },
+      "errors": [
+        {
+          "category": "geometry",
+          "identifier": "geometry.guardian",
+          "message": "DefiniciÃ³n duplicada en 2 archivos.",
+          "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\elder_guardian\\guardian.v1.0.geo.json; C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\guardian\\guardian.v1.0.geo.json"
+        },
+        {
+          "category": "geometry",
+          "identifier": "geometry.guardian",
+          "message": "DefiniciÃ³n duplicada en 2 archivos.",
+          "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\elder_guardian\\guardian.v1.0.geo.json; C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\guardian\\guardian.v1.0.geo.json"
+        },
+        {
+          "category": "render_texture",
+          "identifier": "query.is_elder ? Texture.elder : Texture.default",
+          "message": "No existe la textura referenciada por controller.render.ruby_guardian.guardian.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "hoglin",
+      "identifier": "orespawn:ruby_hoglin",
+      "valid": false,
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "checkedFiles": 5
+      },
+      "errors": [
+        {
+          "category": "render_texture",
+          "identifier": "query.is_baby ? Texture.baby : Texture.default",
+          "message": "No existe la textura referenciada por controller.render.ruby_hoglin.hoglin.v2.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "magma_cube",
+      "identifier": "orespawn:ruby_magma_cube",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 4
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "nautilus",
+      "identifier": "orespawn:ruby_nautilus",
+      "valid": false,
+      "summary": {
+        "errors": 2,
+        "warnings": 0,
+        "checkedFiles": 7
+      },
+      "errors": [
+        {
+          "category": "render_texture",
+          "identifier": "query.is_baby ? Texture.baby : Texture.default",
+          "message": "No existe la textura referenciada por controller.render.ruby_nautilus.nautilus.",
+          "file": null
+        },
+        {
+          "category": "render_texture",
+          "identifier": "Array.armor[variable.armor_texture_slot]",
+          "message": "No existe la textura referenciada por controller.render.ruby_nautilus.nautilus_armor.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "phantom",
+      "identifier": "orespawn:ruby_phantom",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "piglin",
+      "identifier": "orespawn:ruby_piglin",
+      "valid": false,
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "checkedFiles": 8
+      },
+      "errors": [
+        {
+          "category": "render_texture",
+          "identifier": "query.is_baby ? Texture.baby : Texture.default",
+          "message": "No existe la textura referenciada por controller.render.ruby_piglin.piglin.v2.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "piglin_brute",
+      "identifier": "orespawn:ruby_piglin_brute",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 7
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "pillager",
+      "identifier": "orespawn:ruby_pillager",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 7
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "ravager",
+      "identifier": "orespawn:ruby_ravager",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 6
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "shulker",
+      "identifier": "orespawn:ruby_shulker",
+      "valid": false,
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "checkedFiles": 5
+      },
+      "errors": [
+        {
+          "category": "render_texture",
+          "identifier": "Array.variants[query.variant]",
+          "message": "No existe la textura referenciada por controller.render.ruby_shulker.shulker.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "silverfish",
+      "identifier": "orespawn:ruby_silverfish",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 4
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "skeleton",
+      "identifier": "orespawn:ruby_skeleton",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 4
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "slime",
+      "identifier": "orespawn:ruby_slime",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "spider",
+      "identifier": "orespawn:ruby_spider",
+      "valid": false,
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "checkedFiles": 3
+      },
+      "errors": [
+        {
+          "category": "geometry",
+          "identifier": "geometry.spider",
+          "message": "DefiniciÃ³n duplicada en 2 archivos.",
+          "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\cave_spider\\spider_v1.0.geo.json; C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\spider\\spider_v1.0.geo.json"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "vex",
+      "identifier": "orespawn:ruby_vex",
+      "valid": false,
+      "summary": {
+        "errors": 3,
+        "warnings": 0,
+        "checkedFiles": 4
+      },
+      "errors": [
+        {
+          "category": "geometry_structure",
+          "identifier": "geometry.vex",
+          "message": "No se encontrÃ³ una definiciÃ³n de geometrÃ­a vÃ¡lida.",
+          "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\vex\\vex.v1.0.geo.json"
+        },
+        {
+          "category": "animations",
+          "identifier": "animation.vex.move",
+          "message": "No se encontrÃ³ la definiciÃ³n.",
+          "file": null
+        },
+        {
+          "category": "render_texture",
+          "identifier": "Array.textures[query.is_charging]",
+          "message": "No existe la textura referenciada por controller.render.ruby_vex.vex.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "vindicator",
+      "identifier": "orespawn:ruby_vindicator",
+      "valid": true,
+      "summary": {
+        "errors": 0,
+        "warnings": 0,
+        "checkedFiles": 5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mob": "warden",
+      "identifier": "orespawn:ruby_warden",
+      "valid": false,
+      "summary": {
+        "errors": 2,
+        "warnings": 0,
+        "checkedFiles": 6
+      },
+      "errors": [
+        {
+          "category": "animations",
+          "identifier": "animation.warden.hurt",
+          "message": "No se encontrÃ³ la definiciÃ³n.",
+          "file": null
+        },
+        {
+          "category": "animation_controllers",
+          "identifier": "controller.animation.warden.hurt",
+          "message": "No se encontrÃ³ la definiciÃ³n.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "witch",
+      "identifier": "orespawn:ruby_witch",
+      "valid": false,
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "checkedFiles": 6
+      },
+      "errors": [
+        {
+          "category": "geometry_structure",
+          "identifier": "geometry.villager.witch",
+          "message": "No se encontrÃ³ una definiciÃ³n de geometrÃ­a vÃ¡lida.",
+          "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_RP\\models\\entity\\ruby\\witch\\witch_v1.0.geo.json"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "wither",
+      "identifier": "orespawn:ruby_wither",
+      "valid": false,
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "checkedFiles": 6
+      },
+      "errors": [
+        {
+          "category": "render_texture",
+          "identifier": "Array.wither_state[variable.display_normal_skin]",
+          "message": "No existe la textura referenciada por controller.render.ruby_wither.wither_boss.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "mob": "wolf",
+      "identifier": "orespawn:ruby_wolf",
+      "valid": false,
+      "summary": {
+        "errors": 1,
+        "warnings": 0,
+        "checkedFiles": 6
+      },
+      "errors": [
+        {
+          "category": "render_texture",
+          "identifier": "query.is_baby ? (query.is_angry ? Array.baby_angry[query.variant] : (query.is_tamed ? Array.baby_tame[query.variant] : Array.baby_default[query.variant])) :  query.is_angry ? Array.angry[query.variant] : (query.is_tamed ? Array.tame[query.variant] : Array.default[query.variant])",
+          "message": "No existe la textura referenciada por controller.render.ruby_wolf.wolf.v2.",
+          "file": null
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

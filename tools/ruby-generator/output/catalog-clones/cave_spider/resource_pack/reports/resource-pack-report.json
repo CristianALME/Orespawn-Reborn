@@ -1,0 +1,58 @@
+{
+  "identifier": "orespawn:ruby_cave_spider",
+  "originalIdentifier": "minecraft:cave_spider",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cave_spider\\resource_pack\\entity\\ruby_cave_spider.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 3,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 5
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.spider",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\spider_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cave_spider\\resource_pack\\models\\entity\\spider_v1.0.geo.json",
+      "relativePath": "models/entity/spider_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_cave_spider.spider.default_leg_pose",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\spider.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cave_spider\\resource_pack\\animations\\spider.animation.json",
+      "relativePath": "animations/spider.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_cave_spider.spider",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\spider.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cave_spider\\resource_pack\\render_controllers\\spider.render_controllers.json",
+      "relativePath": "render_controllers/spider.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/spider/cave_spider",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\spider\\cave_spider.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cave_spider\\resource_pack\\textures\\entity\\ruby\\cave_spider\\cave_spider.tga",
+      "relativePath": "textures/entity/ruby/cave_spider/cave_spider.tga"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_cave_spider",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\cave_spider.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cave_spider\\resource_pack\\entity\\ruby_cave_spider.entity.json",
+      "relativePath": "entity/ruby_cave_spider.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/spider/cave_spider",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\spider\\cave_spider.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cave_spider\\resource_pack\\textures\\entity\\ruby\\cave_spider\\cave_spider.tga",
+      "texturePath": "textures/entity/ruby/cave_spider/cave_spider"
+    }
+  ]
+}

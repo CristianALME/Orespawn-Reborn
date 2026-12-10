@@ -1,0 +1,39 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_polar_bear",
+      "materials": {
+        "default": "polar_bear"
+      },
+      "textures": {
+        "default": "textures/entity/ruby/polar_bear/polar_bear",
+        "baby": "textures/entity/ruby/polar_bear/polar_bear_baby"
+      },
+      "geometry": {
+        "default": "geometry.ruby_polar_bear.polarbear",
+        "baby": "geometry.ruby_polar_bear.polar_bear.baby"
+      },
+      "animations": {
+        "walk": "animation.ruby_polar_bear.quadruped.walk",
+        "move": "animation.ruby_polar_bear.polarbear.move",
+        "look_at_target": "animation.ruby_polar_bear.common.look_at_target",
+        "baby_transform": "animation.ruby_polar_bear.polarbear.baby_transform"
+      },
+      "scripts": {
+        "scale": "query.is_baby ? 2.0 : 1.2"
+      },
+      "animation_controllers": [
+        {
+          "move": "controller.animation.polar_bear.move"
+        }
+      ],
+      "render_controllers": [
+        "controller.render.polar_bear.v2"
+      ],
+      "spawn_egg": {
+        "texture": "spawn_egg_polar_bear"
+      }
+    }
+  }
+}

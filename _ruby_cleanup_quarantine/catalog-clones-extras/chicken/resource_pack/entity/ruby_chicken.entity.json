@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_chicken",
+      "materials": {
+        "default": "chicken",
+        "legs": "chicken_legs"
+      },
+      "textures": {
+        "default": "textures/entity/ruby/chicken/chicken"
+      },
+      "geometry": {
+        "default": "geometry.ruby_chicken.chicken"
+      },
+      "animations": {
+        "move": "animation.ruby_chicken.chicken.move",
+        "general": "animation.ruby_chicken.chicken.general.v1.0",
+        "look_at_target": "animation.ruby_chicken.common.look_at_target",
+        "baby_transform": "animation.ruby_chicken.chicken.baby_transform"
+      },
+      "scripts": {
+        "animate": [
+          "general",
+          {
+            "move": "query.modified_move_speed"
+          },
+          "look_at_target",
+          {
+            "baby_transform": "query.is_baby"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.chicken"
+      ],
+      "spawn_egg": {
+        "texture": "spawn_egg",
+        "texture_index": 0
+      }
+    }
+  }
+}

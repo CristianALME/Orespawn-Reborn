@@ -1,0 +1,761 @@
+{
+  "identifier": "orespawn:ruby_wolf",
+  "originalIdentifier": "minecraft:wolf",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\entity\\ruby_wolf.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 10,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 54,
+    "copiedFiles": 60
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_wolf.wolf",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\wolf.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\models\\entity\\wolf.geo.json",
+      "relativePath": "models/entity/wolf.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_wolf.wolf.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\baby_wolf.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\models\\entity\\baby_wolf.geo.json",
+      "relativePath": "models/entity/baby_wolf.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_wolf.wolf.setup",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\wolf.animations.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\animations\\wolf.animations.json",
+      "relativePath": "animations/wolf.animations.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_wolf.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_wolf.wolf.v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\wolf.v2.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\render_controllers\\wolf.v2.render_controllers.json",
+      "relativePath": "render_controllers/wolf.v2.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_angry.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_angry.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_tame.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_tame.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_ashen",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_ashen.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_ashen_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen_angry.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_ashen_angry.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_ashen_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen_tame.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_ashen_tame.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_black",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_black.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_black_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black_angry.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_black_angry.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_black_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black_tame.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_black_tame.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_chestnut",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_chestnut.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_chestnut_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut_angry.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_chestnut_angry.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_chestnut_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut_tame.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_chestnut_tame.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_rusty",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_rusty.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_rusty_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty_angry.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_rusty_angry.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_rusty_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty_tame.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_rusty_tame.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_snowy",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_snowy.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_snowy_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy_angry.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_snowy_angry.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_snowy_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy_tame.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_snowy_tame.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_spotted",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_spotted.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_spotted_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted_angry.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_spotted_angry.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_spotted_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted_tame.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_spotted_tame.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_striped",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_striped.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_striped_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped_angry.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_striped_angry.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_striped_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped_tame.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_striped_tame.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_woods",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_woods.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_woods_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods_angry.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_woods_angry.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_woods_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods_tame.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_woods_tame.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_angry_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_angry_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_tame_baby.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_tame_baby.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_ashen_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_ashen_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_ashen_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen_angry_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_ashen_angry_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_ashen_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen_tame_baby.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_ashen_tame_baby.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_black_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_black_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_black_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black_angry_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_black_angry_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_black_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black_tame_baby.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_black_tame_baby.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_chestnut_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_chestnut_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_chestnut_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut_angry_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_chestnut_angry_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_chestnut_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut_tame_baby.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_chestnut_tame_baby.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_rusty_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_rusty_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_rusty_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty_angry_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_rusty_angry_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_rusty_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty_tame_baby.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_rusty_tame_baby.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_snowy_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_snowy_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_snowy_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy_angry_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_snowy_angry_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_snowy_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy_tame_baby.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_snowy_tame_baby.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_spotted_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_spotted_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_spotted_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted_angry_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_spotted_angry_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_spotted_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted_tame_baby.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_spotted_tame_baby.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_striped_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_striped_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_striped_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped_angry_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_striped_angry_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_striped_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped_tame_baby.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_striped_tame_baby.tga"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_woods_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_woods_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_woods_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods_angry_baby.png",
+      "relativePath": "textures/entity/ruby/wolf/wolf_woods_angry_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/wolf/wolf_woods_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods_tame_baby.tga",
+      "relativePath": "textures/entity/ruby/wolf/wolf_woods_tame_baby.tga"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_wolf",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\wolf.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\entity\\ruby_wolf.entity.json",
+      "relativePath": "entity/ruby_wolf.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/wolf/wolf",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_angry.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_angry"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_tame.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_tame"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_ashen",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_ashen"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_ashen_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen_angry.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_ashen_angry"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_ashen_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen_tame.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_ashen_tame"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_black",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_black"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_black_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black_angry.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_black_angry"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_black_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black_tame.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_black_tame"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_chestnut",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_chestnut"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_chestnut_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut_angry.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_chestnut_angry"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_chestnut_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut_tame.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_chestnut_tame"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_rusty",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_rusty"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_rusty_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty_angry.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_rusty_angry"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_rusty_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty_tame.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_rusty_tame"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_snowy",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_snowy"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_snowy_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy_angry.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_snowy_angry"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_snowy_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy_tame.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_snowy_tame"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_spotted",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_spotted"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_spotted_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted_angry.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_spotted_angry"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_spotted_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted_tame.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_spotted_tame"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_striped",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_striped"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_striped_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped_angry.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_striped_angry"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_striped_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped_tame.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_striped_tame"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_woods",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_woods"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_woods_angry",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods_angry.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods_angry.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_woods_angry"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_woods_tame",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods_tame.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods_tame.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_woods_tame"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_angry_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_angry_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_tame_baby.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_tame_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_ashen_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_ashen_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_ashen_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen_angry_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_ashen_angry_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_ashen_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_ashen_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_ashen_tame_baby.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_ashen_tame_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_black_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_black_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_black_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black_angry_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_black_angry_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_black_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_black_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_black_tame_baby.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_black_tame_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_chestnut_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_chestnut_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_chestnut_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut_angry_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_chestnut_angry_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_chestnut_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_chestnut_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_chestnut_tame_baby.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_chestnut_tame_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_rusty_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_rusty_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_rusty_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty_angry_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_rusty_angry_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_rusty_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_rusty_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_rusty_tame_baby.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_rusty_tame_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_snowy_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_snowy_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_snowy_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy_angry_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_snowy_angry_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_snowy_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_snowy_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_snowy_tame_baby.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_snowy_tame_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_spotted_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_spotted_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_spotted_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted_angry_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_spotted_angry_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_spotted_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_spotted_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_spotted_tame_baby.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_spotted_tame_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_striped_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_striped_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_striped_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped_angry_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_striped_angry_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_striped_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_striped_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_striped_tame_baby.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_striped_tame_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_woods_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_woods_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_woods_angry_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods_angry_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods_angry_baby.png",
+      "texturePath": "textures/entity/ruby/wolf/wolf_woods_angry_baby"
+    },
+    {
+      "identifier": "textures/entity/wolf/wolf_woods_tame_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\wolf\\wolf_woods_tame_baby.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\isolation-test-20261209\\wolf\\resource_pack\\textures\\entity\\ruby\\wolf\\wolf_woods_tame_baby.tga",
+      "texturePath": "textures/entity/ruby/wolf/wolf_woods_tame_baby"
+    }
+  ]
+}

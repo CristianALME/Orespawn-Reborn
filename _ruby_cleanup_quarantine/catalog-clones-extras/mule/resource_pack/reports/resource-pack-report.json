@@ -1,0 +1,104 @@
+{
+  "identifier": "orespawn:ruby_mule",
+  "originalIdentifier": "minecraft:mule",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\entity\\ruby_mule.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 6,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 4,
+    "copiedFiles": 9
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_mule.horse.v3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\horse_v3.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\models\\entity\\horse_v3.geo.json",
+      "relativePath": "models/entity/horse_v3.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_mule.donkeymule.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\baby_donkey_mule.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\models\\entity\\baby_donkey_mule.geo.json",
+      "relativePath": "models/entity/baby_donkey_mule.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_mule.horse.v3.baby_transform",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\horse_v3.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\animations\\horse_v3.animation.json",
+      "relativePath": "animations/horse_v3.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.mule.v4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\mule.v4.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\render_controllers\\mule.v4.render_controllers.json",
+      "relativePath": "render_controllers/mule.v4.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/horse2/mule",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\mule.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\textures\\entity\\ruby\\mule\\mule.png",
+      "relativePath": "textures/entity/ruby/mule/mule.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/horse2/horse_markings_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\horse_markings_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\textures\\entity\\ruby\\mule\\horse_markings_none.png",
+      "relativePath": "textures/entity/ruby/mule/horse_markings_none.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/horse2/armor/horse_armor_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\armor\\horse_armor_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\textures\\entity\\ruby\\mule\\horse_armor_none.png",
+      "relativePath": "textures/entity/ruby/mule/horse_armor_none.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/horse2/mule_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\mule_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\textures\\entity\\ruby\\mule\\mule_baby.png",
+      "relativePath": "textures/entity/ruby/mule/mule_baby.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_mule",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\mule_v3.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\entity\\ruby_mule.entity.json",
+      "relativePath": "entity/ruby_mule.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/horse2/mule",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\mule.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\textures\\entity\\ruby\\mule\\mule.png",
+      "texturePath": "textures/entity/ruby/mule/mule"
+    },
+    {
+      "identifier": "textures/entity/horse2/horse_markings_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\horse_markings_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\textures\\entity\\ruby\\mule\\horse_markings_none.png",
+      "texturePath": "textures/entity/ruby/mule/horse_markings_none"
+    },
+    {
+      "identifier": "textures/entity/horse2/armor/horse_armor_none",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\armor\\horse_armor_none.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\textures\\entity\\ruby\\mule\\horse_armor_none.png",
+      "texturePath": "textures/entity/ruby/mule/horse_armor_none"
+    },
+    {
+      "identifier": "textures/entity/horse2/mule_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\horse2\\mule_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\mule\\resource_pack\\textures\\entity\\ruby\\mule\\mule_baby.png",
+      "texturePath": "textures/entity/ruby/mule/mule_baby"
+    }
+  ]
+}

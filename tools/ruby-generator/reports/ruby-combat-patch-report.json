@@ -1,0 +1,712 @@
+{
+  "tool": "Ruby Combat Selector Patcher",
+  "mode": "EXECUTE",
+  "protectedEntities": [
+    "ruby_zombie",
+    "ruby_creeper",
+    "ruby_warden"
+  ],
+  "protectedFilesTouched": false,
+  "targetCount": 28,
+  "ready": 28,
+  "totals": {
+    "selectorsFound": 54,
+    "selectorComponentsChanged": 54,
+    "rubyAllyFamiliesAdded": 28
+  },
+  "specialCases": [
+    {
+      "entity": "creaking",
+      "warning": "Necesita adaptación específica de activación."
+    }
+  ],
+  "entities": [
+    {
+      "entity": "bee",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_bee.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "component_groups.track_attacker.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.take_nearest_target.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "blaze",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_blaze.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "breeze",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_breeze.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 2,
+          "newEntries": 2
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "cave_spider",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_cave_spider.json",
+      "familyAdded": true,
+      "selectorCount": 3,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.minecraft:spider_angry.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.minecraft:spider_hostile.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 3,
+      "afterSelectorCount": 3,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "creaking",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_creaking.json",
+      "familyAdded": true,
+      "selectorCount": 0,
+      "selectorChanges": [],
+      "beforeSelectorCount": 0,
+      "afterSelectorCount": 0,
+      "noSelectorWarning": "Necesita adaptación específica de activación.",
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "elder_guardian",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_elder_guardian.json",
+      "familyAdded": true,
+      "selectorCount": 1,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 1,
+      "afterSelectorCount": 1,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "enderman",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_enderman.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "endermite",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_endermite.json",
+      "familyAdded": true,
+      "selectorCount": 1,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 1,
+      "afterSelectorCount": 1,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "evocation_illager",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_evocation_illager.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 2,
+          "newEntries": 2
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "ghast",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_ghast.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "guardian",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_guardian.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.minecraft:guardian_aggressive.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "hoglin",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_hoglin.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "component_groups.minecraft:hoglin_adult.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "magma_cube",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_magma_cube.json",
+      "familyAdded": true,
+      "selectorCount": 1,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 1,
+      "afterSelectorCount": 1,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "nautilus",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_nautilus.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.minecraft:nautilus_wild_adult_calm.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "phantom",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_phantom.json",
+      "familyAdded": true,
+      "selectorCount": 1,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 1,
+      "afterSelectorCount": 1,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "piglin",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_piglin.json",
+      "familyAdded": true,
+      "selectorCount": 3,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.alert_for_attack_targets.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 4,
+          "newEntries": 4
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 3,
+      "afterSelectorCount": 3,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "piglin_brute",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_piglin_brute.json",
+      "familyAdded": true,
+      "selectorCount": 3,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_prioritized_attackable_target",
+          "path": "component_groups.alert_for_attack_targets.minecraft:behavior.nearest_prioritized_attackable_target",
+          "previousEntries": 2,
+          "newEntries": 2
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.take_target_as_response_to_block_break.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 3,
+      "afterSelectorCount": 3,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "pillager",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_pillager.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 2,
+          "newEntries": 2
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "ravager",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_ravager.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "component_groups.minecraft:hostile.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.minecraft:hostile.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 2,
+          "newEntries": 2
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "shulker",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_shulker.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "silverfish",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_silverfish.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "skeleton",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_skeleton.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 3,
+          "newEntries": 3
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "slime",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_slime.json",
+      "familyAdded": true,
+      "selectorCount": 1,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 1,
+      "afterSelectorCount": 1,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "spider",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_spider.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.minecraft:spider_hostile.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "vex",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_vex.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "components.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 2,
+          "newEntries": 2
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "vindicator",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_vindicator.json",
+      "familyAdded": true,
+      "selectorCount": 3,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.minecraft:default_targeting.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 2,
+          "newEntries": 2
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.minecraft:vindicator_johnny.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 3,
+      "afterSelectorCount": 3,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "witch",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_witch.json",
+      "familyAdded": true,
+      "selectorCount": 2,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.nearest_prioritized_attackable_target",
+          "path": "components.minecraft:behavior.nearest_prioritized_attackable_target",
+          "previousEntries": 2,
+          "newEntries": 2
+        }
+      ],
+      "beforeSelectorCount": 2,
+      "afterSelectorCount": 2,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    },
+    {
+      "entity": "wolf",
+      "status": "READY",
+      "file": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\Orespawn_BP\\entities\\ruby_wolf.json",
+      "familyAdded": true,
+      "selectorCount": 3,
+      "selectorChanges": [
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.minecraft:wolf_wild.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 3,
+          "newEntries": 3
+        },
+        {
+          "component": "minecraft:behavior.nearest_attackable_target",
+          "path": "component_groups.minecraft:wolf_tame.minecraft:behavior.nearest_attackable_target",
+          "previousEntries": 1,
+          "newEntries": 1
+        },
+        {
+          "component": "minecraft:behavior.hurt_by_target",
+          "path": "components.minecraft:behavior.hurt_by_target",
+          "previousEntries": 0,
+          "newEntries": 1
+        }
+      ],
+      "beforeSelectorCount": 3,
+      "afterSelectorCount": 3,
+      "noSelectorWarning": null,
+      "attackSnapshotUnchanged": true
+    }
+  ]
+}

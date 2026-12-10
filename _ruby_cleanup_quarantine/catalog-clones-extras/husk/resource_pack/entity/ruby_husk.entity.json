@@ -1,0 +1,105 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_husk",
+      "materials": {
+        "default": "husk"
+      },
+      "textures": {
+        "default": "textures/entity/ruby/husk/husk"
+      },
+      "geometry": {
+        "default": "geometry.zombie.husk"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
+        ]
+      },
+      "animations": {
+        "humanoid_big_head": "animation.ruby_husk.humanoid.big_head",
+        "humanoid_base_pose": "animation.ruby_husk.humanoid.base_pose.v1.0",
+        "look_at_target_default": "animation.ruby_husk.humanoid.look_at_target.default.v1.0",
+        "look_at_target_gliding": "animation.ruby_husk.humanoid.look_at_target.gliding.v1.0",
+        "look_at_target_swimming": "animation.ruby_husk.humanoid.look_at_target.swimming.v1.0",
+        "move": "animation.ruby_husk.humanoid.move.v1.0",
+        "riding.arms": "animation.ruby_husk.humanoid.riding.arms.v1.0",
+        "riding.legs": "animation.ruby_husk.humanoid.riding.legs.v1.0",
+        "holding": "animation.ruby_husk.humanoid.holding.v1.0",
+        "brandish_spear": "animation.ruby_husk.humanoid.brandish_spear.v1.0",
+        "charging": "animation.ruby_husk.humanoid.charging.v1.0",
+        "attack.rotations": "animation.ruby_husk.humanoid.attack.rotations.v1.0",
+        "sneaking": "animation.ruby_husk.humanoid.sneaking.v1.0",
+        "bob": "animation.ruby_husk.humanoid.bob.v1.0",
+        "damage_nearby_mobs": "animation.ruby_husk.humanoid.damage_nearby_mobs.v1.0",
+        "bow_and_arrow": "animation.ruby_husk.humanoid.bow_and_arrow.v1.0",
+        "swimming": "animation.ruby_husk.humanoid.swimming.v1.0",
+        "use_item_progress": "animation.ruby_husk.humanoid.use_item_progress.v1.0",
+        "zombie_attack_bare_hand": "animation.ruby_husk.zombie.attack_bare_hand",
+        "zombie_swimming": "animation.ruby_husk.zombie.swimming"
+      },
+      "animation_controllers": [
+        {
+          "humanoid_baby_big_head": "controller.animation.humanoid.baby_big_head"
+        },
+        {
+          "humanoid_base_pose": "controller.animation.humanoid.base_pose"
+        },
+        {
+          "look_at_target": "controller.animation.humanoid.look_at_target"
+        },
+        {
+          "move": "controller.animation.humanoid.move"
+        },
+        {
+          "riding": "controller.animation.humanoid.riding"
+        },
+        {
+          "holding": "controller.animation.humanoid.holding"
+        },
+        {
+          "brandish_spear": "controller.animation.humanoid.brandish_spear"
+        },
+        {
+          "charging": "controller.animation.humanoid.charging"
+        },
+        {
+          "attack": "controller.animation.humanoid.attack"
+        },
+        {
+          "sneaking": "controller.animation.humanoid.sneaking"
+        },
+        {
+          "bob": "controller.animation.humanoid.bob"
+        },
+        {
+          "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs"
+        },
+        {
+          "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow"
+        },
+        {
+          "swimming": "controller.animation.humanoid.swimming"
+        },
+        {
+          "use_item_progress": "controller.animation.humanoid.use_item_progress"
+        },
+        {
+          "zombie_attack_bare_hand": "controller.animation.zombie.attack_bare_hand"
+        },
+        {
+          "zombie_swimming": "controller.animation.zombie.swimming"
+        }
+      ],
+      "render_controllers": [
+        "controller.render.husk"
+      ],
+      "enable_attachables": true,
+      "spawn_egg": {
+        "texture": "spawn_egg",
+        "texture_index": 28
+      }
+    }
+  }
+}

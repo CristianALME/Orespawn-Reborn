@@ -1,0 +1,248 @@
+{
+  "identifier": "orespawn:ruby_panda",
+  "originalIdentifier": "minecraft:panda",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\entity\\ruby_panda.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 11,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 14,
+    "copiedFiles": 21
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.panda",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\panda.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\models\\entity\\panda.geo.json",
+      "relativePath": "models/entity/panda.geo.json"
+    },
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_panda.panda.baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\baby_panda.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\models\\entity\\baby_panda.geo.json",
+      "relativePath": "models/entity/baby_panda.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_panda.panda.unhappy",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\panda.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\animations\\panda.animation.json",
+      "relativePath": "animations/panda.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_panda.quadruped.walk",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\quadruped.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\animations\\quadruped.animation.json",
+      "relativePath": "animations/quadruped.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_panda.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.panda.v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\panda.v2.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\render_controllers\\panda.v2.render_controllers.json",
+      "relativePath": "render_controllers/panda.v2.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda.png",
+      "relativePath": "textures/entity/ruby/panda/panda.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_lazy",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_lazy.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_lazy.png",
+      "relativePath": "textures/entity/ruby/panda/panda_lazy.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_worried",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_worried.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_worried.png",
+      "relativePath": "textures/entity/ruby/panda/panda_worried.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_playful",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_playful.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_playful.png",
+      "relativePath": "textures/entity/ruby/panda/panda_playful.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_brown",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_brown.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_brown.png",
+      "relativePath": "textures/entity/ruby/panda/panda_brown.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_sneezy",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_sneezy.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_sneezy.png",
+      "relativePath": "textures/entity/ruby/panda/panda_sneezy.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_aggressive",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_aggressive.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_aggressive.png",
+      "relativePath": "textures/entity/ruby/panda/panda_aggressive.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_baby.png",
+      "relativePath": "textures/entity/ruby/panda/panda_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_lazy_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_lazy_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_lazy_baby.png",
+      "relativePath": "textures/entity/ruby/panda/panda_lazy_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_worried_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_worried_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_worried_baby.png",
+      "relativePath": "textures/entity/ruby/panda/panda_worried_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_playful_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_playful_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_playful_baby.png",
+      "relativePath": "textures/entity/ruby/panda/panda_playful_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_brown_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_brown_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_brown_baby.png",
+      "relativePath": "textures/entity/ruby/panda/panda_brown_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_weak_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_weak_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_weak_baby.png",
+      "relativePath": "textures/entity/ruby/panda/panda_weak_baby.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/panda/panda_aggressive_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_aggressive_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_aggressive_baby.png",
+      "relativePath": "textures/entity/ruby/panda/panda_aggressive_baby.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_panda",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\panda.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\entity\\ruby_panda.entity.json",
+      "relativePath": "entity/ruby_panda.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/panda/panda",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda.png",
+      "texturePath": "textures/entity/ruby/panda/panda"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_lazy",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_lazy.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_lazy.png",
+      "texturePath": "textures/entity/ruby/panda/panda_lazy"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_worried",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_worried.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_worried.png",
+      "texturePath": "textures/entity/ruby/panda/panda_worried"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_playful",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_playful.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_playful.png",
+      "texturePath": "textures/entity/ruby/panda/panda_playful"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_brown",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_brown.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_brown.png",
+      "texturePath": "textures/entity/ruby/panda/panda_brown"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_sneezy",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_sneezy.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_sneezy.png",
+      "texturePath": "textures/entity/ruby/panda/panda_sneezy"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_aggressive",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_aggressive.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_aggressive.png",
+      "texturePath": "textures/entity/ruby/panda/panda_aggressive"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_baby.png",
+      "texturePath": "textures/entity/ruby/panda/panda_baby"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_lazy_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_lazy_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_lazy_baby.png",
+      "texturePath": "textures/entity/ruby/panda/panda_lazy_baby"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_worried_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_worried_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_worried_baby.png",
+      "texturePath": "textures/entity/ruby/panda/panda_worried_baby"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_playful_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_playful_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_playful_baby.png",
+      "texturePath": "textures/entity/ruby/panda/panda_playful_baby"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_brown_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_brown_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_brown_baby.png",
+      "texturePath": "textures/entity/ruby/panda/panda_brown_baby"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_weak_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_weak_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_weak_baby.png",
+      "texturePath": "textures/entity/ruby/panda/panda_weak_baby"
+    },
+    {
+      "identifier": "textures/entity/panda/panda_aggressive_baby",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\panda\\panda_aggressive_baby.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\panda\\resource_pack\\textures\\entity\\ruby\\panda\\panda_aggressive_baby.png",
+      "texturePath": "textures/entity/ruby/panda/panda_aggressive_baby"
+    }
+  ]
+}

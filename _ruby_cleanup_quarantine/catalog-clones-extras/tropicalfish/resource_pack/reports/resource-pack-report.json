@@ -1,0 +1,227 @@
+{
+  "identifier": "orespawn:ruby_tropicalfish",
+  "originalIdentifier": "minecraft:tropicalfish",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\entity\\ruby_tropicalfish.entity.json",
+  "summary": {
+    "geometries": 2,
+    "animations": 2,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 14,
+    "copiedFiles": 18
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.tropicalfish_a",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\tropical_fish.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\models\\entity\\tropical_fish.geo.json",
+      "relativePath": "models/entity/tropical_fish.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_tropicalfish.tropicalfish.flop",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\tropicalfish.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\animations\\tropicalfish.animation.json",
+      "relativePath": "animations/tropicalfish.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.tropicalfish",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\tropicalfish.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\render_controllers\\tropicalfish.render_controllers.json",
+      "relativePath": "render_controllers/tropicalfish.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_a",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_a.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_b",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_b.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_a_pattern_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_1.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_a_pattern_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_2.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_a_pattern_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_3.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_3.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_a_pattern_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_4.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_4.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_a_pattern_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_5.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_5.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_a_pattern_6",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_6.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_6.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_6.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_b_pattern_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_1.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_1.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_b_pattern_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_2.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_2.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_b_pattern_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_3.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_3.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_b_pattern_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_4.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_4.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_b_pattern_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_5.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_5.png"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/fish/tropical_b_pattern_6",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_6.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_6.png",
+      "relativePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_6.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_tropicalfish",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\tropicalfish.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\entity\\ruby_tropicalfish.entity.json",
+      "relativePath": "entity/ruby_tropicalfish.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/fish/tropical_a",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_a"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_b",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_b"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_a_pattern_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_1.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_1"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_a_pattern_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_2.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_2"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_a_pattern_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_3.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_3"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_a_pattern_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_4.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_4"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_a_pattern_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_5.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_5"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_a_pattern_6",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_a_pattern_6.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_a_pattern_6.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_a_pattern_6"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_b_pattern_1",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_1.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_1.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_1"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_b_pattern_2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_2.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_2.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_2"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_b_pattern_3",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_3.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_3.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_3"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_b_pattern_4",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_4.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_4.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_4"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_b_pattern_5",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_5.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_5.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_5"
+    },
+    {
+      "identifier": "textures/entity/fish/tropical_b_pattern_6",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\fish\\tropical_b_pattern_6.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\tropicalfish\\resource_pack\\textures\\entity\\ruby\\tropicalfish\\tropical_b_pattern_6.png",
+      "texturePath": "textures/entity/ruby/tropicalfish/tropical_b_pattern_6"
+    }
+  ]
+}

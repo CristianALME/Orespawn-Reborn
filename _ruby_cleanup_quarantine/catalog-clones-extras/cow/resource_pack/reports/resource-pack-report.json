@@ -1,0 +1,72 @@
+{
+  "identifier": "orespawn:ruby_cow",
+  "originalIdentifier": "minecraft:cow",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cow\\resource_pack\\entity\\ruby_cow.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 4,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 7
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.cow",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\cow_v1.0.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cow\\resource_pack\\models\\entity\\cow_v1.0.geo.json",
+      "relativePath": "models/entity/cow_v1.0.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_cow.cow.setup.v1.0",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\cow.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cow\\resource_pack\\animations\\cow.animation.json",
+      "relativePath": "animations/cow.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_cow.quadruped.walk",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\quadruped.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cow\\resource_pack\\animations\\quadruped.animation.json",
+      "relativePath": "animations/quadruped.animation.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_cow.common.look_at_target",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\look_at_target.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cow\\resource_pack\\animations\\look_at_target.animation.json",
+      "relativePath": "animations/look_at_target.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.cow",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\cow.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cow\\resource_pack\\render_controllers\\cow.render_controllers.json",
+      "relativePath": "render_controllers/cow.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/cow/cow",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cow\\cow.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cow\\resource_pack\\textures\\entity\\ruby\\cow\\cow.png",
+      "relativePath": "textures/entity/ruby/cow/cow.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_cow",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\cow.v1.0.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cow\\resource_pack\\entity\\ruby_cow.entity.json",
+      "relativePath": "entity/ruby_cow.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/cow/cow",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\cow\\cow.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\cow\\resource_pack\\textures\\entity\\ruby\\cow\\cow.png",
+      "texturePath": "textures/entity/ruby/cow/cow"
+    }
+  ]
+}

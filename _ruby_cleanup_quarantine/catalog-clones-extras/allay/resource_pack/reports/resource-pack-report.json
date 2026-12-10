@@ -1,0 +1,58 @@
+{
+  "identifier": "orespawn:ruby_allay",
+  "originalIdentifier": "minecraft:allay",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\allay\\resource_pack\\entity\\ruby_allay.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 6,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 5
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.ruby_allay.allay",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\allay.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\allay\\resource_pack\\models\\entity\\allay.geo.json",
+      "relativePath": "models/entity/allay.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_allay.allay.idle",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\allay.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\allay\\resource_pack\\animations\\allay.animation.json",
+      "relativePath": "animations/allay.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.allay",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\allay.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\allay\\resource_pack\\render_controllers\\allay.render_controllers.json",
+      "relativePath": "render_controllers/allay.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/allay/allay",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\allay\\allay.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\allay\\resource_pack\\textures\\entity\\ruby\\allay\\allay.png",
+      "relativePath": "textures/entity/ruby/allay/allay.png"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_allay",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\allay.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\allay\\resource_pack\\entity\\ruby_allay.entity.json",
+      "relativePath": "entity/ruby_allay.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/allay/allay",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\allay\\allay.png",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\allay\\resource_pack\\textures\\entity\\ruby\\allay\\allay.png",
+      "texturePath": "textures/entity/ruby/allay/allay"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "identifier": "orespawn:ruby_magma_cube",
+  "originalIdentifier": "minecraft:magma_cube",
+  "entityOutput": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\magma_cube\\resource_pack\\entity\\ruby_magma_cube.entity.json",
+  "summary": {
+    "geometries": 1,
+    "animations": 1,
+    "animationControllers": 0,
+    "renderControllers": 1,
+    "copiedTextures": 1,
+    "copiedFiles": 5
+  },
+  "copiedFiles": [
+    {
+      "category": "geometry",
+      "identifier": "geometry.magma_cube_v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\models\\entity\\magma_cube_v2.geo.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\magma_cube\\resource_pack\\models\\entity\\magma_cube_v2.geo.json",
+      "relativePath": "models/entity/magma_cube_v2.geo.json"
+    },
+    {
+      "category": "animations",
+      "identifier": "animation.ruby_magma_cube.magma_cube.move",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\animations\\magma_cube.animation.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\magma_cube\\resource_pack\\animations\\magma_cube.animation.json",
+      "relativePath": "animations/magma_cube.animation.json"
+    },
+    {
+      "category": "render_controllers",
+      "identifier": "controller.render.ruby_magma_cube.magma_cube",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\render_controllers\\magma_cube.render_controllers.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\magma_cube\\resource_pack\\render_controllers\\magma_cube.render_controllers.json",
+      "relativePath": "render_controllers/magma_cube.render_controllers.json"
+    },
+    {
+      "category": "texture",
+      "identifier": "textures/entity/slime/magmacube_v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\slime\\magmacube_v2.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\magma_cube\\resource_pack\\textures\\entity\\ruby\\magma_cube\\magmacube_v2.tga",
+      "relativePath": "textures/entity/ruby/magma_cube/magmacube_v2.tga"
+    },
+    {
+      "category": "client_entity",
+      "identifier": "orespawn:ruby_magma_cube",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\entity\\magma_cube.entity.json",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\magma_cube\\resource_pack\\entity\\ruby_magma_cube.entity.json",
+      "relativePath": "entity/ruby_magma_cube.entity.json"
+    }
+  ],
+  "textures": [
+    {
+      "identifier": "textures/entity/slime/magmacube_v2",
+      "source": "C:\\Users\\Crist\\Downloads\\bedrock-samples-v1.26.60.5-full\\resource_pack\\textures\\entity\\slime\\magmacube_v2.tga",
+      "destination": "C:\\Users\\Crist\\Documents\\MinecraftProjects\\OrespawnReborn\\tools\\ruby-generator\\output\\catalog-clones\\magma_cube\\resource_pack\\textures\\entity\\ruby\\magma_cube\\magmacube_v2.tga",
+      "texturePath": "textures/entity/ruby/magma_cube/magmacube_v2"
+    }
+  ]
+}
