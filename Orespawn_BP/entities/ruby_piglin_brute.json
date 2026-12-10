@@ -26,47 +26,7 @@
                     {
                       "test": "is_family",
                       "subject": "other",
-                      "value": "husk"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
-                      "value": "drowned"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
-                      "value": "zombie_villager"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
-                      "value": "zoglin"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
                       "value": "skeleton"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
-                      "value": "stray"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
-                      "value": "bogged"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
-                      "value": "wither_skeleton"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
-                      "value": "parched"
                     },
                     {
                       "test": "is_family",
@@ -101,11 +61,6 @@
                     {
                       "test": "is_family",
                       "subject": "other",
-                      "value": "witch"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
                       "value": "blaze"
                     },
                     {
@@ -117,11 +72,6 @@
                       "test": "is_family",
                       "subject": "other",
                       "value": "guardian"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
-                      "value": "elderguardian"
                     },
                     {
                       "test": "is_family",
@@ -161,6 +111,11 @@
                     {
                       "test": "is_family",
                       "subject": "other",
+                      "value": "zoglin"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
                       "value": "ravager"
                     },
                     {
@@ -171,32 +126,22 @@
                     {
                       "test": "is_family",
                       "subject": "other",
-                      "value": "piglin_brute"
+                      "value": "witch"
                     },
                     {
                       "test": "is_family",
                       "subject": "other",
-                      "value": "wither"
+                      "value": "parched"
                     },
                     {
                       "test": "is_family",
                       "subject": "other",
-                      "value": "enderdragon"
+                      "value": "zombie_nautilus"
                     },
                     {
                       "test": "is_family",
                       "subject": "other",
-                      "value": "boss"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
-                      "value": "orespawn_boss"
-                    },
-                    {
-                      "test": "is_family",
-                      "subject": "other",
-                      "value": "orespawn_hostile"
+                      "value": "creaking"
                     }
                   ]
                 },
@@ -211,6 +156,90 @@
                   "subject": "other",
                   "operator": "!=",
                   "value": "orespawn_ruby_ally"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "orespawn_boss"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "boss"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "enderman"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "piglin"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "zombie_pigman"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "irongolem"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "snowgolem"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "villager"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "wandering_trader"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "wolf"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "bee"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "polar_bear"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "dolphin"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "goat"
                 }
               ]
             }
@@ -357,47 +386,7 @@
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "husk"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "drowned"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "zombie_villager"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "zoglin"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
                         "value": "skeleton"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "stray"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "bogged"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "wither_skeleton"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "parched"
                       },
                       {
                         "test": "is_family",
@@ -432,11 +421,6 @@
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "witch"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
                         "value": "blaze"
                       },
                       {
@@ -448,11 +432,6 @@
                         "test": "is_family",
                         "subject": "other",
                         "value": "guardian"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "elderguardian"
                       },
                       {
                         "test": "is_family",
@@ -492,6 +471,11 @@
                       {
                         "test": "is_family",
                         "subject": "other",
+                        "value": "zoglin"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
                         "value": "ravager"
                       },
                       {
@@ -502,32 +486,22 @@
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "piglin_brute"
+                        "value": "witch"
                       },
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "wither"
+                        "value": "parched"
                       },
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "enderdragon"
+                        "value": "zombie_nautilus"
                       },
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "boss"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "orespawn_boss"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "orespawn_hostile"
+                        "value": "creaking"
                       }
                     ]
                   },
@@ -542,6 +516,90 @@
                     "subject": "other",
                     "operator": "!=",
                     "value": "orespawn_ruby_ally"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "orespawn_boss"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "boss"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "enderman"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "piglin"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "zombie_pigman"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "irongolem"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "snowgolem"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "villager"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "wandering_trader"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "wolf"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "bee"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "polar_bear"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "dolphin"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "goat"
                   }
                 ]
               },
@@ -561,47 +619,7 @@
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "husk"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "drowned"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "zombie_villager"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "zoglin"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
                         "value": "skeleton"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "stray"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "bogged"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "wither_skeleton"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "parched"
                       },
                       {
                         "test": "is_family",
@@ -636,11 +654,6 @@
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "witch"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
                         "value": "blaze"
                       },
                       {
@@ -652,11 +665,6 @@
                         "test": "is_family",
                         "subject": "other",
                         "value": "guardian"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "elderguardian"
                       },
                       {
                         "test": "is_family",
@@ -696,6 +704,11 @@
                       {
                         "test": "is_family",
                         "subject": "other",
+                        "value": "zoglin"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
                         "value": "ravager"
                       },
                       {
@@ -706,32 +719,22 @@
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "piglin_brute"
+                        "value": "witch"
                       },
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "wither"
+                        "value": "parched"
                       },
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "enderdragon"
+                        "value": "zombie_nautilus"
                       },
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "boss"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "orespawn_boss"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "orespawn_hostile"
+                        "value": "creaking"
                       }
                     ]
                   },
@@ -746,6 +749,90 @@
                     "subject": "other",
                     "operator": "!=",
                     "value": "orespawn_ruby_ally"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "orespawn_boss"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "boss"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "enderman"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "piglin"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "zombie_pigman"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "irongolem"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "snowgolem"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "villager"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "wandering_trader"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "wolf"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "bee"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "polar_bear"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "dolphin"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "goat"
                   }
                 ]
               },
@@ -783,47 +870,7 @@
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "husk"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "drowned"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "zombie_villager"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "zoglin"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
                         "value": "skeleton"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "stray"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "bogged"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "wither_skeleton"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "parched"
                       },
                       {
                         "test": "is_family",
@@ -858,11 +905,6 @@
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "witch"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
                         "value": "blaze"
                       },
                       {
@@ -874,11 +916,6 @@
                         "test": "is_family",
                         "subject": "other",
                         "value": "guardian"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "elderguardian"
                       },
                       {
                         "test": "is_family",
@@ -918,6 +955,11 @@
                       {
                         "test": "is_family",
                         "subject": "other",
+                        "value": "zoglin"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
                         "value": "ravager"
                       },
                       {
@@ -928,32 +970,22 @@
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "piglin_brute"
+                        "value": "witch"
                       },
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "wither"
+                        "value": "parched"
                       },
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "enderdragon"
+                        "value": "zombie_nautilus"
                       },
                       {
                         "test": "is_family",
                         "subject": "other",
-                        "value": "boss"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "orespawn_boss"
-                      },
-                      {
-                        "test": "is_family",
-                        "subject": "other",
-                        "value": "orespawn_hostile"
+                        "value": "creaking"
                       }
                     ]
                   },
@@ -968,6 +1000,90 @@
                     "subject": "other",
                     "operator": "!=",
                     "value": "orespawn_ruby_ally"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "orespawn_boss"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "boss"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "enderman"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "piglin"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "zombie_pigman"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "irongolem"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "snowgolem"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "villager"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "wandering_trader"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "wolf"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "bee"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "polar_bear"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "dolphin"
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "goat"
                   }
                 ]
               }
@@ -1087,12 +1203,13 @@
       "become_calm_event": {
         "add": {
           "component_groups": [
+            "angry",
             "alert_for_attack_targets"
           ]
         },
         "remove": {
           "component_groups": [
-            "angry"
+            "take_target_as_response_to_block_break"
           ]
         }
       },
@@ -1105,11 +1222,6 @@
       },
       "important_block_destroyed_event": {
         "add": {
-          "component_groups": [
-            "take_target_as_response_to_block_break"
-          ]
-        },
-        "remove": {
           "component_groups": [
             "alert_for_attack_targets"
           ]
@@ -1132,10 +1244,10 @@
       "minecraft:entity_spawned": {
         "add": {
           "component_groups": [
-            "zombification_sensor",
             "alert_for_attack_targets",
             "melee_unit",
-            "go_back_to_spawn"
+            "go_back_to_spawn",
+            "angry"
           ]
         }
       },
