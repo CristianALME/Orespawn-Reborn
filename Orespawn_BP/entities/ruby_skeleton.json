@@ -529,17 +529,6 @@
         "priority": 6,
         "speed_multiplier": 1
       },
-      "minecraft:behavior.ranged_attack": {
-        "attack_interval": {
-          "min": 3,
-          "max": 3
-        },
-        "attack_range": {
-          "min": 0,
-          "max": 15
-        },
-        "priority": 0
-      },
       "minecraft:breathable": {
         "breathes_water": true,
         "suffocate_time": 0,
@@ -872,9 +861,6 @@
           }
         ],
         "singular_pickup": true
-      },
-      "minecraft:shooter": {
-        "def": "minecraft:arrow"
       },
       "minecraft:type_family": {
         "family": [

@@ -485,7 +485,7 @@
                 }
               ]
             },
-            "max_dist": 8
+            "max_dist": 25
           }
         ],
         "priority": 2,
@@ -561,6 +561,10 @@
           "arthropod",
           "orespawn_ruby_ally"
         ]
+      },
+      "minecraft:behavior.melee_box_attack": {
+        "track_target": true,
+        "priority": 4
       }
     },
     "component_groups": {
@@ -574,10 +578,6 @@
             "target": "self"
           },
           "duration": -1
-        },
-        "minecraft:behavior.melee_box_attack": {
-          "track_target": true,
-          "priority": 4
         },
         "minecraft:behavior.silverfish_wake_up_friends": {
           "priority": 1

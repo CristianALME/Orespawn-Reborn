@@ -367,502 +367,250 @@
           "monster",
           "orespawn_ruby_ally"
         ]
+      },
+      "minecraft:behavior.nearest_prioritized_attackable_target": {
+        "entity_types": [
+          {
+            "filters": {
+              "all_of": [
+                {
+                  "any_of": [
+                    {
+                      "subject": "other",
+                      "value": "zombie",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "skeleton",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "creeper",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "spider",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "cavespider",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "silverfish",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "endermite",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "illager",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "blaze",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "ghast",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "guardian",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "magmacube",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "slime",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "phantom",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "vex",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "warden",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "breeze",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "hoglin",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "zoglin",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "ravager",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "shulker",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "witch",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "parched",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "zombie_nautilus",
+                      "test": "is_family"
+                    },
+                    {
+                      "subject": "other",
+                      "value": "creaking",
+                      "test": "is_family"
+                    }
+                  ]
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "player",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "orespawn_ruby_ally",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "orespawn_boss",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "boss",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "enderman",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "piglin",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "zombie_pigman",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "irongolem",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "snowgolem",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "villager",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "wandering_trader",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "wolf",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "bee",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "polar_bear",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "dolphin",
+                  "test": "is_family"
+                },
+                {
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "goat",
+                  "test": "is_family"
+                }
+              ]
+            },
+            "max_dist": 25
+          }
+        ],
+        "must_see": true,
+        "persist_time": 5,
+        "within_radius": 25,
+        "priority": 2,
+        "reselect_targets": true
       }
     },
     "component_groups": {
-      "alert_for_attack_targets": {
-        "minecraft:behavior.nearest_prioritized_attackable_target": {
-          "entity_types": [
-            {
-              "filters": {
-                "all_of": [
-                  {
-                    "any_of": [
-                      {
-                        "subject": "other",
-                        "value": "zombie",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "skeleton",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "creeper",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "spider",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "cavespider",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "silverfish",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "endermite",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "illager",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "blaze",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "ghast",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "guardian",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "magmacube",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "slime",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "phantom",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "vex",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "warden",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "breeze",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "hoglin",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "zoglin",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "ravager",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "shulker",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "witch",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "parched",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "zombie_nautilus",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "creaking",
-                        "test": "is_family"
-                      }
-                    ]
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "player",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "orespawn_ruby_ally",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "orespawn_boss",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "boss",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "enderman",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "piglin",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "zombie_pigman",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "irongolem",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "snowgolem",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "villager",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "wandering_trader",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "wolf",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "bee",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "polar_bear",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "dolphin",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "goat",
-                    "test": "is_family"
-                  }
-                ]
-              },
-              "max_dist": 25
-            }
-          ],
-          "must_see": true,
-          "persist_time": 5,
-          "within_radius": 25,
-          "priority": 2,
-          "reselect_targets": true
-        }
-      },
-      "become_zombie": {
-        "minecraft:transformation": {
-          "into": "minecraft:zombie_pigman",
-          "keep_level": true,
-          "preserve_equipment": true,
-          "transformation_sound": "converted_to_zombified"
-        }
-      },
-      "take_target_as_response_to_block_break": {
-        "minecraft:behavior.nearest_attackable_target": {
-          "entity_types": [
-            {
-              "filters": {
-                "all_of": [
-                  {
-                    "any_of": [
-                      {
-                        "subject": "other",
-                        "value": "zombie",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "skeleton",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "creeper",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "spider",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "cavespider",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "silverfish",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "endermite",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "illager",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "blaze",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "ghast",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "guardian",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "magmacube",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "slime",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "phantom",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "vex",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "warden",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "breeze",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "hoglin",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "zoglin",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "ravager",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "shulker",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "witch",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "parched",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "zombie_nautilus",
-                        "test": "is_family"
-                      },
-                      {
-                        "subject": "other",
-                        "value": "creaking",
-                        "test": "is_family"
-                      }
-                    ]
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "player",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "orespawn_ruby_ally",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "orespawn_boss",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "boss",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "enderman",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "piglin",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "zombie_pigman",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "irongolem",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "snowgolem",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "villager",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "wandering_trader",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "wolf",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "bee",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "polar_bear",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "dolphin",
-                    "test": "is_family"
-                  },
-                  {
-                    "subject": "other",
-                    "operator": "!=",
-                    "value": "goat",
-                    "test": "is_family"
-                  }
-                ]
-              },
-              "max_dist": 25
-            }
-          ],
-          "priority": 2,
-          "within_radius": 25,
-          "reselect_targets": true,
-          "persist_time": 5
-        }
-      },
       "angry": {
         "minecraft:angry": {
           "angry_sound": "angry",
@@ -881,19 +629,6 @@
           "sound_interval": {
             "range_max": 5,
             "range_min": 2
-          }
-        }
-      },
-      "zombification_sensor": {
-        "minecraft:environment_sensor": {
-          "triggers": {
-            "event": "start_zombification_event",
-            "filters": {
-              "operator": "==",
-              "test": "in_nether",
-              "subject": "self",
-              "value": false
-            }
           }
         }
       },
@@ -925,42 +660,9 @@
         "minecraft:variant": {
           "value": 1
         }
-      },
-      "start_zombification": {
-        "minecraft:environment_sensor": {
-          "triggers": {
-            "event": "stop_zombification_event",
-            "filters": {
-              "operator": "==",
-              "test": "in_nether",
-              "subject": "self",
-              "value": true
-            }
-          }
-        },
-        "minecraft:is_shaking": {},
-        "minecraft:timer": {
-          "looping": false,
-          "time": 15,
-          "time_down_event": {
-            "event": "become_zombie_event"
-          }
-        }
       }
     },
     "events": {
-      "stop_zombification_event": {
-        "add": {
-          "component_groups": [
-            "zombification_sensor"
-          ]
-        },
-        "remove": {
-          "component_groups": [
-            "start_zombification"
-          ]
-        }
-      },
       "become_calm_event": {
         "sequence": [
           {
@@ -973,14 +675,7 @@
           {
             "add": {
               "component_groups": [
-                "angry",
-                "alert_for_attack_targets"
-              ]
-            },
-            "remove": {
-              "component_groups": [
-                "take_target_as_response_to_block_break",
-                "attack_cooldown"
+                "angry"
               ]
             }
           }
@@ -990,20 +685,6 @@
         "add": {
           "component_groups": [
             "angry"
-          ]
-        }
-      },
-      "important_block_destroyed_event": {
-        "add": {
-          "component_groups": [
-            "alert_for_attack_targets"
-          ]
-        }
-      },
-      "become_zombie_event": {
-        "add": {
-          "component_groups": [
-            "become_zombie"
           ]
         }
       },
@@ -1017,22 +698,9 @@
       "minecraft:entity_spawned": {
         "add": {
           "component_groups": [
-            "alert_for_attack_targets",
             "melee_unit",
             "go_back_to_spawn",
             "angry"
-          ]
-        }
-      },
-      "start_zombification_event": {
-        "add": {
-          "component_groups": [
-            "start_zombification"
-          ]
-        },
-        "remove": {
-          "component_groups": [
-            "zombification_sensor"
           ]
         }
       }
