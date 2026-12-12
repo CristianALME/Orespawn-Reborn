@@ -1,4 +1,4 @@
-
+﻿
 import { initializeCore } from "./systems/core.js";
 import { initializeProgression } from "./systems/progression.js";
 import { initializeAttributes } from "./systems/attributes.js";
@@ -17,11 +17,12 @@ import { initializeProduction } from "./systems/production.js";
 import { initializeSpecialMaterialSources } from "./systems/specialMaterialSources.js";
 import { initializeAlloyCatalog } from "./systems/alloyCatalog.js";
 import { initializeFenixia } from "./systems/fenixia.js";
-import { initializeWeaponAbilities } from "./systems/weaponAbilities.js";
+import { initializeSwordAbilities } from "./systems/weapons/index.js";
 import { initializeRubyKillHistory } from "./systems/rubyKillHistory.js";
+import { initializeRubyGuardianBeam } from "./systems/rubyGuardianBeam.js";
 
 // ======================================
-// MÓDULO 1 - RPG
+// MÃ“DULO 1 - RPG
 // ======================================
 
 initializeCore();
@@ -33,11 +34,12 @@ initializeSpecialMaterialSources();
 initializeKillRewards();
 initializeAdventurerBook();
 initializeFenixia();
-initializeWeaponAbilities();
+initializeSwordAbilities();
 initializeRubyKillHistory();
+initializeRubyGuardianBeam();
 
 // ======================================
-// MÓDULO 2 - FABRICACIÓN Y MATERIALES
+// MÃ“DULO 2 - FABRICACIÃ“N Y MATERIALES
 // ======================================
 
 initializeMaterialCatalog();
@@ -49,5 +51,6 @@ initializeCraftingStations();
 initializeAlloyCatalog();
 
 console.warn(
-    "[Orespawn Reborn] Todos los módulos han sido inicializados."
+    "[Orespawn Reborn] Todos los mÃ³dulos han sido inicializados."
 );
+

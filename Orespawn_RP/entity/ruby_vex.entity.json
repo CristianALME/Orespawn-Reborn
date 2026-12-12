@@ -1,5 +1,5 @@
 {
-  "format_version": "1.8.0",
+  "format_version": "1.26.0",
   "minecraft:client_entity": {
     "description": {
       "identifier": "orespawn:ruby_vex",
@@ -7,8 +7,8 @@
         "default": "vex"
       },
       "textures": {
-        "default": "textures/entity/ruby/vex/vex",
-        "charging": "textures/entity/ruby/vex/vex_charging"
+        "default": "textures/entity/ruby/vex/vex_ruby",
+        "charging": "textures/entity/ruby/vex/vex_ruby_charging"
       },
       "geometry": {
         "default": "geometry.vex"
@@ -17,82 +17,68 @@
         "pre_animation": [
           "variable.tcos0 = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;"
         ],
-        "scale": "0.4"
+        "scale": "0.4",
+        "animate": [
+          "humanoid_base_pose_controller",
+          "look_at_target",
+          "move_controller",
+          "riding",
+          "holding_controller",
+          "brandish_spear_controller",
+          "charging_controller",
+          "attack",
+          "sneaking_controller",
+          "bob_controller",
+          "damage_nearby_mobs_controller",
+          "bow_and_arrow_controller",
+          "swimming_controller",
+          "use_item_progress_controller",
+          "vex_move_controller"
+        ]
       },
       "animations": {
-        "humanoid_base_pose": "animation.ruby_vex.humanoid.base_pose.v1.0",
-        "look_at_target_default": "animation.ruby_vex.humanoid.look_at_target.default.v1.0",
-        "look_at_target_gliding": "animation.ruby_vex.humanoid.look_at_target.gliding.v1.0",
-        "look_at_target_swimming": "animation.ruby_vex.humanoid.look_at_target.swimming.v1.0",
-        "move": "animation.ruby_vex.humanoid.move.v1.0",
-        "riding.arms": "animation.ruby_vex.humanoid.riding.arms.v1.0",
-        "riding.legs": "animation.ruby_vex.humanoid.riding.legs.v1.0",
-        "holding": "animation.ruby_vex.humanoid.holding.v1.0",
-        "brandish_spear": "animation.ruby_vex.humanoid.brandish_spear.v1.0",
-        "charging": "animation.ruby_vex.humanoid.charging.v1.0",
-        "attack.rotations": "animation.ruby_vex.humanoid.attack.rotations.v1.0",
-        "sneaking": "animation.ruby_vex.humanoid.sneaking.v1.0",
-        "bob": "animation.ruby_vex.humanoid.bob.v1.0",
-        "damage_nearby_mobs": "animation.ruby_vex.humanoid.damage_nearby_mobs.v1.0",
-        "bow_and_arrow": "animation.ruby_vex.humanoid.bow_and_arrow.v1.0",
-        "swimming": "animation.ruby_vex.humanoid.swimming.v1.0",
-        "use_item_progress": "animation.ruby_vex.humanoid.use_item_progress.v1.0",
-        "vex_move": "animation.vex.move"
+        "humanoid_base_pose": "animation.humanoid.base_pose",
+        "look_at_target_default": "animation.humanoid.look_at_target.default",
+        "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+        "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+        "move": "animation.humanoid.move",
+        "riding.arms": "animation.humanoid.riding.arms",
+        "riding.legs": "animation.humanoid.riding.legs",
+        "holding": "animation.humanoid.holding",
+        "brandish_spear": "animation.humanoid.brandish_spear",
+        "charging": "animation.humanoid.charging",
+        "attack.rotations": "animation.humanoid.attack.rotations",
+        "sneaking": "animation.humanoid.sneaking",
+        "bob": "animation.humanoid.bob",
+        "damage_nearby_mobs": "animation.humanoid.damage_nearby_mobs",
+        "bow_and_arrow": "animation.humanoid.bow_and_arrow",
+        "swimming": "animation.humanoid.swimming",
+        "use_item_progress": "animation.humanoid.use_item_progress",
+        "vex_move": "animation.vex.move",
+        "humanoid_base_pose_controller": "controller.animation.humanoid.base_pose",
+        "look_at_target": "controller.animation.humanoid.look_at_target",
+        "move_controller": "controller.animation.humanoid.move",
+        "riding": "controller.animation.humanoid.riding",
+        "holding_controller": "controller.animation.humanoid.holding",
+        "brandish_spear_controller": "controller.animation.humanoid.brandish_spear",
+        "charging_controller": "controller.animation.humanoid.charging",
+        "attack": "controller.animation.humanoid.attack",
+        "sneaking_controller": "controller.animation.humanoid.sneaking",
+        "bob_controller": "controller.animation.humanoid.bob",
+        "damage_nearby_mobs_controller": "controller.animation.humanoid.damage_nearby_mobs",
+        "bow_and_arrow_controller": "controller.animation.humanoid.bow_and_arrow",
+        "swimming_controller": "controller.animation.humanoid.swimming",
+        "use_item_progress_controller": "controller.animation.humanoid.use_item_progress",
+        "vex_move_controller": "controller.animation.vex.move"
       },
-      "animation_controllers": [
-        {
-          "humanoid_base_pose": "controller.animation.humanoid.base_pose"
-        },
-        {
-          "look_at_target": "controller.animation.humanoid.look_at_target"
-        },
-        {
-          "move": "controller.animation.humanoid.move"
-        },
-        {
-          "riding": "controller.animation.humanoid.riding"
-        },
-        {
-          "holding": "controller.animation.humanoid.holding"
-        },
-        {
-          "brandish_spear": "controller.animation.humanoid.brandish_spear"
-        },
-        {
-          "charging": "controller.animation.humanoid.charging"
-        },
-        {
-          "attack": "controller.animation.humanoid.attack"
-        },
-        {
-          "sneaking": "controller.animation.humanoid.sneaking"
-        },
-        {
-          "bob": "controller.animation.humanoid.bob"
-        },
-        {
-          "damage_nearby_mobs": "controller.animation.humanoid.damage_nearby_mobs"
-        },
-        {
-          "bow_and_arrow": "controller.animation.humanoid.bow_and_arrow"
-        },
-        {
-          "swimming": "controller.animation.humanoid.swimming"
-        },
-        {
-          "use_item_progress": "controller.animation.humanoid.use_item_progress"
-        },
-        {
-          "vex_move": "controller.animation.vex.move"
-        }
-      ],
       "render_controllers": [
-        "controller.render.ruby_vex.vex"
+        "controller.render.ruby_vex"
       ],
       "spawn_egg": {
         "texture": "spawn_egg",
         "texture_index": 41
-      }
+      },
+      "enable_attachables": true
     }
   }
 }

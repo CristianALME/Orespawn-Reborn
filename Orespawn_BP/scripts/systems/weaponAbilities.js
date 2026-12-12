@@ -1,4 +1,3 @@
-
 import { system } from "@minecraft/server";
 import { resurrectRubyEnemies } from "./rubyResurrection.js";
 
@@ -13,43 +12,39 @@ const RUBY_BLEED = {
     duration: 4
 };
 
-// Entidades que ya están sufriendo hemorragia.
 const activeBleeds = new Map();
 
 // ======================================
-// PASIVA: HEMORRAGIA
+// CONFIGURACIÓN DE SAPPHIRE
+// ======================================
+
+const SAPPHIRE_FREEZE = {
+    duration: 40,
+    particleInterval: 5,
+    particlesPerBurst: 3
+};
+
+const activeFreezes = new Map();
+
+// ======================================
+// PASIVA: HEMORRAGIA DE RUBY
 // ======================================
 
 function applyRubyBleed(event) {
+    if (event.itemStack?.typeId !== "orespawn:ruby_sword") {
+        return;
+    }
+
     const attacker = event.attackingEntity;
     const target = event.hitEntity;
 
-    if (!attacker || attacker.typeId !== "minecraft:player") {
-        return;
-    }
+    if (!attacker || attacker.typeId !== "minecraft:player") return;
+    if (!target || !target.isValid) return;
+    if (target.typeId === "minecraft:player") return;
+    if (event.hadEffect === false) return;
 
-    if (!target || !target.isValid) {
-        return;
-    }
-
-    // Ruby no provoca hemorragia en jugadores.
-    if (target.typeId === "minecraft:player") {
-        return;
-    }
-
-    if (event.hadEffect === false) {
-        return;
-    }
-
-    // Probabilidad de activación.
-    if (Math.random() >= RUBY_BLEED.chance) {
-        return;
-    }
-
-    // Evitamos acumular hemorragias sobre el mismo objetivo.
-    if (activeBleeds.has(target.id)) {
-        return;
-    }
+    if (Math.random() >= RUBY_BLEED.chance) return;
+    if (activeBleeds.has(target.id)) return;
 
     attacker.sendMessage("§c¡HEMORRAGIA! §7Ruby ha provocado sangrado.");
     spawnRubyBloodParticles(target, 12);
@@ -68,10 +63,7 @@ function applyRubyBleed(event) {
             target.applyDamage(RUBY_BLEED.damage);
             spawnRubyBloodParticles(target, 4);
         } catch (error) {
-            console.warn(
-                `[Orespawn] Error aplicando hemorragia: ${error}`
-            );
-
+            console.warn(`[Orespawn] Error aplicando hemorragia: ${error}`);
             system.clearRun(intervalId);
             activeBleeds.delete(target.id);
             return;
@@ -89,7 +81,7 @@ function applyRubyBleed(event) {
 }
 
 // ======================================
-// EFECTO VISUAL: SANGRE DE RUBY
+// PARTÍCULAS DE RUBY
 // ======================================
 
 function spawnRubyBloodParticles(target, amount = 4) {
@@ -110,27 +102,107 @@ function spawnRubyBloodParticles(target, amount = 4) {
                 position
             );
         } catch (error) {
+            console.warn(`[Orespawn] Error creando partículas de Ruby: ${error}`);
+        }
+    }
+}
+
+// ======================================
+// PASIVA: CONGELACIÓN DE SAPPHIRE
+// ======================================
+
+function applySapphireFreeze(event) {
+    if (event.itemStack?.typeId !== "orespawn:sapphire_sword") {
+        return;
+    }
+
+    const attacker = event.attackingEntity;
+    const target = event.hitEntity;
+
+    if (!attacker || attacker.typeId !== "minecraft:player") return;
+    if (!target || !target.isValid) return;
+
+    try {
+        target.addEffect(
+            "minecraft:freezing",
+            SAPPHIRE_FREEZE.duration
+        );
+
+        // Reinicia el temporizador si el objetivo ya estaba congelado.
+        activeFreezes.set(target.id, {
+            target,
+            remaining: SAPPHIRE_FREEZE.duration
+        });
+
+    } catch (error) {
+        console.warn(
+            `[Orespawn] No se pudo congelar ${target.typeId}: ${error}`
+        );
+    }
+}
+
+// ======================================
+// PARTÍCULAS DE HIELO
+// ======================================
+
+function spawnSapphireParticles(target) {
+    if (!target.isValid) return;
+
+    const origin = target.location;
+
+    for (let i = 0; i < SAPPHIRE_FREEZE.particlesPerBurst; i++) {
+        const position = {
+            x: origin.x + (Math.random() - 0.5) * 0.9,
+            y: origin.y + 0.3 + Math.random() * 1.5,
+            z: origin.z + (Math.random() - 0.5) * 0.9
+        };
+
+        try {
+            target.dimension.spawnParticle(
+                "minecraft:snowflake_particle",
+                position
+            );
+        } catch (error) {
             console.warn(
-                `[Orespawn] Error creando partículas de Ruby: ${error}`
+                `[Orespawn] Error creando partículas de Sapphire: ${error}`
             );
         }
     }
 }
 
 // ======================================
-// ACTIVA: RESURRECCIÓN CARMESÍ
+// CONTROL DE CONGELACIÓN
 // ======================================
 
+system.runInterval(() => {
+    for (const [entityId, freeze] of activeFreezes) {
+        if (!freeze.target.isValid) {
+            activeFreezes.delete(entityId);
+            continue;
+        }
+
+        freeze.remaining -= SAPPHIRE_FREEZE.particleInterval;
+
+        spawnSapphireParticles(freeze.target);
+
+        if (freeze.remaining <= 0) {
+            activeFreezes.delete(entityId);
+        }
+    }
+}, SAPPHIRE_FREEZE.particleInterval);
+
 // ======================================
-// ACTIVA: RESURRECCIÓN CARMESÍ
+// ACTIVA: RESURRECCIÓN CARMESÍ DE RUBY
 // ======================================
 
 function handleWeaponUse(event) {
-    const player = event.source;
-
-    if (!player || player.typeId !== "minecraft:player") {
+    if (event.itemStack?.typeId !== "orespawn:ruby_sword") {
         return;
     }
+
+    const player = event.source;
+
+    if (!player || player.typeId !== "minecraft:player") return;
 
     resurrectRubyEnemies(player);
 }
@@ -145,12 +217,15 @@ export function initializeWeaponAbilities() {
             "orespawn:weapon_abilities",
             {
                 onUse: handleWeaponUse,
-                onHitEntity: applyRubyBleed
+                onHitEntity(event) {
+                    applyRubyBleed(event);
+                    applySapphireFreeze(event);
+                }
             }
         );
 
         console.warn(
-            "[Orespawn] Motor de habilidades registrado correctamente."
+            "[Orespawn] Habilidades Ruby y Sapphire registradas."
         );
     });
 }

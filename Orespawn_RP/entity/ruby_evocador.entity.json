@@ -1,0 +1,44 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_evocador",
+      "materials": {
+        "default": "evoker"
+      },
+      "textures": {
+        "default": "textures/entity/ruby/evocation_illager/evoker"
+      },
+      "geometry": {
+        "default": "geometry.evoker"
+      },
+      "scripts": {
+        "scale": "0.9375",
+        "animate": [
+          "general_controller",
+          "move_controller"
+        ]
+      },
+      "animations": {
+        "general": "animation.evoker.general",
+        "casting": "animation.evoker.casting",
+        "look_at_target": "animation.humanoid.look_at_target.default",
+        "move": "animation.villager.move",
+        "riding.legs": "animation.humanoid.riding.legs",
+        "controller_riding": "controller.animation.humanoid.riding_legs_only",
+        "general_controller": "controller.animation.evoker.general",
+        "move_controller": "controller.animation.villager.move"
+      },
+      "particle_effects": {
+        "spell": "minecraft:evoker_spell"
+      },
+      "render_controllers": [
+        "controller.render.ruby_evocador"
+      ],
+      "spawn_egg": {
+        "texture": "spawn_egg",
+        "texture_index": 40
+      }
+    }
+  }
+}

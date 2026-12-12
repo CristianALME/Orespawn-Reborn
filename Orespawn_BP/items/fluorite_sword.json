@@ -23,7 +23,8 @@
       },
       "minecraft:max_stack_size": 1,
       "minecraft:damage": 6,
-      "minecraft:hand_equipped": true
+      "minecraft:hand_equipped": true,
+      "orespawn:fluorite_sword_abilities": {}
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "format_version": "1.8.0",
+  "format_version": "1.26.0",
   "minecraft:client_entity": {
     "description": {
       "identifier": "orespawn:ruby_ghast",
@@ -11,23 +11,24 @@
         "shooting": "textures/entity/ruby/ghast/ghast_shooting"
       },
       "geometry": {
-        "default": "geometry.ruby_ghast.ghast"
+        "default": "geometry.ghast"
       },
       "spawn_egg": {
         "texture": "spawn_egg_ghast"
       },
       "animations": {
-        "move": "animation.ruby_ghast.ghast.move",
-        "scale": "animation.ghast.scale"
+        "move": "animation.ghast.move",
+        "scale": "animation.ghast.scale",
+        "move_controller": "controller.animation.ghast.move"
       },
-      "animation_controllers": [
-        {
-          "move": "controller.animation.ghast.move"
-        }
-      ],
       "render_controllers": [
-        "controller.render.ruby_ghast.ghast"
-      ]
+        "controller.render.ruby_ghast"
+      ],
+      "scripts": {
+        "animate": [
+          "move_controller"
+        ]
+      }
     }
   }
 }

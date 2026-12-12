@@ -1,5 +1,5 @@
 {
-  "format_version": "1.8.0",
+  "format_version": "1.26.0",
   "minecraft:client_entity": {
     "description": {
       "identifier": "orespawn:ruby_endermite",
@@ -13,18 +13,19 @@
         "default": "geometry.endermite"
       },
       "animations": {
-        "move": "animation.ruby_endermite.endermite.move"
+        "move": "animation.endermite.move",
+        "move_controller": "controller.animation.endermite.move"
       },
-      "animation_controllers": [
-        {
-          "move": "controller.animation.endermite.move"
-        }
-      ],
       "render_controllers": [
-        "controller.render.ruby_endermite.endermite"
+        "controller.render.ruby_endermite"
       ],
       "spawn_egg": {
         "texture": "spawn_egg_endermite"
+      },
+      "scripts": {
+        "animate": [
+          "move_controller"
+        ]
       }
     }
   }

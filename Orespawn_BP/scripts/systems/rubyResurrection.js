@@ -25,14 +25,54 @@ const SPAWN_OFFSETS = [
 // VARIANTES PERSONALIZADAS DE RUBY
 // ======================================
 
+// Solo se resucitan las criaturas que ya tienen una variante
+// Ruby probada en juego. El Warden es la excepcion de jefe que
+// pidio el usuario: resucita como Ruby Warden durante 30 s,
+// con sus estadisticas intactas (ver README de la entrega).
 const RUBY_CUSTOM_VARIANTS = {
     "minecraft:zombie": "orespawn:ruby_zombie",
-    "minecraft:creeper": "orespawn:ruby_creeper"
+    "minecraft:creeper": "orespawn:ruby_creeper",
+    // Mob nuevo desde cero (reset 2026-12-12). Stray, Bogged,
+    // Wither Skeleton y Parched quedan como sub-rama futura del
+    // Esqueleto: no mapearlos hasta crear esa variante.
+    "minecraft:skeleton": "orespawn:ruby_esqueleto",
+    // Abeja, Warden y Enderman Ruby ya funcionan en juego y se
+    // conservan tal cual (revision 2026-12-12).
+    "minecraft:bee": "orespawn:ruby_bee",
+    "minecraft:warden": "orespawn:ruby_warden",
+    "minecraft:enderman": "orespawn:ruby_enderman",
+    // Mobs nuevos desde cero (2026-12-12), familia ruby_mobs.
+    "minecraft:piglin_brute": "orespawn:ruby_bruto",
+    "minecraft:spider": "orespawn:ruby_arana",
+    "minecraft:cave_spider": "orespawn:ruby_arana_cueva",
+    "minecraft:piglin": "orespawn:ruby_piglin",
+    "minecraft:pillager": "orespawn:ruby_saqueador",
+    "minecraft:vindicator": "orespawn:ruby_vindicador",
+    "minecraft:endermite": "orespawn:ruby_endermite",
+    "minecraft:silverfish": "orespawn:ruby_pececillo_plata",
+    "minecraft:ghast": "orespawn:ruby_ghast",
+    "minecraft:shulker": "orespawn:ruby_shulker",
+    "minecraft:blaze": "orespawn:ruby_blaze",
+    "minecraft:witch": "orespawn:ruby_bruja",
+    "minecraft:guardian": "orespawn:ruby_guardian",
+    "minecraft:elder_guardian": "orespawn:ruby_guardian_anciano",
+    "minecraft:phantom": "orespawn:ruby_fantasma",
+    "minecraft:vex": "orespawn:ruby_vex",
+    "minecraft:breeze": "orespawn:ruby_breeze",
+    "minecraft:evocation_illager": "orespawn:ruby_evocador",
+    "minecraft:hoglin": "orespawn:ruby_hoglin",
+    "minecraft:ravager": "orespawn:ruby_devastador",
+    "minecraft:creaking": "orespawn:ruby_creaking",
+    "minecraft:slime": "orespawn:ruby_slime",
+    "minecraft:magma_cube": "orespawn:ruby_cubo_magma"
 };
 
 function getRubySummonType(originalTypeId) {
-    return RUBY_CUSTOM_VARIANTS[originalTypeId]
-        ?? originalTypeId;
+    // Sin variante Ruby probada NO se resucita el vanilla:
+    // un hostil vanilla atacaria al jugador. Se devuelve null
+    // y ese snapshot se salta y se descarta al invocar (ver
+    // resurrectRubyEnemies), para que no bloquee el historial.
+    return RUBY_CUSTOM_VARIANTS[originalTypeId] ?? null;
 }
 
 // ======================================
@@ -155,6 +195,7 @@ export function resurrectRubyEnemies(player) {
     }
 
     let spawnedCount = 0;
+    let discardedCount = 0;
     let remaining = [];
 
     for (let i = 0; i < history.length; i++) {
@@ -173,6 +214,21 @@ export function resurrectRubyEnemies(player) {
             const summonTypeId = getRubySummonType(
                 enemy.typeId
             );
+
+            if (!summonTypeId) {
+                // Sin variante Ruby: se salta y se descarta este
+                // snapshot. Nunca se invoca el vanilla hostil y
+                // no se conserva, para que no ocupe para siempre
+                // uno de los 3 huecos del historial. El resto de
+                // snapshots se sigue procesando igual.
+                discardedCount++;
+
+                console.warn(
+                    `[Orespawn] ${enemy.typeId} no tiene variante Ruby; no se resucita.`
+                );
+
+                continue;
+            }
 
             summon = player.dimension.spawnEntity(
                 summonTypeId,
@@ -226,9 +282,31 @@ export function resurrectRubyEnemies(player) {
         spawnedCount++;
     }
 
+    // Los snapshots descartados por no tener variante Ruby
+    // tienen que salir tambien del historial guardado, no solo
+    // de esta invocacion.
+    if (discardedCount > 0) {
+        const saved = updateRubyKillHistory(
+            player,
+            remaining
+        );
+
+        if (!saved) {
+            console.warn(
+                "[Orespawn] No se pudo actualizar el historial tras descartar victimas sin variante Ruby."
+            );
+        }
+    }
+
     if (spawnedCount > 0) {
         player.sendMessage(
             `§c§lRESURRECCIÓN CARMESÍ §r§7: ${spawnedCount} criatura(s) invocada(s).`
+        );
+    }
+
+    if (discardedCount > 0) {
+        player.sendMessage(
+            `§e${discardedCount} víctima(s) sin variante Ruby no se resucitaron.`
         );
     }
 
@@ -238,7 +316,7 @@ export function resurrectRubyEnemies(player) {
         );
     }
 
-    if (spawnedCount === 0) {
+    if (spawnedCount === 0 && remaining.length > 0) {
         player.sendMessage(
             "§cNo se pudo completar ninguna invocación."
         );

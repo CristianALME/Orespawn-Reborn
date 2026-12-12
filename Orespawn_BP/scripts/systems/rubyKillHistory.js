@@ -5,6 +5,7 @@ import {
     getEntityRelation,
     isAlliedEntity
 } from "./entityRelations.js";
+import { initializeRubyGuardianBeam } from "./rubyGuardianBeam.js";
 
 // ======================================
 // CONFIGURACION DEL HISTORIAL DE RUBY
@@ -13,9 +14,22 @@ import {
 const HISTORY_PROPERTY = "orespawn:ruby_kill_history";
 const MAX_HISTORY = 3;
 
+// Excepciones neutrales que si entran en el historial porque
+// su variante Ruby ya funciona en juego (revision 2026-12-12):
+// la Abeja y el Enderman son neutrales en entityRelations.js,
+// asi que sin esta excepcion su baja nunca se registraria.
+// El Esqueleto y el Warden no necesitan excepcion: ya son
+// hostiles en entityRelations.js.
+//
+// Antes aqui estaban minecraft:iron_golem y minecraft:wither.
+// Se quitan a proposito: no tienen variante Ruby y
+// resucitarlos como vanilla era un error.
 const SPECIAL_ALLOWED = new Set([
-    "minecraft:iron_golem",
-    "minecraft:wither"
+    "minecraft:bee",
+    "minecraft:enderman",
+    // Neutrales vanilla con variante Ruby nueva: su baja
+    // tambien entra en el historial (2026-12-12).
+    "minecraft:piglin"
 ]);
 
 // Familias que identifican enemigos.
@@ -219,6 +233,11 @@ function registerEnemyDeath(event) {
 
 export function initializeRubyKillHistory() {
     world.afterEvents.entityDie.subscribe(registerEnemyDeath);
+
+    // Auto-registro del rayo de guardianes Ruby: asi no hace
+    // falta editar main.js a mano (idempotente si tambien
+    // se llama desde main.js).
+    initializeRubyGuardianBeam();
 
     console.warn(
         "[Orespawn] Historial de bajas de Ruby inicializado."

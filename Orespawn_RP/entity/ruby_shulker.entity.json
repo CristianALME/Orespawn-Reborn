@@ -1,5 +1,5 @@
 {
-  "format_version": "1.8.0",
+  "format_version": "1.26.0",
   "minecraft:client_entity": {
     "description": {
       "identifier": "orespawn:ruby_shulker",
@@ -34,6 +34,8 @@
       },
       "scripts": {
         "pre_animation": [
+          "variable.Shulker.PeekAmount = 0.5;",
+          "variable.Shulker.FacingDirection = 0;",
           "variable.Shulker.LidPositionFactor = 180 * (0.5 + variable.Shulker.PeekAmount);",
           "variable.Shulker.LidRotationFactor = -1 + Math.sin(180 * (0.5 + variable.Shulker.PeekAmount));",
           "variable.Shulker.UpFacing = variable.Shulker.FacingDirection == 1;",
@@ -46,23 +48,21 @@
           "variable.Shulker.XOffset = -variable.Shulker.WestFacing * 7.99 + variable.Shulker.EastFacing * 7.99;",
           "variable.Shulker.YOffset = variable.Shulker.UpFacing * 16 + variable.Shulker.NorthFacing * 7.99 + variable.Shulker.SouthFacing * 7.99 + variable.Shulker.WestFacing * 7.99 + variable.Shulker.EastFacing * 7.99;",
           "variable.Shulker.ZOffset = variable.Shulker.NorthFacing * 7.99 - variable.Shulker.SouthFacing * 7.99;"
+        ],
+        "animate": [
+          "facing_controller",
+          "move_controller"
         ]
       },
       "animations": {
-        "facing": "animation.ruby_shulker.shulker.facing.v1.0",
-        "move": "animation.ruby_shulker.shulker.move.v1.0",
-        "look_at_target": "animation.ruby_shulker.common.look_at_target"
+        "facing": "animation.shulker.facing",
+        "move": "animation.shulker.move",
+        "look_at_target": "animation.common.look_at_target",
+        "facing_controller": "controller.animation.shulker.facing",
+        "move_controller": "controller.animation.shulker.move"
       },
-      "animation_controllers": [
-        {
-          "facing": "controller.animation.shulker.facing"
-        },
-        {
-          "move": "controller.animation.shulker.move"
-        }
-      ],
       "render_controllers": [
-        "controller.render.ruby_shulker.shulker"
+        "controller.render.ruby_shulker"
       ]
     }
   }

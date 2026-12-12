@@ -1,0 +1,44 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_vindicador",
+      "materials": {
+        "default": "vindicator"
+      },
+      "textures": {
+        "default": "textures/entity/ruby/vindicator/vindicator"
+      },
+      "geometry": {
+        "default": "geometry.vindicator"
+      },
+      "scripts": {
+        "scale": "0.9375",
+        "animate": [
+          "look_at_target",
+          "vindicator_base_controller"
+        ]
+      },
+      "animations": {
+        "look_at_target_default": "animation.humanoid.look_at_target.default",
+        "look_at_target_gliding": "animation.humanoid.look_at_target.gliding",
+        "look_at_target_swimming": "animation.humanoid.look_at_target.swimming",
+        "vindicator_base": "animation.orespawn.ruby_vindicador.base",
+        "vindicator_attack": "animation.vindicator.attack",
+        "vindicator_walk": "animation.vindicator.walk",
+        "look_at_target": "controller.animation.humanoid.look_at_target",
+        "vindicator_base_controller": "controller.animation.vindicator.base.v1.0",
+        "vindicator_hand_attack": "animation.vindicator.hand_attack"
+      },
+      "render_controllers": [
+        "controller.render.ruby_vindicador"
+      ],
+      "enable_attachables": true,
+      "spawn_egg": {
+        "texture": "spawn_egg",
+        "texture_index": 39
+      },
+      "hide_armor": true
+    }
+  }
+}

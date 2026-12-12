@@ -5,23 +5,24 @@
       "identifier": "orespawn:ruby_guardian",
       "materials": {
         "default": "guardian",
-        "ghost": "guardian_ghost"
+        "ghost": "guardian_ghost",
+        "beam": "entity_beam"
       },
       "textures": {
         "default": "textures/entity/ruby/guardian/guardian",
-        "elder": "textures/entity/ruby/guardian/guardian_elder",
-        "beam": "textures/entity/ruby/guardian/guardian_beam"
+        "elder": "textures/entity/ruby/guardian/guardian",
+        "beam": "textures/entity/guardian_beam"
       },
       "geometry": {
         "default": "geometry.guardian",
         "ghost": "geometry.guardian"
       },
       "animations": {
-        "setup": "animation.ruby_guardian.guardian.setup",
-        "spikes": "animation.ruby_guardian.guardian.spikes.v1.0",
-        "swim": "animation.ruby_guardian.guardian.swim",
-        "look_at_target": "animation.ruby_guardian.common.look_at_target",
-        "move_eye": "animation.ruby_guardian.guardian.move_eye.v1.0"
+        "setup": "animation.guardian.setup",
+        "spikes": "animation.guardian.spikes.v1.0",
+        "swim": "animation.guardian.swim",
+        "look_at_target": "animation.common.look_at_target",
+        "move_eye": "animation.guardian.move_eye.v1.0"
       },
       "scripts": {
         "initialize": [
@@ -46,7 +47,7 @@
         ]
       },
       "render_controllers": [
-        "controller.render.ruby_guardian.guardian"
+        "controller.render.guardian"
       ],
       "spawn_egg": {
         "texture": "spawn_egg",

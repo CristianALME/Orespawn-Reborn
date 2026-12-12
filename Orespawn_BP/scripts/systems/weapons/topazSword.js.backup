@@ -1,0 +1,285 @@
+import { system } from "@minecraft/server";
+
+const TOPAZ = {
+    hitsRequired: 3,
+    chainTargets: 3,
+    chainRadius: 5,
+    chainDamage: 5,
+    chainParticles: 8,
+    lightningRange: 30,
+    activeCooldown: 200
+};
+
+const playerHitCounters = new Map();
+const playerCooldowns = new Map();
+
+// ==========================================
+// PARTICULAS ELECTRICAS AMARILLAS
+// ==========================================
+
+function spawnElectricParticles(entity, amount = 8) {
+    if (!entity || !entity.isValid) return;
+
+    const origin = entity.location;
+
+    for (let i = 0; i < amount; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const radius = Math.random() * 0.6;
+
+        try {
+            entity.dimension.spawnParticle(
+                "minecraft:basic_flame_particle",
+                {
+                    x: origin.x + Math.cos(angle) * radius,
+                    y: origin.y + 0.3 + Math.random() * 1.5,
+                    z: origin.z + Math.sin(angle) * radius
+                }
+            );
+        } catch (error) {
+            console.warn(
+                `[Orespawn] Error en partículas Topaz: ${error}`
+            );
+        }
+    }
+}
+
+function spawnElectricArc(dimension, start, end) {
+    const dx = end.x - start.x;
+    const dy = end.y - start.y;
+    const dz = end.z - start.z;
+
+    const distance = Math.sqrt(dx * dx + dy * dy + dz * dz);
+    const steps = Math.max(2, Math.ceil(distance * 3));
+
+    for (let i = 0; i <= steps; i++) {
+        const progress = i / steps;
+
+        try {
+            dimension.spawnParticle(
+                "minecraft:basic_flame_particle",
+                {
+                    x: start.x + dx * progress,
+                    y: start.y + dy * progress,
+                    z: start.z + dz * progress
+                }
+            );
+        } catch (error) {
+            console.warn(
+                `[Orespawn] Error creando arco eléctrico: ${error}`
+            );
+            return;
+        }
+    }
+}
+
+// ==========================================
+// PASIVA: SOBRECARGA ELECTRICA
+// ==========================================
+
+function activateElectricChain(attacker, initialTarget) {
+    const affected = new Set([initialTarget.id]);
+
+    let currentTarget = initialTarget;
+
+    // Descarga sobre el objetivo inicial.
+    try {
+        currentTarget.applyDamage(TOPAZ.chainDamage);
+        spawnElectricParticles(currentTarget, TOPAZ.chainParticles);
+    } catch (error) {
+        console.warn(
+            `[Orespawn] Error en descarga Topaz: ${error}`
+        );
+    }
+
+    // La electricidad salta a tres objetivos adicionales.
+    for (let jump = 0; jump < TOPAZ.chainTargets; jump++) {
+        if (!currentTarget.isValid) break;
+
+        const nearby = currentTarget.dimension.getEntities({
+            location: currentTarget.location,
+            maxDistance: TOPAZ.chainRadius
+        });
+
+        const candidates = nearby
+            .filter(entity =>
+                entity.isValid &&
+                entity.typeId !== "minecraft:player" &&
+                entity.id !== attacker.id &&
+                !affected.has(entity.id)
+            )
+            .sort((a, b) => {
+                const distanceA =
+                    Math.pow(a.location.x - currentTarget.location.x, 2) +
+                    Math.pow(a.location.y - currentTarget.location.y, 2) +
+                    Math.pow(a.location.z - currentTarget.location.z, 2);
+
+                const distanceB =
+                    Math.pow(b.location.x - currentTarget.location.x, 2) +
+                    Math.pow(b.location.y - currentTarget.location.y, 2) +
+                    Math.pow(b.location.z - currentTarget.location.z, 2);
+
+                return distanceA - distanceB;
+            });
+
+        if (candidates.length === 0) break;
+
+        const nextTarget = candidates[0];
+
+        spawnElectricArc(
+            currentTarget.dimension,
+            currentTarget.location,
+            nextTarget.location
+        );
+
+        try {
+            nextTarget.applyDamage(TOPAZ.chainDamage);
+            spawnElectricParticles(nextTarget, TOPAZ.chainParticles);
+        } catch (error) {
+            console.warn(
+                `[Orespawn] Error alcanzando objetivo eléctrico: ${error}`
+            );
+        }
+
+        affected.add(nextTarget.id);
+        currentTarget = nextTarget;
+    }
+
+    attacker.sendMessage(
+        "§e⚡ ¡SOBRECARGA ELÉCTRICA!"
+    );
+}
+
+function handleTopazHit(event) {
+    const attacker = event.attackingEntity;
+    const target = event.hitEntity;
+
+    if (!attacker || attacker.typeId !== "minecraft:player") return;
+    if (!target || !target.isValid) return;
+    if (target.typeId === "minecraft:player") return;
+    if (event.hadEffect === false) return;
+
+    const hits = (playerHitCounters.get(attacker.id) ?? 0) + 1;
+
+    if (hits >= TOPAZ.hitsRequired) {
+        playerHitCounters.set(attacker.id, 0);
+
+        activateElectricChain(attacker, target);
+        return;
+    }
+
+    playerHitCounters.set(attacker.id, hits);
+}
+
+// ==========================================
+// ACTIVA: TRUENO CELESTIAL
+// ==========================================
+
+function getLightningTarget(player) {
+    const entityHits = player.getEntitiesFromViewDirection({
+        maxDistance: TOPAZ.lightningRange
+    });
+
+    const blockHit = player.getBlockFromViewDirection({
+        maxDistance: TOPAZ.lightningRange
+    });
+
+    let nearestEntityHit;
+
+    for (const hit of entityHits) {
+        if (!hit.entity || !hit.entity.isValid) continue;
+
+        if (
+            !nearestEntityHit ||
+            hit.distance < nearestEntityHit.distance
+        ) {
+            nearestEntityHit = hit;
+        }
+    }
+
+    // Si una entidad está delante del bloque, tiene prioridad.
+    if (
+        nearestEntityHit &&
+        (!blockHit || nearestEntityHit.distance < blockHit.distance)
+    ) {
+        return nearestEntityHit.entity.location;
+    }
+
+    // Si encontramos un bloque, el rayo cae en su superficie.
+    if (blockHit) {
+        return blockHit.faceLocation;
+    }
+
+    // Si no hay nada delante, cae al final del alcance.
+    const head = player.getHeadLocation();
+    const direction = player.getViewDirection();
+
+    return {
+        x: head.x + direction.x * TOPAZ.lightningRange,
+        y: head.y + direction.y * TOPAZ.lightningRange,
+        z: head.z + direction.z * TOPAZ.lightningRange
+    };
+}
+
+function handleTopazUse(event) {
+    const player = event.source;
+
+    if (!player || player.typeId !== "minecraft:player") return;
+
+    const now = system.currentTick;
+    const readyAt = playerCooldowns.get(player.id) ?? 0;
+
+    if (now < readyAt) {
+        const remaining = Math.ceil((readyAt - now) / 20);
+
+        player.sendMessage(
+            `§eTrueno Celestial estará listo en ${remaining} segundos.`
+        );
+
+        return;
+    }
+
+    try {
+        const location = getLightningTarget(player);
+
+        player.dimension.spawnEntity(
+            "minecraft:lightning_bolt",
+            location
+        );
+
+        playerCooldowns.set(
+            player.id,
+            now + TOPAZ.activeCooldown
+        );
+
+        player.sendMessage(
+            "§e⚡ ¡TRUENO CELESTIAL!"
+        );
+
+    } catch (error) {
+        console.warn(
+            `[Orespawn] Error invocando Trueno Celestial: ${error}`
+        );
+
+        player.sendMessage(
+            "§cNo se pudo invocar el rayo."
+        );
+    }
+}
+
+// ==========================================
+// REGISTRO
+// ==========================================
+
+export function registerTopazSwordAbilities(registry) {
+    registry.registerCustomComponent(
+        "orespawn:topaz_sword_abilities",
+        {
+            onUse: handleTopazUse,
+            onHitEntity: handleTopazHit
+        }
+    );
+
+    console.warn(
+        "[Orespawn] Habilidades de Topaz registradas."
+    );
+}

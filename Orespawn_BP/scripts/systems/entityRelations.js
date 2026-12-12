@@ -123,11 +123,16 @@ export function getEntityRelation(entityOrTypeId) {
 
     if (!typeId) return "unknown";
 
-    // Aliados: jugadores y criaturas Ruby.
+    // Aliados: jugadores y criaturas Ruby. Los mobs nuevos
+    // desde cero llevan la familia ruby_mobs (decision
+    // 2026-12-12) ademas de orespawn_ruby_ally, que es el
+    // puente con Zombie, Creeper, Warden, Abeja y Enderman.
+    // Ninguna criatura Ruby entra en el historial.
     if (
         ALLIED_ENTITIES.has(typeId) ||
         typeId.startsWith("orespawn:ruby_") ||
-        families.includes("orespawn_ruby_ally")
+        families.includes("orespawn_ruby_ally") ||
+        families.includes("ruby_mobs")
     ) {
         return "ally";
     }

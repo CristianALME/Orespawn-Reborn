@@ -1,0 +1,30 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.ruby_vindicador": {
+      "geometry": "Geometry.default",
+      "part_visibility": [
+        {
+          "rightArm": true
+        },
+        {
+          "leftArm": true
+        },
+        {
+          "rightItem": true
+        },
+        {
+          "arms": false
+        }
+      ],
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ]
+    }
+  }
+}

@@ -1,32 +1,32 @@
 {
-  "format_version": "1.21.90",
-  "minecraft:item": {
-    "description": {
-      "identifier": "orespawn:ruby_sword",
-      "menu_category": {
-        "category": "equipment",
-        "group": "minecraft:itemGroup.name.sword"
-      }
-    },
-    "components": {
-      "minecraft:durability": {
-        "max_durability": 800
-      },
-      "orespawn:weapon_abilities": {
+    "format_version":  "1.21.90",
+    "minecraft:item":  {
+                           "description":  {
+                                               "identifier":  "orespawn:ruby_sword",
+                                               "menu_category":  {
+                                                                     "category":  "equipment",
+                                                                     "group":  "minecraft:itemGroup.name.sword"
+                                                                 }
+                                           },
+                           "components":  {
+                                              "minecraft:durability":  {
+                                                                           "max_durability":  800
+                                                                       },
+                                              "minecraft:enchantable":  {
+                                                                            "slot":  "sword",
+                                                                            "value":  5
+                                                                        },
+                                              "minecraft:icon":  {
+                                                                     "textures":  {
+                                                                                      "default":  "orespawn:ruby_sword"
+                                                                                  }
+                                                                 },
+                                              "minecraft:max_stack_size":  1,
+                                              "minecraft:damage":  9,
+                                              "minecraft:hand_equipped":  true,
+                                              "orespawn:ruby_sword_abilities":  {
 
-      },
-      "minecraft:enchantable": {
-        "slot": "sword",
-        "value": 5
-      },
-      "minecraft:icon": {
-        "textures": {
-          "default": "orespawn:ruby_sword"
-        }
-      },
-      "minecraft:max_stack_size": 1,
-      "minecraft:damage": 9,
-      "minecraft:hand_equipped": true
-    }
-  }
+                                                                                }
+                                          }
+                       }
 }

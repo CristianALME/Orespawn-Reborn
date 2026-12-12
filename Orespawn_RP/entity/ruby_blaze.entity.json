@@ -1,5 +1,5 @@
 {
-  "format_version": "1.8.0",
+  "format_version": "1.26.0",
   "minecraft:client_entity": {
     "description": {
       "identifier": "orespawn:ruby_blaze",
@@ -14,26 +14,26 @@
         "default": "geometry.blaze"
       },
       "animations": {
-        "look_at_target": "animation.ruby_blaze.common.look_at_target",
-        "move": "animation.ruby_blaze.blaze.move"
+        "look_at_target": "animation.common.look_at_target",
+        "move": "animation.blaze.move",
+        "move_controller": "controller.animation.blaze.move",
+        "flame": "controller.animation.blaze.flame"
       },
       "particle_effects": {
         "charged_flames": "minecraft:mobflame_emitter"
       },
-      "animation_controllers": [
-        {
-          "move": "controller.animation.blaze.move"
-        },
-        {
-          "flame": "controller.animation.blaze.flame"
-        }
-      ],
       "render_controllers": [
-        "controller.render.ruby_blaze.blaze"
+        "controller.render.ruby_blaze"
       ],
       "spawn_egg": {
         "texture": "spawn_egg",
         "texture_index": 21
+      },
+      "scripts": {
+        "animate": [
+          "move_controller",
+          "flame"
+        ]
       }
     }
   }

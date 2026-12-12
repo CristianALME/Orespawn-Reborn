@@ -1,0 +1,41 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_cubo_magma",
+      "materials": {
+        "default": "magma_cube"
+      },
+      "textures": {
+        "default": "textures/entity/ruby/magma_cube/magmacube_v2"
+      },
+      "geometry": {
+        "default": "geometry.magma_cube_v2"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.slime_squish_factor = (query.previous_squish_value + (query.current_squish_value - query.previous_squish_value) * query.frame_alpha);",
+          "variable.bounce = 1 / ((variable.slime_squish_factor / (query.variant * 0.5 + 1)) + 1);",
+          "variable.horizontal_scale_amount = variable.bounce * query.variant;",
+          "variable.vertical_scale_amount = (1 / variable.bounce) * query.variant;"
+        ],
+        "scaleX": "variable.horizontal_scale_amount",
+        "scaleY": "variable.vertical_scale_amount",
+        "scaleZ": "variable.horizontal_scale_amount",
+        "animate": [
+          "general"
+        ]
+      },
+      "animations": {
+        "move": "animation.magma_cube.move",
+        "general": "controller.animation.magma_cube.general"
+      },
+      "render_controllers": [
+        "controller.render.ruby_cubo_magma"
+      ],
+      "spawn_egg": {
+        "texture": "spawn_egg_magma_cube"
+      }
+    }
+  }
+}

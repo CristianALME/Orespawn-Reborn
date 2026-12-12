@@ -1,0 +1,233 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:geometry": [
+        {
+            "bones": [
+                {
+                    "name": "waist",
+                    "pivot": [
+                        0,
+                        12,
+                        0
+                    ]
+                },
+                {
+                    "cubes": [
+                        {
+                            "origin": [
+                                -4,
+                                12,
+                                -2
+                            ],
+                            "size": [
+                                8,
+                                12,
+                                4
+                            ],
+                            "uv": [
+                                16,
+                                16
+                            ]
+                        }
+                    ],
+                    "name": "body",
+                    "parent": "waist",
+                    "pivot": [
+                        0,
+                        24,
+                        0
+                    ]
+                },
+                {
+                    "cubes": [
+                        {
+                            "origin": [
+                                -4,
+                                24,
+                                -4
+                            ],
+                            "size": [
+                                8,
+                                8,
+                                8
+                            ],
+                            "uv": [
+                                0,
+                                0
+                            ]
+                        }
+                    ],
+                    "name": "head",
+                    "pivot": [
+                        0,
+                        24,
+                        0
+                    ]
+                },
+                {
+                    "cubes": [
+                        {
+                            "inflate": 0.5,
+                            "origin": [
+                                -4,
+                                24,
+                                -4
+                            ],
+                            "size": [
+                                8,
+                                8,
+                                8
+                            ],
+                            "uv": [
+                                32,
+                                0
+                            ]
+                        }
+                    ],
+                    "name": "hat",
+                    "pivot": [
+                        0,
+                        24,
+                        0
+                    ]
+                },
+                {
+                    "cubes": [
+                        {
+                            "origin": [
+                                -6,
+                                12,
+                                -1
+                            ],
+                            "size": [
+                                2,
+                                12,
+                                2
+                            ],
+                            "uv": [
+                                40,
+                                16
+                            ]
+                        }
+                    ],
+                    "name": "rightArm",
+                    "pivot": [
+                        -5,
+                        22,
+                        0
+                    ]
+                },
+                {
+                    "name": "rightItem",
+                    "parent": "rightArm",
+                    "pivot": [
+                        -6,
+                        15,
+                        1
+                    ]
+                },
+                {
+                    "cubes": [
+                        {
+                            "origin": [
+                                4,
+                                12,
+                                -1
+                            ],
+                            "size": [
+                                2,
+                                12,
+                                2
+                            ],
+                            "uv": [
+                                40,
+                                16
+                            ]
+                        }
+                    ],
+                    "mirror": true,
+                    "name": "leftArm",
+                    "pivot": [
+                        5,
+                        22,
+                        0
+                    ]
+                },
+                {
+                    "name": "leftItem",
+                    "parent": "leftArm",
+                    "pivot": [
+                        6,
+                        15,
+                        1
+                    ]
+                },
+                {
+                    "cubes": [
+                        {
+                            "origin": [
+                                -3,
+                                0,
+                                -1
+                            ],
+                            "size": [
+                                2,
+                                12,
+                                2
+                            ],
+                            "uv": [
+                                0,
+                                16
+                            ]
+                        }
+                    ],
+                    "name": "rightLeg",
+                    "pivot": [
+                        -2,
+                        12,
+                        0
+                    ]
+                },
+                {
+                    "cubes": [
+                        {
+                            "origin": [
+                                1,
+                                0,
+                                -1
+                            ],
+                            "size": [
+                                2,
+                                12,
+                                2
+                            ],
+                            "uv": [
+                                0,
+                                16
+                            ]
+                        }
+                    ],
+                    "mirror": true,
+                    "name": "leftLeg",
+                    "pivot": [
+                        2,
+                        12,
+                        0
+                    ]
+                }
+            ],
+            "description": {
+                "identifier": "geometry.ruby_skeleton",
+                "texture_height": 32,
+                "texture_width": 64,
+                "visible_bounds_height": 3,
+                "visible_bounds_offset": [
+                    0,
+                    1.5,
+                    0
+                ],
+                "visible_bounds_width": 2
+            }
+        }
+    ]
+}
