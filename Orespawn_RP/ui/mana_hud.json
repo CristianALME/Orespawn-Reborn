@@ -1,0 +1,30 @@
+{
+    "namespace": "orespawn_mana",
+
+    "mana_bar": {
+        "type": "panel",
+        "size": [180, 12],
+        "anchor_from": "bottom_middle",
+        "anchor_to": "bottom_middle",
+        "offset": [0, -55],
+        "controls": [
+            {
+                "background": {
+                    "type": "image",
+                    "size": ["100%", "100%"],
+                    "texture": "textures/ui/Black",
+                    "alpha": 0.8
+                }
+            },
+            {
+                "mana_text": {
+                    "type": "label",
+                    "text": "100 / 100",
+                    "color": [0.3, 0.7, 1],
+                    "anchor_from": "center",
+                    "anchor_to": "center"
+                }
+            }
+        ]
+    }
+}

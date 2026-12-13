@@ -1,10 +1,18 @@
-﻿import { world, system } from "@minecraft/server";
+import { world, system } from "@minecraft/server";
 
 const BASE_MANA = 100;
-const MANA_PER_LEVEL = 5;
+const MANA_PER_LEVEL = 10;
 
 const MANA_PROPERTY = "or_mana_current";
 const LEVEL_PROPERTY = "or_mana";
+
+export function isManaEnabled(player) {
+    try {
+        return String(player.getGameMode()).toLowerCase() !== "creative";
+    } catch {
+        return true;
+    }
+}
 
 export function getMaxMana(player) {
     const level = Math.max(
@@ -35,6 +43,11 @@ export function setMana(player, amount) {
 }
 
 export function consumeMana(player, amount) {
+    // En Creativo las habilidades no tienen coste de maná.
+    if (!isManaEnabled(player)) {
+        return true;
+    }
+
     const cost = Math.max(0, Number(amount) || 0);
     const current = getMana(player);
 
@@ -48,6 +61,11 @@ export function consumeMana(player, amount) {
 }
 
 export function restoreMana(player, amount) {
+    // En Creativo no se regenera ni se recupera maná.
+    if (!isManaEnabled(player)) {
+        return getMana(player);
+    }
+
     const recovery = Math.max(0, Number(amount) || 0);
 
     return setMana(player, getMana(player) + recovery);
@@ -65,9 +83,9 @@ export function initializeManaCore() {
 
                 const current = player.getDynamicProperty(MANA_PROPERTY);
 
-                // Jugador nuevo: inicializar al máximo.
-                // Jugador que reaparece tras morir: recuperar todo el maná.
-                // Jugador que vuelve a entrar: conservar su maná.
+                // Jugador nuevo: maná al máximo.
+                // Jugador que reaparece tras morir: maná al máximo.
+                // Jugador que vuelve a entrar: conserva su maná.
                 if (current === undefined || !event.initialSpawn) {
                     setMana(player, getMaxMana(player));
                 }

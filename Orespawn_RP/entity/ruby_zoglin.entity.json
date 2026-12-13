@@ -1,0 +1,42 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:ruby_zoglin",
+      "materials": {
+        "default": "zoglin"
+      },
+      "textures": {
+        "default": "textures/entity/ruby/zoglin/ruby_zoglin"
+      },
+      "geometry": {
+        "default": "geometry.hoglin"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.tcos_right_side = (Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed / variable.gliding_speed_value) * 57.3;",
+          "variable.tcos_left_side = -variable.tcos_right_side;",
+          "variable.attack_head_rot =  Math.sin(variable.attack_time * 180.0) * -37.3;"
+        ],
+        "scale": "1.0",
+        "animate": [
+          "look_at_target_controller",
+          "walk_controller",
+          "attack_controller"
+        ]
+      },
+      "animations": {
+        "walk": "animation.hoglin.walk",
+        "look_at_target": "animation.hoglin.look_at_target",
+        "attack": "animation.hoglin.attack",
+        "hoglin_baby_scaling": "animation.hoglin.baby_scaling",
+        "look_at_target_controller": "controller.animation.hoglin.look_at_target",
+        "walk_controller": "controller.animation.hoglin.walk",
+        "attack_controller": "controller.animation.hoglin.attack"
+      },
+      "render_controllers": [
+        "controller.render.ruby_zoglin"
+      ]
+    }
+  }
+}

@@ -1,5 +1,10 @@
-﻿import { world, system } from "@minecraft/server";
-import { getMana, getMaxMana, restoreMana } from "./manaCore.js";
+import { world, system } from "@minecraft/server";
+import {
+    getMana,
+    getMaxMana,
+    restoreMana,
+    isManaEnabled
+} from "./manaCore.js";
 
 const REGENERATION_INTERVAL = 20;
 const REGENERATION_AMOUNT = 1;
@@ -8,6 +13,11 @@ export function initializeManaRegeneration() {
     system.runInterval(() => {
         for (const player of world.getPlayers()) {
             try {
+                // Creativo: no regenera maná.
+                if (!isManaEnabled(player)) {
+                    continue;
+                }
+
                 const currentMana = getMana(player);
                 const maximumMana = getMaxMana(player);
 

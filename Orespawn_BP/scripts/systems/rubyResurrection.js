@@ -33,10 +33,12 @@ const RUBY_CUSTOM_VARIANTS = {
     "minecraft:zombie": "orespawn:ruby_zombie",
     "minecraft:creeper": "orespawn:ruby_creeper",
     "minecraft:skeleton": "orespawn:ruby_esqueleto",
-    // Sub-ramas del Esqueleto (piloto 2026-12-12): entidad
-    // separada por sub-variante, gear separado. Bogged y
-    // Parched quedan para la siguiente etapa.
+    // Sub-ramas del Esqueleto: entidad separada por
+    // sub-variante, gear separado (piloto 2026-12-12 y
+    // cierre Bogged/Parched 2026-12-13).
     "minecraft:stray": "orespawn:ruby_stray",
+    "minecraft:bogged": "orespawn:ruby_bogged",
+    "minecraft:parched": "orespawn:ruby_parched",
     "minecraft:wither_skeleton": "orespawn:ruby_esqueleto_wither",
     // Abeja, Warden y Enderman Ruby ya funcionan en juego y se
     // conservan tal cual (revision 2026-12-12).
@@ -78,7 +80,12 @@ const RUBY_CUSTOM_VARIANTS = {
     "minecraft:zombie_villager": "orespawn:ruby_zombie_aldeano",
     "minecraft:zombie_villager_v2": "orespawn:ruby_zombie_aldeano",
     "minecraft:husk": "orespawn:ruby_husk",
-    "minecraft:drowned": "orespawn:ruby_ahogado"
+    "minecraft:drowned": "orespawn:ruby_ahogado",
+    // Cierre de sub-ramas (2026-12-13): Piglin zombificado
+    // (neutral vanilla, entra por SPECIAL_ALLOWED) y Zoglin
+    // (rama Hoglin). Total: 39 variantes, 40 claves.
+    "minecraft:zombie_pigman": "orespawn:ruby_piglin_zombi",
+    "minecraft:zoglin": "orespawn:ruby_zoglin"
 };
 
 function getRubySummonType(originalTypeId) {

@@ -19,6 +19,9 @@ const direccionCirculo = new Map(); // nidalee.id -> 1 | -1
 const enfriamientoSalto = new Map(); // entity.id -> tick
 const enSalto = new Set(); // entity.id saltando o agazapada para saltar
 const bucleVisto = new Set(); // diagnostico: log una vez por jefa en el bucle
+const enfriamientoMaullido = new Map(); // entity.id -> tick (ambiente, sin spam)
+const enfriamientoSonido = new Map(); // "entity.id:tipo" -> tick (herida/zarpazo/paso)
+const enfriamientoGato = new Map(); // gato.id -> tick
 
 // Salto epico por script (sustituye leap_at_target vanilla, invisible en
 // jefas grandes: ventana corta de distancia e yd 0.65/0.35 para ~3 bloques).
@@ -104,6 +107,20 @@ function alAparecer(entidad) {
   }
 }
 
+// Sonidos propios (RP sounds/orespawn/hermanas/*.ogg, sintetizados desde
+// cero: maullido distorsionado grave, rugido, zarpazo...). Nidalee aguda
+// asesina, Akira grave tanque. Volumen >1 = se escucha de lejos, de jefe.
+function sonidoJefa(jefa, tipo, volumen = 2, pitch = 1) {
+    const quien = jefa.typeId === AKIRA ? "akira" : "nidalee";
+    try { jefa.dimension.playSound(`mob.orespawn.${quien}.${tipo}`, jefa.location, { volume: volumen, pitch }); } catch {}
+}
+function sonidoConEnfriamiento(entidad, clave, ticks, fn) {
+    const k = `${entidad.id}:${clave}`;
+    if ((enfriamientoSonido.get(k) ?? 0) > system.currentTick) return;
+    enfriamientoSonido.set(k, system.currentTick + ticks);
+    fn();
+}
+
 function ponerPropiedad(entidad, nombre, valor) {
     try { entidad.setProperty(nombre, valor); } catch { /* propiedad no lista aun */ }
 }
@@ -143,7 +160,7 @@ function enfurecer(superviviente, muertaNombre) {
     system.runTimeout(() => { if (valida(superviviente)) ponerPropiedad(superviviente, "orespawn:roaring", false); }, 30);
     const parejaId = superviviente.getDynamicProperty(PROP_PAREJA);
     world.sendMessage(`§4¡${muertaNombre} ha caido! ¡${nombreDe(superviviente.typeId)} se ha enfurecido y llama a su manada!`);
-    try { superviviente.dimension.playSound("mob.warden.roar", superviviente.location, { volume: 2, pitch: 0.8 }); } catch {}
+    sonidoJefa(superviviente, "enrage", 3); // rugido + maullido distorsionado propios
     for (let i = 0; i < 24; i++) {
         const p = superviviente.location;
         try { superviviente.dimension.spawnParticle("minecraft:redstone_dust_particle",
@@ -186,6 +203,7 @@ function intentarRugido(jefa, jugador) {
                 { x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t, z: a.z + (b.z - a.z) * t }); } catch {}
         }
         try { jefa.dimension.playSound("mob.warden.sonic_boom", jefa.location, { volume: 2 }); } catch {}
+        sonidoJefa(jefa, "roar", 3); // su rugido encima del sonic boom
         if (distancia(jefa.location, jugador.location) <= 26) {
             jugador.applyDamage(12);
             const dx = jugador.location.x - jefa.location.x;
@@ -210,7 +228,7 @@ function vigilarAterrizaje(jefa, jugador, ticksEnAire) {
             try { jefa.dimension.spawnParticle("minecraft:basic_smoke_particle",
                 { x: p.x + Math.cos(ang) * 1.6, y: p.y + 0.2, z: p.z + Math.sin(ang) * 1.6 }); } catch {}
         }
-        try { jefa.dimension.playSound("mob.cat.hiss", p, { volume: 1.5, pitch: 0.7 }); } catch {}
+        sonidoJefa(jefa, "land", 2);
         if (valida(jugador) && distancia(p, jugador.location) <= 3.5) {
             const dx = jugador.location.x - p.x, dz = jugador.location.z - p.z;
             const len = Math.sqrt(dx * dx + dz * dz) || 1;
@@ -275,6 +293,7 @@ function intentarSalto(jefa, jugador) {
             Math.max(cfg.horizontalMin, dist * cfg.factorDistancia));
         const impulsoY = cfg.vertical
             + Math.max(-0.15, Math.min(0.25, (jugador.location.y - jefa.location.y) * 0.03));
+        try { jefa.dimension.playSound("mob.orespawn.hermanas.pounce", jefa.location, { volume: 1.8 }); } catch {}
         try { jefa.applyImpulse({ x: (tx / dist) * impulsoH, y: impulsoY, z: (tz / dist) * impulsoH }); diag(`${nombreDe(jefa.typeId)} salta hacia el jugador (distancia ${dist.toFixed(1)})`); } catch (error) { diag(`ERROR aplicando impulso de salto: ${error}`); }
         vigilarAterrizaje(jefa, jugador, 0);
     }, 6);
@@ -298,6 +317,7 @@ export function initializeHermanasBoss() {
         enSalto.delete(muerta.id);
         const pareja = buscarPareja(muerta);
         diag(pareja ? `hermana encontrada (${pareja.typeId}): enfureciendo` : "ERROR: hermana enlazada no encontrada, no hay enfurecimiento");
+        try { sonidoJefa(muerta, "death", 3); } catch {}
         if (pareja) enfurecer(pareja, nombreDe(muerta.typeId));
       } catch (error) {
         diag(`ERROR en entityDie: ${error}`);
@@ -309,6 +329,7 @@ export function initializeHermanasBoss() {
         const atacante = ev.damageSource?.damagingEntity;
         // Animacion de herida de las hermanas.
         if (HERMANAS.has(victima.typeId) && valida(victima)) {
+            sonidoConEnfriamiento(victima, "hurt", 20, () => sonidoJefa(victima, "hurt", 2));
             ponerPropiedad(victima, "orespawn:hurt_anim", true);
             system.runTimeout(() => { if (valida(victima)) ponerPropiedad(victima, "orespawn:hurt_anim", false); }, 8);
         }
@@ -317,6 +338,13 @@ export function initializeHermanasBoss() {
         // No toca la Ruby Sword ni su Hemorragia original.
         // instanceof Player (no typeId) para que tsc sepa que victima es
         // Player y tiene sendMessage; Entity a secas no lo tiene.
+        // Zarpazo al golpear al jugador (hermanas y gatos), sin spam.
+        if (victima instanceof Player && valida(atacante)
+            && (HERMANAS.has(atacante.typeId) || atacante.typeId === GATO)) {
+            sonidoConEnfriamiento(atacante, "swipe", 12, () => {
+                try { atacante.dimension.playSound("mob.orespawn.hermanas.swipe", atacante.location, { volume: 1.8 }); } catch {}
+            });
+        }
         if (victima instanceof Player && valida(atacante)) {
             const esNidalee = atacante.typeId === NIDALEE;
             const esAkiraEnfurecida = atacante.typeId === AKIRA
@@ -344,6 +372,26 @@ export function initializeHermanasBoss() {
                     .filter(p => valida(p))
                     .sort((x, y) => distancia(jefa.location, x.location) - distancia(jefa.location, y.location))[0];
                 if (!jugador || distancia(jefa.location, jugador.location) > 48) continue;
+                // Maullido distorsionado de ambiente/acecho: ocasional, con
+                // enfriamiento largo y aleatorio para que de miedo, no spam.
+                // Nidalee maulla mas seguido; enfurecida, mas grave y seguido.
+                if ((enfriamientoMaullido.get(jefa.id) ?? 0) <= system.currentTick
+                    && !enSalto.has(jefa.id)) {
+                    const enfurecida = !!jefa.getDynamicProperty(PROP_ENFURECIDA);
+                    sonidoJefa(jefa, "meow", 2.2, enfurecida ? 0.8 : 1);
+                    const base = jefa.typeId === NIDALEE ? 240 : 360;
+                    enfriamientoMaullido.set(jefa.id, system.currentTick
+                        + (enfurecida ? base / 2 : base) + Math.floor(Math.random() * 240));
+                }
+                // Pasos pesados al moverse en suelo cerca del jugador.
+                try {
+                    const v = jefa.getVelocity();
+                    const velH = Math.sqrt(v.x * v.x + v.z * v.z);
+                    if (jefa.isOnGround && velH > 0.12 && distancia(jefa.location, jugador.location) < 24) {
+                        sonidoConEnfriamiento(jefa, "step", jefa.typeId === AKIRA ? 14 : 10,
+                            () => sonidoJefa(jefa, "step", jefa.typeId === AKIRA ? 1.6 : 1.2));
+                    }
+                } catch {}
                 // Salto primero: si se lanza, este ciclo no ruge ni acecha.
                 const salto = intentarSalto(jefa, jugador);
                 const puedeRugir = jefa.typeId === AKIRA
@@ -367,6 +415,10 @@ export function initializeHermanasBoss() {
             let gatos = [];
             try { gatos = dimension.getEntities({ type: GATO }); } catch {}
             for (const gato of gatos.filter(valida)) {
+                if ((enfriamientoGato.get(gato.id) ?? 0) <= system.currentTick && Math.random() < 0.25) {
+                    enfriamientoGato.set(gato.id, system.currentTick + 160 + Math.floor(Math.random() * 240));
+                    try { gato.dimension.playSound("mob.orespawn.gato.meow", gato.location, { volume: 1.4 }); } catch {}
+                }
                 const parejaId = gato.getDynamicProperty(PROP_GATO_PAREJA);
                 const nace = gato.getDynamicProperty(PROP_GATO_NACE) ?? 0;
                 const jefaViva = [...dimension.getEntities({ type: AKIRA }), ...dimension.getEntities({ type: NIDALEE })]

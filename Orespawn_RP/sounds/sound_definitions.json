@@ -1,0 +1,141 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "mob.orespawn.akira.meow": {
+      "category": "hostile",
+      "max_distance": 48,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/akira_meow"
+      ]
+    },
+    "mob.orespawn.akira.roar": {
+      "category": "hostile",
+      "max_distance": 64,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/akira_roar"
+      ]
+    },
+    "mob.orespawn.akira.hurt": {
+      "category": "hostile",
+      "max_distance": 40,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/akira_hurt"
+      ]
+    },
+    "mob.orespawn.akira.death": {
+      "category": "hostile",
+      "max_distance": 64,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/akira_death"
+      ]
+    },
+    "mob.orespawn.akira.enrage": {
+      "category": "hostile",
+      "max_distance": 72,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/akira_enrage"
+      ]
+    },
+    "mob.orespawn.akira.land": {
+      "category": "hostile",
+      "max_distance": 32,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/land_akira"
+      ]
+    },
+    "mob.orespawn.akira.step": {
+      "category": "hostile",
+      "max_distance": 20,
+      "min_distance": 1,
+      "sounds": [
+        "sounds/orespawn/hermanas/step_akira"
+      ]
+    },
+    "mob.orespawn.nidalee.meow": {
+      "category": "hostile",
+      "max_distance": 48,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/nidalee_meow"
+      ]
+    },
+    "mob.orespawn.nidalee.roar": {
+      "category": "hostile",
+      "max_distance": 64,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/nidalee_roar"
+      ]
+    },
+    "mob.orespawn.nidalee.hurt": {
+      "category": "hostile",
+      "max_distance": 40,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/nidalee_hurt"
+      ]
+    },
+    "mob.orespawn.nidalee.death": {
+      "category": "hostile",
+      "max_distance": 64,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/nidalee_death"
+      ]
+    },
+    "mob.orespawn.nidalee.enrage": {
+      "category": "hostile",
+      "max_distance": 72,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/nidalee_enrage"
+      ]
+    },
+    "mob.orespawn.nidalee.land": {
+      "category": "hostile",
+      "max_distance": 32,
+      "min_distance": 2,
+      "sounds": [
+        "sounds/orespawn/hermanas/land_nidalee"
+      ]
+    },
+    "mob.orespawn.nidalee.step": {
+      "category": "hostile",
+      "max_distance": 20,
+      "min_distance": 1,
+      "sounds": [
+        "sounds/orespawn/hermanas/step_nidalee"
+      ]
+    },
+    "mob.orespawn.hermanas.swipe": {
+      "category": "hostile",
+      "max_distance": 24,
+      "min_distance": 1,
+      "sounds": [
+        "sounds/orespawn/hermanas/swipe"
+      ]
+    },
+    "mob.orespawn.hermanas.pounce": {
+      "category": "hostile",
+      "max_distance": 32,
+      "min_distance": 1,
+      "sounds": [
+        "sounds/orespawn/hermanas/pounce"
+      ]
+    },
+    "mob.orespawn.gato.meow": {
+      "category": "hostile",
+      "max_distance": 28,
+      "min_distance": 1,
+      "sounds": [
+        "sounds/orespawn/hermanas/gato_meow"
+      ]
+    }
+  }
+}

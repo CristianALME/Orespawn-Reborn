@@ -1,0 +1,17 @@
+{
+    "namespace": "hud",
+
+    "root_panel": {
+        "modifications": [
+            {
+                "array_name": "controls",
+                "operation": "insert_front",
+                "value": [
+                    {
+                        "mana_bar@orespawn_mana.mana_bar": {}
+                    }
+                ]
+            }
+        ]
+    }
+}

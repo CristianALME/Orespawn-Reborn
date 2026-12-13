@@ -33,9 +33,7 @@ export function initializeDeveloperCommands() {
                 ]
             },
 
-            (origin, args) => {
-
-                const targetLevel = args[0];
+            (origin, targetLevel) => {
 
                 const playerEntity = origin.initiator ?? origin.sourceEntity;
 

@@ -1,11 +1,11 @@
-
 import { world } from "@minecraft/server";
 
 export const DEFAULT_ATTRIBUTES = {
     strength: 1,
     defense: 1,
     vitality: 1,
-    agility: 1
+    agility: 1,
+    mana: 0
 };
 
 export function initializeAttributes() {
@@ -27,7 +27,8 @@ export function getAttribute(player, attribute) {
         return 1;
     }
 
-    return player.getDynamicProperty(`or_${attribute}`) ?? 1;
+    return player.getDynamicProperty(`or_${attribute}`)
+        ?? DEFAULT_ATTRIBUTES[attribute];
 }
 
 export function increaseAttribute(player, attribute, amount = 1) {

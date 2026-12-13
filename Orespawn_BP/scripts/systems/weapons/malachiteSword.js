@@ -37,7 +37,7 @@ function spawnGreenParticles(dimension, location, amount = 5) {
 
         try {
             dimension.spawnParticle(
-                "minecraft:villager_happy",
+                "minecraft:happy_villager_particle",
                 position
             );
         } catch {}

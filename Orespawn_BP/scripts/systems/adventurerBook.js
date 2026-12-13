@@ -18,7 +18,9 @@ function showAdventurerMenu(player) {
     const defense = player.getDynamicProperty("or_defense") ?? 1;
     const vitality = player.getDynamicProperty("or_vitality") ?? 1;
     const agility = player.getDynamicProperty("or_agility") ?? 1;
+    const mana = player.getDynamicProperty("or_mana") ?? 0;
 
+    const maximumMana = 100 + mana * 10;
     const requiredXP = level * 100;
 
     const form = new ActionFormData()
@@ -30,13 +32,15 @@ function showAdventurerMenu(player) {
             `§c⚔ Fuerza: §f${strength}\n` +
             `§7🛡 Defensa: §f${defense}\n` +
             `§c❤ Vitalidad: §f${vitality}\n` +
-            `§b✦ Agilidad: §f${agility}\n\n` +
+            `§b✦ Agilidad: §f${agility}\n` +
+            `§9✧ Maná: §fNivel ${mana} §7(${maximumMana} máximo)\n\n` +
             `§6Selecciona una habilidad para mejorarla.`
         )
         .button("⚔ Mejorar fuerza")
         .button("🛡 Mejorar defensa")
         .button("❤ Mejorar vitalidad")
         .button("✦ Mejorar agilidad")
+        .button("§9✧ Mejorar maná")
         .button("⚒ Forja y recetas")
         .button("Cerrar");
 
@@ -48,10 +52,11 @@ function showAdventurerMenu(player) {
             "strength",
             "defense",
             "vitality",
-            "agility"
+            "agility",
+            "mana"
         ];
 
-        if (response.selection < 4) {
+        if (response.selection < 5) {
 
             spendSkillPoint(
                 player,
@@ -65,7 +70,7 @@ function showAdventurerMenu(player) {
             return;
         }
 
-        if (response.selection === 4) {
+        if (response.selection === 5) {
             showRecipeCatalog(player);
         }
 
