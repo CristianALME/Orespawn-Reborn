@@ -1,10 +1,8 @@
-
+﻿
 import { initializeDeveloperCommands } from "./systems/developerCommands.js";
 import { initializeCore } from "./systems/core.js";
 import { initializeProgression } from "./systems/progression.js";
 import { initializeAttributes } from "./systems/attributes.js";
-import { initializeManaCore } from "./systems/mana/manaCore.js";
-import { initializeManaRegeneration } from "./systems/mana/manaRegeneration.js";
 import { initializeAdventurerBook } from "./systems/adventurerBook.js";
 import { initializeCombat } from "./systems/combat.js";
 import { initializeAttributeEffects } from "./systems/attributeEffects.js";
@@ -24,6 +22,10 @@ import { initializeSwordAbilities } from "./systems/weapons/index.js";
 import { initializeRubyKillHistory } from "./systems/rubyKillHistory.js";
 import { initializeRubyGuardianBeam } from "./systems/rubyGuardianBeam.js";
 
+import { initializeManaCore } from "./systems/mana/manaCore.js";
+import { initializeManaRegeneration } from "./systems/mana/manaRegeneration.js";
+import { initializeManaHud } from "./systems/mana/manaHud.js"; 
+
 // ======================================
 // MÃ“DULO 1 - RPG
 // ======================================
@@ -34,6 +36,7 @@ initializeProgression();
 initializeAttributes();
 initializeManaCore();
 initializeManaRegeneration();
+initializeManaHud();
 initializeCombat();
 initializeAttributeEffects();
 initializeSpecialMaterialSources();
