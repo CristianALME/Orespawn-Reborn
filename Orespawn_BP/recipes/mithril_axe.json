@@ -14,7 +14,7 @@
     ],
     "key": {
       "P": {
-        "item": "orespawn:mithril"
+        "item": "orespawn:mithril_ingot"
       },
       "S": {
         "item": "minecraft:stick"
@@ -22,7 +22,7 @@
     },
     "unlock": [
       {
-        "item": "orespawn:mithril"
+        "item": "orespawn:mithril_ingot"
       }
     ],
     "result": {

@@ -34,7 +34,6 @@ const HOSTILE_ENTITIES = new Set([
     "minecraft:piglin_brute",
     "minecraft:wither",
     "minecraft:parched",
-    "minecraft:zombie_nautilus",
     "minecraft:zombie_villager_v2",
     "minecraft:creaking",
 ]);
@@ -88,6 +87,9 @@ const NEUTRAL_ENTITIES = new Set([
     "minecraft:dolphin",
     "minecraft:goat",
     "minecraft:zombie_pigman",
+    // Montura neutral (auditoria 2026-12-12): no es hostil,
+    // su baja no debe entrar en el historial Ruby.
+    "minecraft:zombie_nautilus",
 ]);
 
 const ALLIED_ENTITIES = new Set([

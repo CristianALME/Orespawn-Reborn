@@ -14,7 +14,7 @@
     ],
     "key": {
       "P": {
-        "item": "orespawn:chaos"
+        "item": "orespawn:chaos_material"
       },
       "S": {
         "item": "minecraft:stick"
@@ -22,7 +22,7 @@
     },
     "unlock": [
       {
-        "item": "orespawn:chaos"
+        "item": "orespawn:chaos_material"
       }
     ],
     "result": {

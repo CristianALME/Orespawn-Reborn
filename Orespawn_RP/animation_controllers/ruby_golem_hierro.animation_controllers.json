@@ -1,0 +1,49 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.orespawn.ruby_golem_hierro.arm_movement": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "move"
+          ],
+          "transitions": [
+            {
+              "attack": "v.attack_time > 0.0 && v.attack_time < 1.0"
+            },
+            {
+              "has_target": "query.has_target"
+            }
+          ]
+        },
+        "has_target": {
+          "animations": [
+            "move_to_target"
+          ],
+          "transitions": [
+            {
+              "attack": "v.attack_time > 0.0 && v.attack_time < 1.0"
+            },
+            {
+              "default": "!query.has_target"
+            }
+          ]
+        },
+        "attack": {
+          "animations": [
+            "attack"
+          ],
+          "transitions": [
+            {
+              "has_target": "(v.attack_time <= 0.0 || v.attack_time >= 1.0) && query.has_target"
+            },
+            {
+              "default": "(v.attack_time <= 0.0 || v.attack_time >= 1.0) && !query.has_target"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

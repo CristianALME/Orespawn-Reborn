@@ -21,6 +21,7 @@
           "default": "orespawn:malachite_sword"
         }
       },
+      "orespawn:malachite_sword_abilities": {},
       "minecraft:max_stack_size": 1,
       "minecraft:damage": 7,
       "minecraft:hand_equipped": true

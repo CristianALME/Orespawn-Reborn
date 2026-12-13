@@ -32,10 +32,12 @@ const SPAWN_OFFSETS = [
 const RUBY_CUSTOM_VARIANTS = {
     "minecraft:zombie": "orespawn:ruby_zombie",
     "minecraft:creeper": "orespawn:ruby_creeper",
-    // Mob nuevo desde cero (reset 2026-12-12). Stray, Bogged,
-    // Wither Skeleton y Parched quedan como sub-rama futura del
-    // Esqueleto: no mapearlos hasta crear esa variante.
     "minecraft:skeleton": "orespawn:ruby_esqueleto",
+    // Sub-ramas del Esqueleto (piloto 2026-12-12): entidad
+    // separada por sub-variante, gear separado. Bogged y
+    // Parched quedan para la siguiente etapa.
+    "minecraft:stray": "orespawn:ruby_stray",
+    "minecraft:wither_skeleton": "orespawn:ruby_esqueleto_wither",
     // Abeja, Warden y Enderman Ruby ya funcionan en juego y se
     // conservan tal cual (revision 2026-12-12).
     "minecraft:bee": "orespawn:ruby_bee",
@@ -64,7 +66,19 @@ const RUBY_CUSTOM_VARIANTS = {
     "minecraft:ravager": "orespawn:ruby_devastador",
     "minecraft:creaking": "orespawn:ruby_creaking",
     "minecraft:slime": "orespawn:ruby_slime",
-    "minecraft:magma_cube": "orespawn:ruby_cubo_magma"
+    "minecraft:magma_cube": "orespawn:ruby_cubo_magma",
+    // Golem de Hierro Ruby (2026-12-12): neutral vanilla con
+    // variante Ruby propia, ya no resucita como vanilla.
+    "minecraft:iron_golem": "orespawn:ruby_golem_hierro",
+    // Rama Zombie de sub-ramas (2026-12-12): entidad separada
+    // por sub-variante, gear separado en el Ahogado. El aldeano
+    // vanilla puede morir como zombie_villager o como
+    // zombie_villager_v2 segun la version; ambas claves apuntan
+    // a la misma variante Ruby (35 variantes, 36 claves).
+    "minecraft:zombie_villager": "orespawn:ruby_zombie_aldeano",
+    "minecraft:zombie_villager_v2": "orespawn:ruby_zombie_aldeano",
+    "minecraft:husk": "orespawn:ruby_husk",
+    "minecraft:drowned": "orespawn:ruby_ahogado"
 };
 
 function getRubySummonType(originalTypeId) {

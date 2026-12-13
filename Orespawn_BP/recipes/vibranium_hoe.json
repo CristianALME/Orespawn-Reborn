@@ -14,7 +14,7 @@
     ],
     "key": {
       "P": {
-        "item": "orespawn:vibranium"
+        "item": "orespawn:vibranium_ingot"
       },
       "S": {
         "item": "minecraft:stick"
@@ -22,7 +22,7 @@
     },
     "unlock": [
       {
-        "item": "orespawn:vibranium"
+        "item": "orespawn:vibranium_ingot"
       }
     ],
     "result": {

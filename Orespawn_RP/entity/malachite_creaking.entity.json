@@ -1,0 +1,61 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:malachite_creaking",
+      "materials": {
+        "default": "creaking",
+        "eyes": "creaking_eyes"
+      },
+      "geometry": {
+        "default": "geometry.creaking"
+      },
+      "textures": {
+        "default": "textures/entity/malachite/creaking/creaking",
+        "eyes": "textures/entity/malachite/creaking/creaking_eyes"
+      },
+      "render_controllers": [
+        "controller.render.malachite_creaking.creaking",
+        "controller.render.malachite_creaking.creaking_eyes"
+      ],
+      "scripts": {
+        "pre_animation": [
+          "variable.walking = query.modified_move_speed > 0.01;",
+          "variable.attacking = variable.attack_time > 0.0;",
+          "variable.swaying = false;",
+          "variable.twitching = false;",
+          "variable.has_emissive_eyes = true;",
+          "variable.is_immobile = false;",
+          "variable.y_head_rotation = query.target_y_rotation;"
+        ],
+        "animate": [
+          "look_at_target_controller",
+          "walk_controller",
+          "attack_controller",
+          "sway_controller",
+          "twitch_controller"
+        ],
+        "should_update_effects_offscreen": "1.0"
+      },
+      "animations": {
+        "look_at_target": "animation.creaking.look_at_target",
+        "look_at_target_controller": "controller.animation.creaking.look_at_target",
+        "walk": "animation.creaking.walk",
+        "walk_controller": "controller.animation.creaking.walk",
+        "attack": "animation.creaking.attack",
+        "attack_controller": "controller.animation.creaking.attack",
+        "sway": "animation.creaking.sway",
+        "sway_controller": "controller.animation.creaking.sway",
+        "twitch": "animation.creaking.twitch",
+        "twitch_controller": "controller.animation.creaking.twitch"
+      },
+      "sound_effects": {
+        "sway": "mob.creaking.sway",
+        "twitch": "mob.creaking.twitch"
+      },
+      "spawn_egg": {
+        "texture": "spawn_egg_creaking"
+      }
+    }
+  }
+}

@@ -6,6 +6,7 @@ import {
     system,
     Player
 } from "@minecraft/server";
+import { getMana, getMaxMana } from "./mana/manaCore.js";
 
 // ======================================
 // ORESPAWN REBORN - COMANDOS DE JUGADOR
@@ -117,6 +118,48 @@ export function initializeDeveloperCommands() {
             }
         );
 
+// ======================================
+// DIAGNÓSTICO DEL SISTEMA DE MANÁ
+// ======================================
+
+        event.customCommandRegistry.registerCommand(
+            {
+                name: "orespawn:mana",
+                description: "Consulta tu estado de maná.",
+                permissionLevel: CommandPermissionLevel.Any,
+                cheatsRequired: false
+            },
+
+            (origin) => {
+                const player = origin.initiator ?? origin.sourceEntity;
+
+                if (!(player instanceof Player)) {
+                    return {
+                        status: CustomCommandStatus.Failure,
+                        message: "Este comando solo puede utilizarse desde un jugador."
+                    };
+                }
+
+                system.run(() => {
+                    const current = getMana(player);
+                    const maximum = getMaxMana(player);
+                    const level = Number(
+                        player.getDynamicProperty("or_mana") ?? 0
+                    );
+
+                    player.sendMessage("§b===== ORESPAWN: MANÁ =====");
+                    player.sendMessage(`§bManá actual: §f${current}/${maximum}`);
+                    player.sendMessage(`§bNivel de Maná: §f${level}`);
+                    player.sendMessage("§bRegeneración: §f1 punto por segundo");
+                    player.sendMessage("§b==========================");
+                });
+
+                return {
+                    status: CustomCommandStatus.Success,
+                    message: "Estado de maná consultado."
+                };
+            }
+        );
     });
 
 }

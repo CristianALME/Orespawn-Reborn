@@ -6,6 +6,7 @@ import {
     isAlliedEntity
 } from "./entityRelations.js";
 import { initializeRubyGuardianBeam } from "./rubyGuardianBeam.js";
+import { initializeHermanasBoss } from "./hermanasBoss.js";
 
 // ======================================
 // CONFIGURACION DEL HISTORIAL DE RUBY
@@ -22,14 +23,19 @@ const MAX_HISTORY = 3;
 // hostiles en entityRelations.js.
 //
 // Antes aqui estaban minecraft:iron_golem y minecraft:wither.
-// Se quitan a proposito: no tienen variante Ruby y
-// resucitarlos como vanilla era un error.
+// Se quitaron porque no tenian variante Ruby y resucitarlos
+// como vanilla era un error. El iron_golem vuelve el
+// 2026-12-12: ahora si tiene variante Ruby propia
+// (orespawn:ruby_golem_hierro). El wither sigue fuera.
 const SPECIAL_ALLOWED = new Set([
     "minecraft:bee",
     "minecraft:enderman",
     // Neutrales vanilla con variante Ruby nueva: su baja
     // tambien entra en el historial (2026-12-12).
-    "minecraft:piglin"
+    "minecraft:piglin",
+    // Golem de Hierro: neutral vanilla, entra solo porque
+    // ya tiene variante Ruby (2026-12-12).
+    "minecraft:iron_golem"
 ]);
 
 // Familias que identifican enemigos.
@@ -238,6 +244,7 @@ export function initializeRubyKillHistory() {
     // falta editar main.js a mano (idempotente si tambien
     // se llama desde main.js).
     initializeRubyGuardianBeam();
+    initializeHermanasBoss();
 
     console.warn(
         "[Orespawn] Historial de bajas de Ruby inicializado."

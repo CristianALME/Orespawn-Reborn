@@ -1,0 +1,70 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:akira",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/akira",
+        "enraged": "textures/entity/akira_enraged"
+      },
+      "geometry": {
+        "default": "geometry.orespawn.akira"
+      },
+      "animations": {
+        "idle": "animation.orespawn.akira.idle",
+        "walk": "animation.orespawn.akira.walk",
+        "prowl": "animation.orespawn.akira.prowl",
+        "run": "animation.orespawn.akira.run",
+        "pounce": "animation.orespawn.akira.pounce",
+        "attack": "animation.orespawn.akira.attack",
+        "roar": "animation.orespawn.akira.roar",
+        "hurt": "animation.orespawn.akira.hurt",
+        "death": "animation.orespawn.akira.death"
+      },
+      "scripts": {
+        "pre_animation": [
+          "v.attack_time = v.attack_time ?? -1.0;"
+        ],
+        "animate": [
+          {
+            "idle": "query.is_alive && query.is_on_ground && query.ground_speed < 0.1"
+          },
+          {
+            "walk": "query.is_alive && query.is_on_ground && query.ground_speed >= 0.1 && query.ground_speed < 4.5 && !query.has_target"
+          },
+          {
+            "prowl": "query.is_alive && query.is_on_ground && query.ground_speed >= 0.1 && query.ground_speed < 4.5 && query.has_target"
+          },
+          {
+            "run": "query.is_alive && query.is_on_ground && query.ground_speed >= 4.5"
+          },
+          {
+            "pounce": "query.is_alive && (query.property('orespawn:pouncing') || !query.is_on_ground)"
+          },
+          {
+            "attack": "query.is_alive && v.attack_time > 0.0"
+          },
+          {
+            "roar": "query.is_alive && query.property('orespawn:roaring')"
+          },
+          {
+            "hurt": "query.is_alive && query.property('orespawn:hurt_anim')"
+          },
+          {
+            "death": "!query.is_alive"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.orespawn.akira"
+      ],
+      "spawn_egg": {
+        "base_color": "#F2EDE4",
+        "overlay_color": "#E87E18"
+      }
+    }
+  }
+}
