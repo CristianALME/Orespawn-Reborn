@@ -1,5 +1,7 @@
 import { system } from "@minecraft/server";
 import { resurrectRubyEnemies } from "../rubyResurrection.js";
+import { getRubyKillHistory } from "../rubyKillHistory.js";
+import { trySpendSwordMana } from "./manaCosts.js";
 
 const RUBY_BLEED = {
     chance: 0.20,
@@ -103,6 +105,20 @@ function handleRubyUse(event) {
 
         return;
     }
+
+    // Sin victimas no hay disparo: ni mana ni enfriamiento.
+    if (getRubyKillHistory(player).length === 0) {
+        player.sendMessage(
+            "§cRuby no recuerda ninguna víctima."
+        );
+        return;
+    }
+
+    if (!trySpendSwordMana(
+        player,
+        "orespawn:ruby_sword",
+        "Resurrección Carmesí"
+    )) return;
 
     rubyCooldowns.set(player.id, now + RUBY_COOLDOWN);
 

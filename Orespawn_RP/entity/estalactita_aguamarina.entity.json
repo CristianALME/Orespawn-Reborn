@@ -1,0 +1,20 @@
+{
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "orespawn:estalactita_aguamarina",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/estalactita_aguamarina"
+   },
+   "geometry": {
+    "default": "geometry.orespawn.estalactita_aguamarina"
+   },
+   "render_controllers": [
+    "controller.render.orespawn.estalactita_aguamarina"
+   ]
+  }
+ }
+}

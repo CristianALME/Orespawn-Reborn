@@ -1,30 +1,16 @@
 {
-    "format_version":  "1.20.10",
-    "minecraft:recipe_shaped":  {
-                                    "key":  {
-                                                "S":  {
-                                                          "item":  "minecraft:stick"
-                                                      },
-                                                "P":  {
-                                                          "tag":  "minecraft:planks"
-                                                      }
-                                            },
-                                    "description":  {
-                                                        "identifier":  "orespawn:training_sword"
-                                                    },
-                                    "unlock": [
-                                        {"item": "minecraft:oak_planks"}
-                                    ],
-                                    "pattern":  [
-                                                    " P ",
-                                                    " P ",
-                                                    " S "
-                                                ],
-                                    "result":  {
-                                                   "item":  "orespawn:training_sword"
-                                               },
-                                    "tags":  [
-                                                 "crafting_table"
-                                             ]
-                                }
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "orespawn:training_sword" },
+    "tags": ["crafting_table"],
+    "unlock": [
+      { "item": "minecraft:oak_planks" }
+    ],
+    "pattern": [" P ", "PPP", " S "],
+    "key": {
+      "P": { "tag": "minecraft:planks" },
+      "S": { "item": "minecraft:stick" }
+    },
+    "result": { "item": "orespawn:training_sword" }
+  }
 }

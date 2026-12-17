@@ -1,5 +1,9 @@
 import { system } from "@minecraft/server";
 import { getEntityRelation } from "../entityRelations.js";
+import {
+    hasEnoughSwordMana,
+    spendSwordMana
+} from "./manaCosts.js";
 
 const MALACHITE = {
     passiveChance: 0.25,
@@ -155,6 +159,12 @@ function handleMalachiteUse(event) {
         return;
     }
 
+    if (!hasEnoughSwordMana(
+        player,
+        "orespawn:malachite_sword",
+        "Llamado de la Jungla"
+    )) return;
+
     const amount = Math.floor(
         Math.random() *
         (MALACHITE.summonMax - MALACHITE.summonMin + 1)
@@ -175,6 +185,9 @@ function handleMalachiteUse(event) {
 
         return;
     }
+
+    // Al menos un Creaking invocado: ahora si se cobra.
+    spendSwordMana(player, "orespawn:malachite_sword");
 
     playerCooldowns.set(
         player.id,

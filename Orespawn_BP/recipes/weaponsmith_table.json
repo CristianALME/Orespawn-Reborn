@@ -4,12 +4,12 @@
     "description": { "identifier": "orespawn:weaponsmith_table" },
     "tags": ["crafting_table"],
     "unlock": [
-        {"item": "minecraft:iron_ingot"}
+      { "item": "minecraft:iron_ingot" }
     ],
-    "pattern": ["I I", "ISI", "I I"],
+    "pattern": ["I I", "ICI", "I I"],
     "key": {
       "I": { "item": "minecraft:iron_ingot" },
-      "S": { "item": "minecraft:stick" }
+      "C": { "item": "minecraft:crafting_table" }
     },
     "result": { "item": "orespawn:weaponsmith_table" }
   }

@@ -23,7 +23,8 @@
       },
       "minecraft:max_stack_size": 1,
       "minecraft:damage": 16,
-      "minecraft:hand_equipped": true
+      "minecraft:hand_equipped": true,
+      "orespawn:void_sword_abilities": {}
     }
   }
 }

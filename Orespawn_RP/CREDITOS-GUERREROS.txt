@@ -1,0 +1,11 @@
+CREDITOS - GUERREROS DEL OPALO NEGRO
+====================================
+Modelos originales: Templar Armor, Reverent Warplate y Heavenly Mantle
+por @eanncrod (Blockbench Workshop), licencia CC BY 4.0.
+https://blockbenchworkshop.com/model/eanncrod/templar-armor
+https://blockbenchworkshop.com/model/eanncrod/reverent-warplate
+https://blockbenchworkshop.com/model/eanncrod/heavenly-mantle
+Licencia: https://creativecommons.org/licenses/by/4.0/
+Cambios: conversion de Geckolib a Bedrock (Reverent/Heavenly),
+escalado x1.5 a 3 bloques, animaciones nuevas (idle/caminar/ataque/
+mirar), locator de mano derecha e integracion como ayudantes invocables.

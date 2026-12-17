@@ -1,4 +1,8 @@
 import { system, EntityDamageCause } from "@minecraft/server";
+import {
+    hasEnoughSwordMana,
+    spendSwordMana
+} from "./manaCosts.js";
 
 const TOPAZ = {
     hitsRequired: 3,
@@ -244,13 +248,36 @@ function handleTopazUse(event) {
         return;
     }
 
+    if (!hasEnoughSwordMana(
+        player,
+        "orespawn:topaz_sword",
+        "Trueno Celestial"
+    )) return;
+
     try {
         const location = getLightningTarget(player);
+        // Arreglo 2026-12-17: apuntando cerca el rayo
+        // fallaba porque el punto caia dentro del bloque/
+        // entidad. Se levanta el punto y, si aun falla,
+        // se reintenta mas alto y con comando.
+        let spawned = false;
+        for (const dy of [0.5, 1.5, 3]) {
+            try {
+                player.dimension.spawnEntity("minecraft:lightning_bolt", {
+                    x: location.x, y: location.y + dy, z: location.z
+                });
+                spawned = true;
+                break;
+            } catch {}
+        }
+        if (!spawned) {
+            player.dimension.runCommand(
+                `summon lightning_bolt ${location.x} ${location.y + 1} ${location.z}`
+            );
+        }
 
-        player.dimension.spawnEntity(
-            "minecraft:lightning_bolt",
-            location
-        );
+        // El rayo ya cayo: ahora si se cobra.
+        spendSwordMana(player, "orespawn:topaz_sword");
 
         playerCooldowns.set(
             player.id,

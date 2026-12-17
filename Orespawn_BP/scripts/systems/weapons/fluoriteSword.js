@@ -1,6 +1,7 @@
 import { system, EntityDamageCause } from "@minecraft/server";
 import { getEntityRelation } from "../entityRelations.js";
 import { applyToxina } from "../toxina.js";
+import { trySpendSwordMana } from "./manaCosts.js";
 
 const FLUORITE = {
     passiveChance: 0.50,
@@ -229,6 +230,12 @@ function handleFluoriteUse(event) {
 
         return;
     }
+
+    if (!trySpendSwordMana(
+        player,
+        "orespawn:fluorite_sword",
+        "Nube Tóxica"
+    )) return;
 
     const center = {
         x: player.location.x,

@@ -1,5 +1,6 @@
 import { system, EntityDamageCause } from "@minecraft/server";
 import { getEntityRelation } from "../entityRelations.js";
+import { trySpendSwordMana } from "./manaCosts.js";
 
 const CHAOS = {
     passiveChance: 0.75,
@@ -308,6 +309,12 @@ function activateChaos(player) {
     );
 
     if (horizontalLength < 0.001) return;
+
+    if (!trySpendSwordMana(
+        player,
+        "orespawn:chaos_sword",
+        "Camino de la Destrucción"
+    )) return;
 
     cooldowns.set(player.id, now);
 

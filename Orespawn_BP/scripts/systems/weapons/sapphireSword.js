@@ -1,4 +1,5 @@
 import { system } from "@minecraft/server";
+import { trySpendSwordMana } from "./manaCosts.js";
 
 const SAPPHIRE = {
     passiveDuration: 40,
@@ -262,6 +263,12 @@ function handleSapphireUse(event) {
 
         return;
     }
+
+    if (!trySpendSwordMana(
+        player,
+        "orespawn:sapphire_sword",
+        "Dominio Glacial"
+    )) return;
 
     sapphireCooldowns.set(player.id, now + SAPPHIRE.cooldown);
 

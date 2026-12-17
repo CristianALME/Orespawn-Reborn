@@ -1,0 +1,42 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:guerrero_templario",
+      "min_engine_version": "1.8.0",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/guerrero_templario"
+      },
+      "geometry": {
+        "default": "geometry.orespawn.guerrero_templario"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "idle": "query.modified_move_speed <= 0.1"
+          },
+          {
+            "walk": "query.modified_move_speed > 0.1"
+          },
+          {
+            "attack": "query.has_target"
+          },
+          "look"
+        ]
+      },
+      "animations": {
+        "idle": "animation.guerrero_opalo.idle",
+        "walk": "animation.guerrero_opalo.walk",
+        "attack": "animation.guerrero_opalo.attack",
+        "look": "animation.guerrero_opalo.look"
+      },
+      "render_controllers": [
+        "controller.render.guerrero_opalo"
+      ],
+      "enable_attachables": true
+    }
+  }
+}
