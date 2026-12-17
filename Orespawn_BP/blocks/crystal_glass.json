@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "orespawn:crystal_glass",
+      "menu_category": {
+        "category": "nature",
+        "group": "orespawn:itemGroup.name.crystal_dimension"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.orespawn:crystal_glass.name",
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "orespawn_crystal_glass",
+          "render_method": "blend",
+          "face_dimming": false,
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:map_color": "#D2F0FA",
+      "minecraft:light_dampening": 0,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3.0
+      }
+    }
+  }
+}

@@ -6,6 +6,7 @@ import { registerTopazSwordAbilities } from "./topazSword.js";
 import { registerFluoriteSwordAbilities } from "./fluoriteSword.js";
 import { registerMalachiteSwordAbilities } from "./malachiteSword.js";
 import { registerChaosSwordAbilities } from "./chaosSword.js";
+import { registerBlackOpalSwordAbilities } from "./blackOpalSword.js";
 
 export function initializeSwordAbilities() {
     system.beforeEvents.startup.subscribe((event) => {
@@ -17,7 +18,7 @@ export function initializeSwordAbilities() {
         registerFluoriteSwordAbilities(registry);
         registerMalachiteSwordAbilities(registry);
         registerChaosSwordAbilities(registry);
-
+        registerBlackOpalSwordAbilities(registry);
         console.warn(
             "[Orespawn] Sistema modular de espadas inicializado."
         );

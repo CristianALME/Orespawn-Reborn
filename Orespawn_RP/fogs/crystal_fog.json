@@ -1,0 +1,11 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": { "identifier": "orespawn:crystal_fog" },
+    "distance": {
+      "air": { "fog_color": "#C4AEE8", "fog_start": 20.0, "fog_end": 52.0, "render_distance_type": "fixed" },
+      "weather": { "fog_color": "#B9A6DE", "fog_start": 16.0, "fog_end": 48.0, "render_distance_type": "fixed" },
+      "water": { "fog_color": "#8E7CC3", "fog_start": 0.0, "fog_end": 18.0, "render_distance_type": "fixed" }
+    }
+  }
+}

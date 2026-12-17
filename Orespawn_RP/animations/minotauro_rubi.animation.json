@@ -1,0 +1,175 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.orespawn.minotauro_rubi.idle": {
+      "loop": true,
+      "animation_length": 2,
+      "bones": {
+        "body": {
+          "position": [
+            0,
+            "Math.sin(query.anim_time*180)*0.4",
+            0
+          ]
+        },
+        "arm_left": {
+          "rotation": [
+            "Math.sin(query.anim_time*180)*4",
+            0,
+            4
+          ]
+        },
+        "arm_right": {
+          "rotation": [
+            "-Math.sin(query.anim_time*180)*4",
+            0,
+            -4
+          ]
+        },
+        "tail": {
+          "rotation": [
+            0,
+            "Math.sin(query.anim_time*360)*12",
+            0
+          ]
+        }
+      }
+    },
+    "animation.orespawn.minotauro_rubi.walk": {
+      "loop": true,
+      "bones": {
+        "leg_left": {
+          "rotation": [
+            "Math.sin(query.modified_distance_moved*38)*32",
+            0,
+            0
+          ]
+        },
+        "leg_right": {
+          "rotation": [
+            "-Math.sin(query.modified_distance_moved*38)*32",
+            0,
+            0
+          ]
+        },
+        "arm_left": {
+          "rotation": [
+            "-Math.sin(query.modified_distance_moved*38)*26",
+            0,
+            5
+          ]
+        },
+        "arm_right": {
+          "rotation": [
+            "Math.sin(query.modified_distance_moved*38)*26",
+            0,
+            -5
+          ]
+        },
+        "body": {
+          "position": [
+            0,
+            "Math.abs(Math.sin(query.modified_distance_moved*38))*1.2",
+            0
+          ]
+        }
+      }
+    },
+    "animation.orespawn.minotauro_rubi.charge": {
+      "loop": true,
+      "animation_length": 0.5,
+      "bones": {
+        "head": {
+          "rotation": [
+            38,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "rotation": [
+            18,
+            0,
+            0
+          ]
+        },
+        "arm_left": {
+          "rotation": [
+            -55,
+            0,
+            12
+          ]
+        },
+        "arm_right": {
+          "rotation": [
+            -55,
+            0,
+            -12
+          ]
+        },
+        "leg_left": {
+          "rotation": [
+            "Math.sin(query.anim_time*720)*45",
+            0,
+            0
+          ]
+        },
+        "leg_right": {
+          "rotation": [
+            "-Math.sin(query.anim_time*720)*45",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.orespawn.minotauro_rubi.attack": {
+      "animation_length": 0.45,
+      "bones": {
+        "arm_right": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -5
+            ],
+            "0.15": [
+              -110,
+              0,
+              -15
+            ],
+            "0.3": [
+              45,
+              0,
+              0
+            ],
+            "0.45": [
+              0,
+              0,
+              -5
+            ]
+          }
+        },
+        "head": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.2": [
+              25,
+              0,
+              0
+            ],
+            "0.45": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

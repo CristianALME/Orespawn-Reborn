@@ -1,0 +1,36 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "orespawn:crystal_painting"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "BAB",
+      "APA",
+      "BAB"
+    ],
+    "key": {
+      "B": {
+        "item": "orespawn:black_opal"
+      },
+      "A": {
+        "item": "orespawn:aquamarine"
+      },
+      "P": {
+        "item": "minecraft:painting"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:painting"
+      }
+    ],
+    "result": {
+      "item": "orespawn:crystal_painting",
+      "count": 1
+    }
+  }
+}

@@ -322,6 +322,9 @@
     },
     "orespawn:chaos_hoe": {
       "textures": "textures/items/hoe/chaos_hoe"
+    },
+    "orespawn:crystal_painting": {
+      "textures": "textures/items/crystal_painting"
     }
   }
 }

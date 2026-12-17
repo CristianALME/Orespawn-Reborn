@@ -54,6 +54,138 @@
     },
     "orespawn_fenixia_sanctuary": {
       "textures": "textures/blocks/fenixia_sanctuary"
+    },
+    "orespawn_crystal_grass": {
+      "textures": "textures/blocks/crystal_grass"
+    },
+    "orespawn_crystal_dirt": {
+      "textures": "textures/blocks/crystal_dirt"
+    },
+    "orespawn_crystal_stone": {
+      "textures": "textures/blocks/crystal_stone"
+    },
+    "orespawn_crystal_deepslate": {
+      "textures": "textures/blocks/crystal_deepslate"
+    },
+    "orespawn_crystal_sand": {
+      "textures": "textures/blocks/crystal_sand"
+    },
+    "orespawn_crystal_gravel": {
+      "textures": "textures/blocks/crystal_gravel"
+    },
+    "orespawn_crystal_clay": {
+      "textures": "textures/blocks/crystal_clay"
+    },
+    "orespawn_crystal_log": {
+      "textures": "textures/blocks/crystal_log"
+    },
+    "orespawn_crystal_log_light": {
+      "textures": "textures/blocks/crystal_log_light"
+    },
+    "orespawn_crystal_log_pink": {
+      "textures": "textures/blocks/crystal_log_pink"
+    },
+    "orespawn_crystal_leaves": {
+      "textures": "textures/blocks/crystal_leaves"
+    },
+    "orespawn_crystal_leaves_dark": {
+      "textures": "textures/blocks/crystal_leaves_dark"
+    },
+    "orespawn_crystal_leaves_pink": {
+      "textures": "textures/blocks/crystal_leaves_pink"
+    },
+    "orespawn_crystal_leaves_white": {
+      "textures": "textures/blocks/crystal_leaves_white"
+    },
+    "orespawn_crystal_snow": {
+      "textures": "textures/blocks/crystal_snow"
+    },
+    "orespawn_crystal_ice": {
+      "textures": "textures/blocks/crystal_ice"
+    },
+    "orespawn_crystal_terracotta": {
+      "textures": "textures/blocks/crystal_terracotta"
+    },
+    "orespawn_crystal_planks": {
+      "textures": "textures/blocks/crystal_planks"
+    },
+    "orespawn_crystal_bricks": {
+      "textures": "textures/blocks/crystal_bricks"
+    },
+    "orespawn_crystal_wool": {
+      "textures": "textures/blocks/crystal_wool"
+    },
+    "orespawn_crystal_glass": {
+      "textures": "textures/blocks/crystal_glass"
+    },
+    "orespawn_crystal_mycelium": {
+      "textures": "textures/blocks/crystal_mycelium"
+    },
+    "orespawn_crystal_mud": {
+      "textures": "textures/blocks/crystal_mud"
+    },
+    "orespawn_crystal_basalt": {
+      "textures": "textures/blocks/crystal_basalt"
+    },
+    "orespawn_crystal_obsidian": {
+      "textures": "textures/blocks/crystal_obsidian"
+    },
+    "orespawn_crystal_netherrack": {
+      "textures": "textures/blocks/crystal_netherrack"
+    },
+    "orespawn_crystal_end_stone": {
+      "textures": "textures/blocks/crystal_end_stone"
+    },
+    "orespawn_crystal_prismarine": {
+      "textures": "textures/blocks/crystal_prismarine"
+    },
+    "orespawn_crystal_coral": {
+      "textures": "textures/blocks/crystal_coral"
+    },
+    "orespawn_crystal_pumpkin": {
+      "textures": "textures/blocks/crystal_pumpkin"
+    },
+    "orespawn_crystal_melon": {
+      "textures": "textures/blocks/crystal_melon"
+    },
+    "orespawn_crystal_hay": {
+      "textures": "textures/blocks/crystal_hay"
+    },
+    "orespawn_crystal_cactus": {
+      "textures": "textures/blocks/crystal_cactus"
+    },
+    "orespawn_crystal_bamboo": {
+      "textures": "textures/blocks/crystal_bamboo"
+    },
+    "orespawn_crystal_mushroom": {
+      "textures": "textures/blocks/crystal_mushroom"
+    },
+    "orespawn_crystal_path": {
+      "textures": "textures/blocks/crystal_path"
+    },
+    "orespawn_crystal_coal_ore": {
+      "textures": "textures/blocks/crystal_coal_ore"
+    },
+    "orespawn_crystal_iron_ore": {
+      "textures": "textures/blocks/crystal_iron_ore"
+    },
+    "orespawn_crystal_copper_ore": {
+      "textures": "textures/blocks/crystal_copper_ore"
+    },
+    "orespawn_crystal_gold_ore": {
+      "textures": "textures/blocks/crystal_gold_ore"
+    },
+    "orespawn_crystal_redstone_ore": {
+      "textures": "textures/blocks/crystal_redstone_ore"
+    },
+    "orespawn_crystal_lapis_ore": {
+      "textures": "textures/blocks/crystal_lapis_ore"
+    },
+    "orespawn_crystal_diamond_ore": {
+      "textures": "textures/blocks/crystal_diamond_ore"
+    },
+    "orespawn_crystal_emerald_ore": {
+      "textures": "textures/blocks/crystal_emerald_ore"
     }
   }
 }

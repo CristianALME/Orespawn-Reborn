@@ -1,4 +1,4 @@
-﻿
+
 import { initializeDeveloperCommands } from "./systems/developerCommands.js";
 import { initializeCore } from "./systems/core.js";
 import { initializeProgression } from "./systems/progression.js";
@@ -22,9 +22,16 @@ import { initializeSwordAbilities } from "./systems/weapons/index.js";
 import { initializeRubyKillHistory } from "./systems/rubyKillHistory.js";
 import { initializeRubyGuardianBeam } from "./systems/rubyGuardianBeam.js";
 
+
 import { initializeManaCore } from "./systems/mana/manaCore.js";
 import { initializeManaRegeneration } from "./systems/mana/manaRegeneration.js";
-import { initializeManaHud } from "./systems/mana/manaHud.js"; 
+import { initializeManaHud } from "./systems/mana/manaHud.js";
+import { initializeCrystalDimension } from "./systems/crystalDimension.js";
+import { initializeMinotauroRubi } from "./systems/minotauroRubi.js";
+import { initializeGargolaLobo } from "./systems/gargolaLobo.js";
+import { initializeDarkCorruption } from "./systems/darkCorruption.js";
+
+
 
 // ======================================
 // MÃ“DULO 1 - RPG
@@ -46,6 +53,7 @@ initializeFenixia();
 initializeSwordAbilities();
 initializeRubyKillHistory();
 initializeRubyGuardianBeam();
+initializeCrystalDimension();
 
 // ======================================
 // MÃ“DULO 2 - FABRICACIÃ“N Y MATERIALES
@@ -58,7 +66,9 @@ initializeProcessingCatalog();
 initializeProduction();
 initializeCraftingStations();
 initializeAlloyCatalog();
-
+initializeMinotauroRubi();
+initializeGargolaLobo();
+initializeDarkCorruption();
 console.warn(
     "[Orespawn Reborn] Todos los mÃ³dulos han sido inicializados."
 );

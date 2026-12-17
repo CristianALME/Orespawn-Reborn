@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "orespawn:crystal_basalt",
+      "menu_category": {
+        "category": "nature",
+        "group": "orespawn:itemGroup.name.crystal_dimension"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.orespawn:crystal_basalt.name",
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "orespawn_crystal_basalt",
+          "render_method": "opaque",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:map_color": "#5A5A64",
+      "minecraft:light_dampening": 15,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3.0
+      }
+    }
+  }
+}

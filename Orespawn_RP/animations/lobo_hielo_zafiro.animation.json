@@ -1,0 +1,78 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.orespawn.lobo_hielo_zafiro.idle": {
+      "loop": true,
+      "animation_length": 2,
+      "bones": {
+        "tail": {
+          "rotation": [
+            0,
+            "Math.sin(query.anim_time*180)*10",
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "Math.sin(query.anim_time*90)*4",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.orespawn.lobo_hielo_zafiro.walk": {
+      "loop": true,
+      "animation_length": 0.7,
+      "bones": {
+        "leg_front_left": {
+          "rotation": [
+            "Math.sin(query.anim_time*514)*35",
+            0,
+            0
+          ]
+        },
+        "leg_back_right": {
+          "rotation": [
+            "Math.sin(query.anim_time*514)*35",
+            0,
+            0
+          ]
+        },
+        "leg_front_right": {
+          "rotation": [
+            "-Math.sin(query.anim_time*514)*35",
+            0,
+            0
+          ]
+        },
+        "leg_back_left": {
+          "rotation": [
+            "-Math.sin(query.anim_time*514)*35",
+            0,
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            0,
+            "Math.sin(query.anim_time*514)*8",
+            0
+          ]
+        }
+      }
+    },
+    "animation.orespawn.lobo_hielo_zafiro.attack": {
+      "animation_length": 0.45,
+      "bones": {
+        "head": {
+          "rotation": [
+            35,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

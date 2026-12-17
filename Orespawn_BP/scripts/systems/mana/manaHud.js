@@ -47,11 +47,12 @@ export function initializeManaHud() {
         for (const player of world.getAllPlayers()) {
             try {
                 if (!isManaEnabled(player)) {
-                    // Creativo: ocultar una vez y no enviar más.
-                    if (lastSent.get(player.id) !== "") {
-                        player.onScreenDisplay.setActionBar("");
-                        lastSent.set(player.id, "");
-                    }
+                    // Creativo: reemplazar el marcador por un texto sin
+                    // marcador en cada refresco. Un actionbar vacio no crea
+                    // control nuevo en la factory y el panel anterior se
+                    // quedaba visible; "§r " si lo reemplaza y oculta la barra.
+                    player.onScreenDisplay.setActionBar(MARKER); // sin segmentos: panel oculto y sin fondo vanilla
+                    lastSent.set(player.id, "");
                     continue;
                 }
 

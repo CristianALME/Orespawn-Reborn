@@ -1,0 +1,24 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "orespawn:crystal_painting",
+      "menu_category": {
+        "category": "items",
+        "group": "orespawn:itemGroup.name.crystal_dimension"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "textures": {
+          "default": "orespawn:crystal_painting"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "Cuadro de la Dimensi\u00f3n de Cristal"
+      },
+      "minecraft:max_stack_size": 1,
+      "orespawn:crystal_painting_use": {}
+    }
+  }
+}

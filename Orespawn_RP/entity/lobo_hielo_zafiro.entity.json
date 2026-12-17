@@ -1,0 +1,45 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:lobo_hielo_zafiro",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/lobo_hielo_zafiro"
+      },
+      "geometry": {
+        "default": "geometry.orespawn.lobo_hielo_zafiro"
+      },
+      "animations": {
+        "idle": "animation.orespawn.lobo_hielo_zafiro.idle",
+        "walk": "animation.orespawn.lobo_hielo_zafiro.walk",
+        "attack": "animation.orespawn.lobo_hielo_zafiro.attack"
+      },
+      "scripts": {
+        "pre_animation": [
+          "v.attack_time = v.attack_time ?? -1.0;"
+        ],
+        "animate": [
+          {
+            "walk": "query.is_alive && query.ground_speed >= 0.1"
+          },
+          {
+            "idle": "query.is_alive && query.ground_speed < 0.1"
+          },
+          {
+            "attack": "query.is_alive && v.attack_time > 0.0"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.orespawn.lobo_hielo_zafiro"
+      ],
+      "spawn_egg": {
+        "base_color": "#E8F2FA",
+        "overlay_color": "#1E82EB"
+      }
+    }
+  }
+}

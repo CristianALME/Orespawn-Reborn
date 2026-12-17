@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "orespawn:crystal_redstone_ore",
+      "menu_category": {
+        "category": "nature",
+        "group": "orespawn:itemGroup.name.crystal_dimension"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.orespawn:crystal_redstone_ore.name",
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "orespawn_crystal_redstone_ore",
+          "render_method": "alpha_test",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:map_color": "#F03232",
+      "minecraft:light_dampening": 15,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3.0
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "orespawn:cuadro_cristal",
+      "materials": {
+        "default": "entity"
+      },
+      "textures": {
+        "default": "textures/entity/cuadro_cristal"
+      },
+      "geometry": {
+        "default": "geometry.orespawn.cuadro_cristal"
+      },
+      "animations": {
+        "idle": "animation.orespawn.cuadro_cristal.idle"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.orespawn.cuadro_cristal"
+      ]
+    }
+  }
+}
