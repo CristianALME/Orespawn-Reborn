@@ -219,7 +219,15 @@ function getLightningTarget(player) {
     }
 
     if (blockHit) {
-        return blockHit.faceLocation;
+        // faceLocation es RELATIVO a la esquina del bloque
+        // (0..1), no absoluto: hay que sumarle la posicion
+        // del bloque golpeado, igual que en Alejandrita v3.
+        const blockLoc = blockHit.block.location;
+        return {
+            x: blockLoc.x + blockHit.faceLocation.x,
+            y: blockLoc.y + blockHit.faceLocation.y,
+            z: blockLoc.z + blockHit.faceLocation.z
+        };
     }
 
     const head = player.getHeadLocation();

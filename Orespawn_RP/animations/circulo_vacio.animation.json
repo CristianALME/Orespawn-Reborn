@@ -1,0 +1,18 @@
+{
+ "format_version": "1.10.0",
+ "animations": {
+  "animation.orespawn.circulo_vacio.giro": {
+   "loop": true,
+   "animation_length": 1.0,
+   "bones": {
+    "root": {
+     "rotation": [
+      0,
+      0,
+      "query.life_time * 360"
+     ]
+    }
+   }
+  }
+ }
+}

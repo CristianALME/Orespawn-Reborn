@@ -102,8 +102,20 @@ const ACTIVE_SWORDS = {
         cooldownText: "45 s"
     },
     "orespawn:void_sword": {
-        activeName: "Agujero Negro",
+        activeName: "Circulo del Vacio",
         cooldownText: "40 s"
+    },
+    "orespawn:vibranium_sword": {
+        activeName: "Descarga cinetica",
+        cooldownText: "30 s"
+    },
+    "orespawn:alexandrite_sword": {
+        activeName: "Salto Camaleon (teleport 150)",
+        cooldownText: "15 s"
+    },
+    "orespawn:mithril_sword": {
+        activeName: "Explosion (3 TNT)",
+        cooldownText: "25 s"
     },
     "orespawn:chaos_sword": {
         activeName: "Camino de la Destruccion",

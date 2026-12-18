@@ -1,49 +1,46 @@
 {
-  "format_version": "1.10.0",
-  "minecraft:client_entity": {
-    "description": {
-      "identifier": "orespawn:minotauro_rubi",
-      "materials": {
-        "default": "entity_alphatest"
-      },
-      "textures": {
-        "default": "textures/entity/minotauro_rubi"
-      },
-      "geometry": {
-        "default": "geometry.orespawn.minotauro_rubi"
-      },
-      "animations": {
-        "idle": "animation.orespawn.minotauro_rubi.idle",
-        "walk": "animation.orespawn.minotauro_rubi.walk",
-        "charge": "animation.orespawn.minotauro_rubi.charge",
-        "attack": "animation.orespawn.minotauro_rubi.attack"
-      },
-      "scripts": {
-        "pre_animation": [
-          "v.attack_time = v.attack_time ?? -1.0;"
-        ],
-        "animate": [
-          {
-            "charge": "query.is_alive && query.property('orespawn:charging')"
-          },
-          {
-            "walk": "query.is_alive && query.ground_speed >= 0.1"
-          },
-          {
-            "idle": "query.is_alive && query.ground_speed < 0.1"
-          },
-          {
-            "attack": "query.is_alive && v.attack_time > 0.0"
-          }
-        ]
-      },
-      "render_controllers": [
-        "controller.render.orespawn.minotauro_rubi"
-      ],
-      "spawn_egg": {
-        "base_color": "#1A0F14",
-        "overlay_color": "#D9142E"
-      }
-    }
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "orespawn:minotauro_rubi",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/minotauro_rubi"
+   },
+   "geometry": {
+    "default": "geometry.orespawn.minotauro_rubi"
+   },
+   "animations": {
+    "idle": "animation.orespawn.minotauro_rubi.idle",
+    "walk": "animation.orespawn.minotauro_rubi.walk",
+    "run": "animation.orespawn.minotauro_rubi.run",
+    "attack": "animation.orespawn.minotauro_rubi.attack"
+   },
+   "scripts": {
+    "animate": [
+     {
+      "run": "query.is_alive && query.property('orespawn:charging')"
+     },
+     {
+      "walk": "query.is_alive && !query.property('orespawn:charging') && query.ground_speed >= 0.1"
+     },
+     {
+      "idle": "query.is_alive && !query.property('orespawn:charging') && query.ground_speed < 0.1 && !query.has_target"
+     },
+     {
+      "attack": "query.is_alive && !query.property('orespawn:charging') && query.has_target"
+     }
+    ]
+   },
+   "render_controllers": [
+    "controller.render.orespawn.minotauro_rubi"
+   ],
+   "spawn_egg": {
+    "base_color": "#1A0F14",
+    "overlay_color": "#D9142E"
+   }
   }
+ }
 }

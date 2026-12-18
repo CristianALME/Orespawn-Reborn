@@ -1,70 +1,54 @@
 {
-  "format_version": "1.26.0",
-  "minecraft:client_entity": {
-    "description": {
-      "identifier": "orespawn:nidalee",
-      "materials": {
-        "default": "entity_alphatest"
-      },
-      "textures": {
-        "default": "textures/entity/nidalee",
-        "enraged": "textures/entity/nidalee_enraged"
-      },
-      "geometry": {
-        "default": "geometry.orespawn.nidalee"
-      },
-      "animations": {
-        "idle": "animation.orespawn.nidalee.idle",
-        "walk": "animation.orespawn.nidalee.walk",
-        "prowl": "animation.orespawn.nidalee.prowl",
-        "run": "animation.orespawn.nidalee.run",
-        "pounce": "animation.orespawn.nidalee.pounce",
-        "attack": "animation.orespawn.nidalee.attack",
-        "roar": "animation.orespawn.nidalee.roar",
-        "hurt": "animation.orespawn.nidalee.hurt",
-        "death": "animation.orespawn.nidalee.death"
-      },
-      "scripts": {
-        "pre_animation": [
-          "v.attack_time = v.attack_time ?? -1.0;"
-        ],
-        "animate": [
-          {
-            "idle": "query.is_alive && query.is_on_ground && query.ground_speed < 0.1"
-          },
-          {
-            "walk": "query.is_alive && query.is_on_ground && query.ground_speed >= 0.1 && query.ground_speed < 4.5 && !query.has_target"
-          },
-          {
-            "prowl": "query.is_alive && query.is_on_ground && query.ground_speed >= 0.1 && query.ground_speed < 4.5 && query.has_target"
-          },
-          {
-            "run": "query.is_alive && query.is_on_ground && query.ground_speed >= 4.5"
-          },
-          {
-            "pounce": "query.is_alive && (query.property('orespawn:pouncing') || !query.is_on_ground)"
-          },
-          {
-            "attack": "query.is_alive && v.attack_time > 0.0"
-          },
-          {
-            "roar": "query.is_alive && query.property('orespawn:roaring')"
-          },
-          {
-            "hurt": "query.is_alive && query.property('orespawn:hurt_anim')"
-          },
-          {
-            "death": "!query.is_alive"
-          }
-        ]
-      },
-      "render_controllers": [
-        "controller.render.orespawn.nidalee"
-      ],
-      "spawn_egg": {
-        "base_color": "#101016",
-        "overlay_color": "#FFAA14"
-      }
-    }
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "orespawn:nidalee",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/nidalee",
+    "enraged": "textures/entity/nidalee_enraged"
+   },
+   "geometry": {
+    "default": "geometry.orespawn.nidalee"
+   },
+   "animations": {
+    "idle": "animation.orespawn.nidalee.idle",
+    "walk": "animation.orespawn.nidalee.walk",
+    "run": "animation.orespawn.nidalee.run",
+    "attack": "animation.orespawn.nidalee.attack",
+    "roar": "animation.orespawn.nidalee.roar",
+    "death": "animation.orespawn.nidalee.death",
+    "controller": "controller.animation.orespawn.nidalee"
+   },
+   "scripts": {
+    "pre_animation": [
+     "v.attack_time = v.attack_time ?? -1.0;"
+    ],
+    "animate": [
+     {
+      "idle": "query.is_alive && query.is_on_ground && query.ground_speed < 0.1 && !query.property('orespawn:roaring')"
+     },
+     {
+      "walk": "query.is_alive && query.is_on_ground && query.ground_speed >= 0.1 && query.ground_speed < 4.5 && !query.property('orespawn:roaring') && !query.property('orespawn:pouncing')"
+     },
+     {
+      "run": "query.is_alive && (query.property('orespawn:pouncing') || !query.is_on_ground || query.ground_speed >= 4.5) && !query.property('orespawn:roaring')"
+     },
+     {
+      "attack": "query.is_alive && v.attack_time > 0.0 && !query.property('orespawn:roaring')"
+     },
+     "controller"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.orespawn.nidalee"
+   ],
+   "spawn_egg": {
+    "base_color": "#101016",
+    "overlay_color": "#FFAA14"
+   }
   }
+ }
 }

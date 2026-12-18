@@ -1,0 +1,122 @@
+{
+ "format_version": "1.10.0",
+ "animation_controllers": {
+  "controller.animation.orespawn.gargola_piedra_lunar": {
+   "initial_state": "idle",
+   "states": {
+    "idle": {
+     "animations": [
+      "idle"
+     ],
+     "transitions": [
+      {
+       "death": "!query.is_alive"
+      },
+      {
+       "roar": "query.property('orespawn:awake') && query.has_target"
+      },
+      {
+       "fly": "query.property('orespawn:awake') && !query.is_on_ground"
+      },
+      {
+       "walk": "query.property('orespawn:awake') && query.is_on_ground && query.ground_speed >= 0.1"
+      }
+     ],
+     "blend_transition": 0.15
+    },
+    "walk": {
+     "animations": [
+      "walk"
+     ],
+     "transitions": [
+      {
+       "death": "!query.is_alive"
+      },
+      {
+       "roar": "query.property('orespawn:awake') && query.has_target && query.ground_speed < 0.1"
+      },
+      {
+       "attack": "query.property('orespawn:awake') && query.has_target && query.ground_speed >= 0.1"
+      },
+      {
+       "fly": "query.property('orespawn:awake') && !query.is_on_ground"
+      },
+      {
+       "idle": "!query.property('orespawn:awake') || query.ground_speed < 0.1"
+      }
+     ],
+     "blend_transition": 0.15
+    },
+    "fly": {
+     "animations": [
+      "fly"
+     ],
+     "transitions": [
+      {
+       "death": "!query.is_alive"
+      },
+      {
+       "attack": "query.property('orespawn:awake') && query.has_target"
+      },
+      {
+       "walk": "query.property('orespawn:awake') && query.is_on_ground && query.ground_speed >= 0.1"
+      },
+      {
+       "idle": "query.is_on_ground"
+      }
+     ],
+     "blend_transition": 0.15
+    },
+    "roar": {
+     "animations": [
+      "roar"
+     ],
+     "transitions": [
+      {
+       "death": "!query.is_alive"
+      },
+      {
+       "attack": "query.all_animations_finished && query.has_target"
+      },
+      {
+       "fly": "query.all_animations_finished && !query.is_on_ground"
+      },
+      {
+       "walk": "query.all_animations_finished && query.ground_speed >= 0.1"
+      },
+      {
+       "idle": "query.all_animations_finished"
+      }
+     ],
+     "blend_transition": 0.15
+    },
+    "attack": {
+     "animations": [
+      "attack"
+     ],
+     "transitions": [
+      {
+       "death": "!query.is_alive"
+      },
+      {
+       "fly": "query.all_animations_finished && !query.is_on_ground"
+      },
+      {
+       "walk": "query.all_animations_finished && query.ground_speed >= 0.1"
+      },
+      {
+       "idle": "query.all_animations_finished"
+      }
+     ],
+     "blend_transition": 0.15
+    },
+    "death": {
+     "animations": [
+      "death"
+     ],
+     "blend_transition": 0.15
+    }
+   }
+  }
+ }
+}

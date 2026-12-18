@@ -12,6 +12,9 @@ import { registerAquamarineSwordAbilities } from "./aquamarineSword.js";
 import { registerJadeSwordAbilities } from "./jadeSword.js";
 import { registerAdamantiumSwordAbilities } from "./adamantiumSword.js";
 import { registerVoidSwordAbilities } from "./voidSword.js";
+import { registerVibraniumSwordAbilities } from "./vibraniumSword.js";
+import { registerAlexandriteSwordAbilities } from "./alexandriteSword.js";
+import { registerMithrilSwordAbilities } from "./mithrilSword.js";
 
 export function initializeSwordAbilities() {
     system.beforeEvents.startup.subscribe((event) => {
@@ -29,6 +32,9 @@ export function initializeSwordAbilities() {
         registerJadeSwordAbilities(registry);
         registerAdamantiumSwordAbilities(registry);
         registerVoidSwordAbilities(registry);
+        registerVibraniumSwordAbilities(registry);
+        registerAlexandriteSwordAbilities(registry);
+        registerMithrilSwordAbilities(registry);
 
         console.warn(
             "[Orespawn] Sistema modular de espadas inicializado."

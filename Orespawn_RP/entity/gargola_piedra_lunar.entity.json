@@ -1,45 +1,38 @@
 {
-  "format_version": "1.10.0",
-  "minecraft:client_entity": {
-    "description": {
-      "identifier": "orespawn:gargola_piedra_lunar",
-      "materials": {
-        "default": "entity_alphatest"
-      },
-      "textures": {
-        "default": "textures/entity/gargola_piedra_lunar"
-      },
-      "geometry": {
-        "default": "geometry.orespawn.gargola_piedra_lunar"
-      },
-      "animations": {
-        "idle": "animation.orespawn.gargola_piedra_lunar.idle",
-        "fly": "animation.orespawn.gargola_piedra_lunar.fly",
-        "attack": "animation.orespawn.gargola_piedra_lunar.attack"
-      },
-      "scripts": {
-        "pre_animation": [
-          "v.attack_time = v.attack_time ?? -1.0;"
-        ],
-        "animate": [
-          {
-            "fly": "query.is_alive && !query.is_on_ground"
-          },
-          {
-            "idle": "query.is_alive && query.is_on_ground"
-          },
-          {
-            "attack": "query.is_alive && v.attack_time > 0.0"
-          }
-        ]
-      },
-      "render_controllers": [
-        "controller.render.orespawn.gargola_piedra_lunar"
-      ],
-      "spawn_egg": {
-        "base_color": "#464A52",
-        "overlay_color": "#6EDCFF"
-      }
-    }
+ "format_version": "1.10.0",
+ "minecraft:client_entity": {
+  "description": {
+   "identifier": "orespawn:gargola_piedra_lunar",
+   "materials": {
+    "default": "entity_alphatest"
+   },
+   "textures": {
+    "default": "textures/entity/gargola_piedra_lunar"
+   },
+   "geometry": {
+    "default": "geometry.orespawn.gargola_piedra_lunar"
+   },
+   "animations": {
+    "idle": "animation.orespawn.gargola_piedra_lunar.idle",
+    "walk": "animation.orespawn.gargola_piedra_lunar.walk",
+    "fly": "animation.orespawn.gargola_piedra_lunar.fly",
+    "attack": "animation.orespawn.gargola_piedra_lunar.attack",
+    "roar": "animation.orespawn.gargola_piedra_lunar.roar",
+    "death": "animation.orespawn.gargola_piedra_lunar.death",
+    "controller": "controller.animation.orespawn.gargola_piedra_lunar"
+   },
+   "scripts": {
+    "animate": [
+     "controller"
+    ]
+   },
+   "render_controllers": [
+    "controller.render.orespawn.gargola_piedra_lunar"
+   ],
+   "spawn_egg": {
+    "base_color": "#464A52",
+    "overlay_color": "#6EDCFF"
+   }
   }
+ }
 }
